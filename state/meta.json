@@ -131,6 +131,24 @@
 "trailerKey": "KiXSe3xSVCw"
 }
 },
+"movie:1000965": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/j67SEUoasA5eyZO8Gzn9JeZuV3M.jpg",
+"genres": [
+18
+],
+"imdbId": "tt30835760",
+"kind": "movie",
+"overview": "Juliette, lat 35, ilustratorka książek dla dzieci, wraca do miejsca, w którym dorastała, aby spędzić dwa tygodnie w towarzystwie najbliższych: nieco kapryśnego ojca, siostry, która ma inne ryby do smażenia, swojej pracy, swego męża i kochanka, matki z zaginionymi subskrybentami i babcią, która traci rozum. Na powierzchnię wychodzą pogrzebane, niewypowiedziane wspomnienia i rodzinne sekrety.",
+"overviewEn": "Juliette goes back in her hometown to spend some time with her family. She finds herself between a loving but moody father, a New Age mother, a sister in the midst of an existential crisis, and a grandmother slowly losing her mind. Buried memories and family secrets rise to the surface in this sweet, tender and sometimes extravagant family portrait.",
+"popularity": 0.72,
+"title": "Wiosna Juliette",
+"titleEn": "Juliette in Spring",
+"tmdbRating": 6.8,
+"trailerKey": "qFSX_oePu-U"
+}
+},
 "movie:1001292": {
 "at": "2026-11-07T11:43:12.383621+00:00",
 "meta": {
@@ -261,6 +279,24 @@
 "titleEn": "White Paradise",
 "tmdbRating": 6.3,
 "trailerKey": "ZybbO6AspVY"
+}
+},
+"movie:1003083": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/5t6HruduaoudF1UB0JBxQCtqRa.jpg",
+"genres": [
+18
+],
+"imdbId": "tt12704978",
+"kind": "movie",
+"overview": "Filadelfia. 1969. Brytyjska lekarka, dr Audrey Evans, zostaje zatrudniona w światowej sławy szpitalu dziecięcym i walczy z seksizmem, konwenansami medycznymi i podstępami swoich kolegów, aby opracować rewolucyjne metody leczenia, zakupić pierwszy Dom Ronalda McDonalda dla rodzin pacjentów i ostatecznie wpłynąć na życie milionów dzieci na całym świecie. Oparte na prawdziwej historii.",
+"overviewEn": "Philadelphia. 1969. British physician, Dr. Audrey Evans, is newly recruited to a world-renowned children’s hospital and battles sexism, medical conventions, and the subterfuge of her peers to develop revolutionary treatments, purchase the first Ronald McDonald House for families of patients and, ultimately, impact the lives of millions of children around the world. Based on a true story.",
+"popularity": 1.18,
+"title": "Dzieci Audrey",
+"titleEn": "Audrey's Children",
+"tmdbRating": null,
+"trailerKey": "nzJXWKPmGwU"
 }
 },
 "movie:1003469": {
@@ -399,7 +435,7 @@
 }
 },
 "movie:1010755": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/fPfDB0IHOqvmKIzFP9CA51OOS1N.jpg",
 "genres": [
@@ -1967,6 +2003,25 @@
 "trailerKey": "OlFujgO3Z08"
 }
 },
+"movie:1046699": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/jJ9FyTTjBUA2I4flVXK9tVprDal.jpg",
+"genres": [
+18,
+10749
+],
+"imdbId": "tt23644354",
+"kind": "movie",
+"overview": "Mehdi wiedzie wzorowe życie z rodziną i Selmą, nową dziewczyną w Marrakeszu. Młodej parze wszystko układa się pomyślnie, dopóki Mehdi nie poznaje Marie, młodej Francuzki, która angażuje się w życie towarzyskie społeczności emigrantów.",
+"overviewEn": "Mehdi leads an exemplary life with his family and Selma, his new girlfriend in Marrakech. For the young couple, things are going smoothly until Mehdi meets Marie, a young French woman caught up in the social life of the expatriate community.",
+"popularity": 3.81,
+"title": "Derrière les palmiers",
+"titleEn": "Behind the Palm Trees",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "movie:1046768": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -2492,7 +2547,7 @@
 }
 },
 "movie:1061474": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
 "genres": [
@@ -2504,7 +2559,7 @@
 "kind": "movie",
 "overview": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
 "overviewEn": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
-"popularity": 25.73,
+"popularity": 25.86,
 "title": "Superman",
 "titleEn": null,
 "tmdbRating": 7.3,
@@ -3027,7 +3082,7 @@
 }
 },
 "movie:1083381": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
 "genres": [
@@ -3399,7 +3454,7 @@
 }
 },
 "movie:1088548": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/vkaujALtN1SZGr4M54selGTImVY.jpg",
 "genres": [
@@ -3861,7 +3916,7 @@
 }
 },
 "movie:1103437": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/qd2YZfTAlI31CPpIIWovVyKhRzD.jpg",
 "genres": [
@@ -3872,7 +3927,7 @@
 "kind": "movie",
 "overview": "Grupa osieroconych dzieci wyrusza na południe w poszukiwaniu nowego życia po tym, jak epidemia wirusa dziesiątkuje dorosłą populację kraju. Wkrótce zostają zdani na łaskę kobiety, która skrywa niebezpieczny sekret.",
 "overviewEn": "After a viral outbreak ravaged the country’s adult population, a group of orphans heads south in search of a new life, only to find themselves at the mercy of a deranged woman harboring a dangerous secret.",
-"popularity": 2.17,
+"popularity": 2.27,
 "title": "Nie karmić dzieci",
 "titleEn": "Please Don't Feed the Children",
 "tmdbRating": 6.0,
@@ -4646,6 +4701,26 @@
 "trailerKey": "c8sf0c-cjzQ"
 }
 },
+"movie:1126915": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/nrguj6MAEjyncue0Oeu2xGvtxBO.jpg",
+"genres": [
+18,
+28,
+37
+],
+"imdbId": "tt27721490",
+"kind": "movie",
+"overview": "Podczas objazdowego przedstawienia córka japońskiego lalkarza nieoczekiwanie wpada w konflikt z lokalnym gangiem kierowanym przez Sugarmana i jego syna, Little Sugara",
+"overviewEn": "When her father's puppet samurai show gets ambushed by a notorious gang, Tornado vows to seek vengeance and forge her own destiny by stealing their ill-gotten gold.",
+"popularity": 2.59,
+"title": "Tornado",
+"titleEn": null,
+"tmdbRating": 6.1,
+"trailerKey": "dUwG3vNTOxM"
+}
+},
 "movie:1127384": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -5200,7 +5275,7 @@
 }
 },
 "movie:1137888": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
 "genres": [
@@ -5213,10 +5288,10 @@
 "kind": "movie",
 "overview": "Czerwony worek Świętego Mikołaja zostaje skradziony przez zbuntowaną i obrażoną elfkę. Boże Narodzenie staje pod znakiem zapytania. Najważniejsza noc w roku zbliża się nieubłaganie, więc Mikołaj werbuje włamywacza z listy niegrzecznych dzieci, który - z niewielką pomocą elfów i reniferów - zbiera ekipę utalentowanych złodziei, by przeprowadzić najbardziej nieoczekiwany skok w życiu.",
 "overviewEn": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-"popularity": 111.64,
+"popularity": 150.16,
 "title": "Facet z workiem",
 "titleEn": "The Man with the Bag",
-"tmdbRating": 6.0,
+"tmdbRating": 6.2,
 "trailerKey": "JfZ7rKknJBo"
 }
 },
@@ -5666,7 +5741,7 @@
 }
 },
 "movie:1153576": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
 "genres": [
@@ -5857,6 +5932,26 @@
 "trailerKey": "y3BV9KeJzGM"
 }
 },
+"movie:11589": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/3vpmrYWaJyXb0PvVSO9wNvGvK5C.jpg",
+"genres": [
+12,
+35,
+10752
+],
+"imdbId": "tt0065938",
+"kind": "movie",
+"overview": "Grupa sfrustrowanych żołnierzy, którym dowództwo na każdym kroku daje do zrozumienia, że ma ich w nosie, przypadkiem dowiaduje się o możliwości zrobienia wielkiego skoku na złoto ukryte w banku - kilkanaście kilometrów za linią frontu. Dobre kino wykpiwające biurokrację wojskową, hipokryzję przełożonych i ujawniające prawdziwe postawy ludzkie w czasie wojny.",
+"overviewEn": "A misfit group of World War II American soldiers goes AWOL to rob a bank behind German lines.",
+"popularity": 4.3,
+"title": "Złoto dla zuchwałych",
+"titleEn": "Kelly's Heroes",
+"tmdbRating": 7.4,
+"trailerKey": null
+}
+},
 "movie:1158915": {
 "at": "2026-11-24T15:50:28.805366+00:00",
 "meta": {
@@ -5895,7 +5990,7 @@
 }
 },
 "movie:1159559": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
 "genres": [
@@ -6112,7 +6207,7 @@
 }
 },
 "movie:1165369": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
 "genres": [
@@ -6192,7 +6287,7 @@
 }
 },
 "movie:1167307": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/mZ6J2g6HCV2gj3iuCdSxcyBXq9c.jpg",
 "genres": [
@@ -6344,6 +6439,25 @@
 "titleEn": "Silent Friend",
 "tmdbRating": 7.2,
 "trailerKey": "TaRZnpAmtJk"
+}
+},
+"movie:1168720": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/kPhkrHmNvfKdf1quqOZTPY1uTib.jpg",
+"genres": [
+53,
+27
+],
+"imdbId": "tt33074503",
+"kind": "movie",
+"overview": "Kiedy łódź kłusowników obudzi wściekłość ogromnego żarłacza ocean zmieni kolor na szkarłat i stanie się wyłącznym terenem łowieckim rekina, który rozsmakował się w ludzkim mięsie.",
+"overviewEn": "A group of poachers hunted sharks indiscriminately on the high seas, angering the great white shark, and the poachers died in the shark's mouth. In turn, the great white shark focuses on the five friends on the yacht celebrating graduation, so the five of them fought fiercely with the great white shark. Between life and death, only the idea of ​​escaping from the shark's mouth and returning to the shore can continue to support them...",
+"popularity": 0.41,
+"title": "Ludojad",
+"titleEn": "Shark Evil",
+"tmdbRating": null,
+"trailerKey": null
 }
 },
 "movie:11690": {
@@ -6715,9 +6829,9 @@
 }
 },
 "movie:1185806": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
-"backdropPath": "/dY4LyVSvjk9dN20YsxuouaMIMox.jpg",
+"backdropPath": "/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
 "genres": [
 16,
 12,
@@ -6847,6 +6961,24 @@
 "title": "Niebezpieczna miłość",
 "titleEn": "Out of Control",
 "tmdbRating": 5.8,
+"trailerKey": null
+}
+},
+"movie:11938": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/4oxpF2O8Hpnfc0xfc2aUNApcDDr.jpg",
+"genres": [
+35
+],
+"imdbId": "tt0090852",
+"kind": "movie",
+"overview": "Brian Stimpson to dyrektor szkoły w Anglii. Jest bardzo ambitny i stawia sobie, nauczycielom i uczniom bardzo wysokie wymagania. Mężczyzna ma również obsesję na punkcie punktualności. Pewnego dnia jednak, w czasie podróży na prestiżową konferencję, spóźnia się na pociąg, co powoduje wiele zabawnych sytuacji i zmian w jego życiu.",
+"overviewEn": "School headmaster Brian Stimpson is obsessed with timeliness, order, and discipline. Brian misses his train after meticulously preparing a speech for an education conference. With no one else to turn to, he asks young former student Laura Wisely for a ride. Laura, upset over a break-up, agrees to drive him in her parents' car - which alarms her mother and father, who worry that she has run away with a married man and subsequently alert the police.",
+"popularity": 1.81,
+"title": "Jak w zegarku",
+"titleEn": "Clockwise",
+"tmdbRating": 6.2,
 "trailerKey": null
 }
 },
@@ -7716,7 +7848,7 @@
 }
 },
 "movie:1219507": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/avbEBZQ77d5TsPY2EzS1lUJ22TF.jpg",
 "genres": [
@@ -8103,6 +8235,27 @@
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"movie:12312": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/tWAoJSgHFITHYLWccFrJ78SmmCq.jpg",
+"genres": [
+35,
+10749,
+10751,
+18
+],
+"imdbId": "tt0279889",
+"kind": "movie",
+"overview": "Joe jest sympatycznym, aczkolwiek nieco pechowym facetem. Gdy podczas specjalnego dnia \"dzieci w biurze\", przyprowadza swoją córeczkę, zostaje skompromitowany przez kolegę. Aby się zrewanżować i odzyskać \"honor\" postanawia się zemścić.",
+"overviewEn": "When underappreciated video specialist Joe Scheffer is brutally humiliated by office bully Mark McKinney in front of his daughter, Joe begins a quest for personal redemption. He proceeds by enduring a personal makeover and takes martial arts lessons from a B-action star. As news spreads of his rematch with Mark, Joe suddenly finds himself the center of attention, ascending the corporate ladder and growing in popularity.",
+"popularity": 2.09,
+"title": "Niejaki Joe",
+"titleEn": "Joe Somebody",
+"tmdbRating": 5.7,
+"trailerKey": "dBV0ceh2ON0"
 }
 },
 "movie:1231527": {
@@ -8940,7 +9093,7 @@
 }
 },
 "movie:1254800": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jnYmYoRUruZBU9aNxAbAhYtqDnE.jpg",
 "genres": [
@@ -9033,7 +9186,7 @@
 }
 },
 "movie:1255833": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
 "genres": [
@@ -9043,10 +9196,10 @@
 "kind": "movie",
 "overview": "Po śmierci ojca Jay Gardiner nurkuje u wybrzeży Kalifornii, próbując odnaleźć jego szczątki. Gdy niespodziewanie zostaje połknięty przez ogromnego kaszalota, jego misja zamienia się w desperacką walkę o przetrwanie. Uwięziony we wnętrzu wieloryba, dysponując zapasem tlenu na zaledwie godzinę, Jay musi wykorzystać wszystko, czego nauczył go ojciec, by zachować zimną krew, przetrwać i znaleźć sposób, by się uwolnić.",
 "overviewEn": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-"popularity": 141.19,
+"popularity": 143.91,
 "title": "Upadek wieloryba",
 "titleEn": "Whalefall",
-"tmdbRating": 7.2,
+"tmdbRating": 7.1,
 "trailerKey": "1dyCLoB0-nA"
 }
 },
@@ -9105,6 +9258,24 @@
 "titleEn": "Two Prosecutors",
 "tmdbRating": 6.8,
 "trailerKey": "fk0iMCHdVwU"
+}
+},
+"movie:1257407": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/A5ExfKwefjBy17qlbpHMt1zG3Uu.jpg",
+"genres": [
+18
+],
+"imdbId": "tt27476906",
+"kind": "movie",
+"overview": "Kiedy światło pada w długi letni dzień na Islandii - od jednego zachodu słońca do drugiego - Una, młoda studentka sztuki, spotyka miłość, przyjaźń, smutek i piękno.",
+"overviewEn": "When the light breaks on a long summer's day in Iceland. From one sunset to another, Una, a young art student, encounters love, friendship, sorrow and beauty.",
+"popularity": 1.14,
+"title": "Jutro o świcie",
+"titleEn": "When the Light Breaks",
+"tmdbRating": 6.7,
+"trailerKey": "5nGXHdz7J2I"
 }
 },
 "movie:1258025": {
@@ -9567,7 +9738,7 @@
 }
 },
 "movie:1273221": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
 "genres": [
@@ -9664,7 +9835,7 @@
 }
 },
 "movie:1275779": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
 "genres": [
@@ -9890,7 +10061,7 @@
 }
 },
 "movie:1283515": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
 "genres": [
@@ -9904,12 +10075,12 @@
 "popularity": 28.8,
 "title": "Verity. Coraz większy mrok",
 "titleEn": "Verity",
-"tmdbRating": 6.9,
+"tmdbRating": 7.0,
 "trailerKey": "xdPMKhjMSFs"
 }
 },
 "movie:1284046": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
 "genres": [
@@ -9924,7 +10095,7 @@
 "popularity": 13.8,
 "title": "Eliminacja",
 "titleEn": "Onslaught",
-"tmdbRating": 5.7,
+"tmdbRating": 5.8,
 "trailerKey": "AMLCbpM1fRQ"
 }
 },
@@ -10006,7 +10177,7 @@
 }
 },
 "movie:1288059": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
 "genres": [
@@ -10179,7 +10350,7 @@
 }
 },
 "movie:1290821": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
 "genres": [
@@ -10561,7 +10732,7 @@
 }
 },
 "movie:1302904": {
-"at": "2026-11-10T21:17:45.608247+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
 "genres": [
@@ -10573,7 +10744,7 @@
 "kind": "movie",
 "overview": "Wielopokoleniowa rodzina czarownic, skazana na wieki na brak miłości, próbuje złamać klątwę, stawiając czoła mrocznym sekretom i poświęcając się dla siebie nawzajem.",
 "overviewEn": "The Owens sisters must confront the dark curse that threatens to unravel their family once and for all.",
-"popularity": 58.13,
+"popularity": 17.84,
 "title": "Totalna magia 2",
 "titleEn": "Practical Magic 2",
 "tmdbRating": 7.2,
@@ -10602,7 +10773,7 @@
 }
 },
 "movie:1304313": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/wr8k3DsJvqlFeR3xE1xfIsasNUb.jpg",
 "genres": [
@@ -11173,6 +11344,26 @@
 "trailerKey": "m6pnqyDTUL0"
 }
 },
+"movie:1318413": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+"genres": [
+53,
+36,
+10752
+],
+"imdbId": "tt32547691",
+"kind": "movie",
+"overview": "72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi podjąć najważniejszą decyzję w swojej karierze – prognoza, którą przedstawi, może przesądzić o sukcesie lub klęsce największej operacji wojskowej w historii. Zamknięty w atmosferze nieufności i presji ze strony najwyższych dowódców, Stagg toczy psychologiczną walkę z czasem, wspierany jedynie przez kapitan Kay Summersby. Nad wszystkim czuwa generał Dwight D. Eisenhower, który musi zdecydować czy ruszyć z inwazją, czy ją opóźnić – ryzykując, że Niemcy odkryją plany aliantów.",
+"overviewEn": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+"popularity": 12.84,
+"title": "Niebo nad Normandią",
+"titleEn": "Pressure",
+"tmdbRating": 7.7,
+"trailerKey": "jjdOSchcobk"
+}
+},
 "movie:1318811": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -11367,7 +11558,7 @@
 }
 },
 "movie:1325734": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
 "genres": [
@@ -11379,7 +11570,7 @@
 "kind": "movie",
 "overview": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
 "overviewEn": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
-"popularity": 15.42,
+"popularity": 15.8,
 "title": "Drama",
 "titleEn": "The Drama",
 "tmdbRating": 6.9,
@@ -11580,7 +11771,7 @@
 }
 },
 "movie:1337055": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/eNdXEzKkAxVFFLsW2GQgNPjyW3w.jpg",
 "genres": [
@@ -11717,7 +11908,7 @@
 }
 },
 "movie:1339713": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
 "genres": [
@@ -11812,7 +12003,7 @@
 }
 },
 "movie:1341138": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
 "genres": [
@@ -11983,7 +12174,7 @@
 }
 },
 "movie:1358579": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/y18jH3YG9aAUT1nPLh1JcJA6Si1.jpg",
 "genres": [
@@ -12133,7 +12324,7 @@
 }
 },
 "movie:1364608": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/skpWlRWGYWQEuPF43NsL4zvCDJv.jpg",
 "genres": [
@@ -12359,7 +12550,7 @@
 }
 },
 "movie:1368314": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
 "genres": [
@@ -12650,7 +12841,7 @@
 }
 },
 "movie:1376412": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/lyt86vxF8J8Nn37R2vi8ksCrUry.jpg",
 "genres": [
@@ -12664,7 +12855,7 @@
 "popularity": 2.22,
 "title": "Cena przetrwania",
 "titleEn": "The Price to Pay",
-"tmdbRating": 6.5,
+"tmdbRating": 6.4,
 "trailerKey": null
 }
 },
@@ -12780,7 +12971,7 @@
 }
 },
 "movie:1380417": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
 "genres": [
@@ -12954,6 +13145,25 @@
 "trailerKey": "B_2FNpN14PI"
 }
 },
+"movie:1382513": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/ii2Ox8CZeZ4yifffFLsR9Rp0kfR.jpg",
+"genres": [
+12,
+18
+],
+"imdbId": "tt29283995",
+"kind": "movie",
+"overview": "Nasza pierzasta bohaterka ucieka z klatki bateryjnej. Znajduje schronienie w podupadłej restauracji na greckim wybrzeżu. Tam odkrywa miłość, poznaje ludzką hierarchię i walczy o ochronę swoich jaj przed chciwym właścicielem. Kura jest świadkiem kradzieży, przemytu i brudnych interesów. Zwierzęca bohaterka, której walka o macierzyństwo odzwierciedla chaotyczne kompromisy i ciche bitwy ludzkiego życia.",
+"overviewEn": "Escaping from a chicken farm, a hen finds refuge in the courtyard of a crumbling restaurant. There, she discovers love, confronts the pecking order, and fights to protect her eggs from a greedy owner. Her droll yet touching quest for motherhood mirrors the messy compromises and silent struggles of human lives.",
+"popularity": 2.85,
+"title": "Kura",
+"titleEn": "Hen",
+"tmdbRating": 6.9,
+"trailerKey": "Zd9CGEUsIFA"
+}
+},
 "movie:1383426": {
 "at": "2026-11-26T15:08:44.578045+00:00",
 "meta": {
@@ -13031,7 +13241,7 @@
 }
 },
 "movie:1384216": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
 "genres": [
@@ -13043,7 +13253,7 @@
 "kind": "movie",
 "overview": "Akcja rozgrywa się w Kolorado po pandemii grypy, która zabiła większość ludzkości, gdzie obserwujemy poczynania garstki ocalałych. Cywilny pilot o imieniu Hig mieszka w hangarze lotniczym ze swoim psem i towarzyszy im były żołnierz Bangley, pełniący rolę ich ochroniarza. Podczas walki o przetrwanie przyjdzie im nagle odebrać tajemniczą wiadomość, a ich życie wkrótce ulegnie zmianie.",
 "overviewEn": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
-"popularity": 29.35,
+"popularity": 35.19,
 "title": "Gwiazdozbiór Psa",
 "titleEn": "The Dog Stars",
 "tmdbRating": 7.2,
@@ -13487,7 +13697,7 @@
 }
 },
 "movie:1404684": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
 "genres": [
@@ -13498,7 +13708,7 @@
 "kind": "movie",
 "overview": "13-letni chłopak, który ma skomplikowaną relację ze starszym bratem oraz nieustannie kłócącymi się rodzicami, odkrywa własną tożsamość, poznaje smak miłości i przyjaźni.",
 "overviewEn": "In 1985 suburban Paris, 12-year-old Vincent lives with his distant older brother and quarrelling parents. Amid laughter and unease, he navigates friendship and first love, while beginning to confront the adult world.",
-"popularity": 5.65,
+"popularity": 6.12,
 "title": "Przeżyj to sam",
 "titleEn": "Just an Illusion",
 "tmdbRating": 7.3,
@@ -13524,7 +13734,7 @@
 }
 },
 "movie:1405769": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/qHBnPZA3J6hSl9a3Q1JAQzDeo2L.jpg",
 "genres": [
@@ -13871,7 +14081,7 @@
 }
 },
 "movie:1423191": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
 "genres": [
@@ -13883,7 +14093,7 @@
 "kind": "movie",
 "overview": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez góry rozprasza się i potrąca kobietę. Gdy próbuje zawieźć ją do szpitala, odkrywa, że mieszkańcy miasta zaczynają przemieniać się w groteskowe stworzenia.",
 "overviewEn": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-"popularity": 103.19,
+"popularity": 92.84,
 "title": "Resident Evil",
 "titleEn": null,
 "tmdbRating": 7.5,
@@ -14026,7 +14236,7 @@
 }
 },
 "movie:1433367": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
 "genres": [
@@ -14351,6 +14561,25 @@
 "trailerKey": null
 }
 },
+"movie:1448028": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/5XRiNrDJtwJriCZ19WpLpRW4biF.jpg",
+"genres": [
+12,
+14
+],
+"imdbId": "tt33052222",
+"kind": "movie",
+"overview": "Masha has to save her brother, who fell under the spell of the forest's evil spirits and turned into a goat. To break the terrible curse, the girl has to join forces with the fairy tale heroes she has known since childhood—the three bears.",
+"overviewEn": "Masha has to save her brother, who fell under the spell of the forest's evil spirits and turned into a goat. To break the terrible curse, the girl has to join forces with the fairy tale heroes she has known since childhood—the three bears.",
+"popularity": 1.29,
+"title": "Маша и Медведи",
+"titleEn": "Masha and the Bears",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "movie:1449400": {
 "at": "2026-11-13T21:25:30.931033+00:00",
 "meta": {
@@ -14590,7 +14819,7 @@
 }
 },
 "movie:1455079": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/2TWIlmhE06ghspeQLEX1VmnEBiE.jpg",
 "genres": [
@@ -16253,7 +16482,7 @@
 }
 },
 "movie:1515899": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg",
 "genres": [
@@ -17357,7 +17586,7 @@
 }
 },
 "movie:1567975": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/imyuMDaaB7lUw8OO2t8PjIP4xGq.jpg",
 "genres": [
@@ -17807,7 +18036,7 @@
 }
 },
 "movie:1588626": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
 "genres": [
@@ -17822,7 +18051,7 @@
 "popularity": 55.61,
 "title": "Miłość na święta",
 "titleEn": "In a Holidaze",
-"tmdbRating": 7.0,
+"tmdbRating": 7.2,
 "trailerKey": "5f1H5Rk9l4o"
 }
 },
@@ -17881,6 +18110,25 @@
 "trailerKey": null
 }
 },
+"movie:1591961": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+"genres": [
+10749,
+35
+],
+"imdbId": "tt39107065",
+"kind": "movie",
+"overview": "Uwielbiana eks zostaje bezkompromisową feministką i ściera się z byłym o miłość i prawa. Na podstawie bestsellerowej koreańskiej powieści.",
+"overviewEn": "A first love comes back into your life after seven years, but this time, she’s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
+"popularity": 17.07,
+"title": "Moja szalona feministka",
+"titleEn": "My Crazy Feminist Girlfriend",
+"tmdbRating": null,
+"trailerKey": "kDRfF7H4B7Q"
+}
+},
 "movie:1593350": {
 "at": "2026-11-23T15:55:40.214052+00:00",
 "meta": {
@@ -17922,7 +18170,7 @@
 }
 },
 "movie:1594914": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/uujYvxE9s6KY4SbBZ0ZFN3oBJhW.jpg",
 "genres": [
@@ -17962,8 +18210,27 @@
 "trailerKey": "6QtwrwBtynM"
 }
 },
+"movie:1596260": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/dcJFy0rtVZp4LqPw1aqyxa046VP.jpg",
+"genres": [
+18,
+53
+],
+"imdbId": "tt38906892",
+"kind": "movie",
+"overview": "Młoda pielęgniarka rozpoczyna nocne dyżury u tajemniczego pacjenta, który skrywa więcej, niż początkowo podejrzewa. Gdy między nimi narasta niepokojąca relacja, kobieta odkrywa, że została wciągnięta w niebezpieczną sieć manipulacji i oszustw. Z czasem musi zdecydować, komu może zaufać, zanim sama stanie się kolejną ofiarą.",
+"overviewEn": "As a series of perverse scam calls unsettles an idyllic retirement community, a starry-eyed nurse becomes entangled with her mysterious patient.",
+"popularity": 2.12,
+"title": "Pielęgniarka z nocnej zmiany",
+"titleEn": "Night Nurse",
+"tmdbRating": 5.0,
+"trailerKey": "JP8Xj5_6VSE"
+}
+},
 "movie:1596266": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/wfegr3ygaiVoajN6oazXVxpuj4F.jpg",
 "genres": [
@@ -18131,7 +18398,7 @@
 }
 },
 "movie:1599220": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/fUzcmu7zqpDlmiR91MTu8lb3DaC.jpg",
 "genres": [
@@ -18142,7 +18409,7 @@
 "kind": "movie",
 "overview": "W absurdalnym świecie, gdzie posiadanie dzieci wymaga fizycznych poświęceń, a stres dosłownie zabija, stroiciel fortepianów Samuel przekonuje się, że szczęście nie przychodzi łatwo.",
 "overviewEn": "When people literally explode from emotional overload, grief is just the beginning. A wildly surrealist charade in which a bereaved man, his friend and mother spiral through village life.",
-"popularity": 0.85,
+"popularity": 1.34,
 "title": "Daremny hołd dla matczynej miłości",
 "titleEn": "A Messy Tribute to Motherly Love",
 "tmdbRating": null,
@@ -18377,6 +18644,25 @@
 "trailerKey": null
 }
 },
+"movie:1616675": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+"genres": [
+53,
+18
+],
+"imdbId": "tt39370903",
+"kind": "movie",
+"overview": "Była pracownica seksualna Parni zapewniła córce spokojne życie, lecz powrót jej agresywnego byłego partnera grozi zniszczeniem wszystkiego, o co walczyła.",
+"overviewEn": "A single mother’s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
+"popularity": 18.51,
+"title": "Secrets",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": "sp3iPAOs0UQ"
+}
+},
 "movie:1616687": {
 "at": "2026-11-15T20:23:02.056756+00:00",
 "meta": {
@@ -18395,6 +18681,25 @@
 "titleEn": "Never Surrender",
 "tmdbRating": 7.1,
 "trailerKey": "o0d1IA85D9o"
+}
+},
+"movie:16172": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/qIDYvZBLYLuWtKnSgq1okHU3Nt8.jpg",
+"genres": [
+35,
+10749
+],
+"imdbId": "tt0145893",
+"kind": "movie",
+"overview": "Amanda Shelton, urocza i skromna właścicielka niewielkiej restauracji na Manhattanie, jest bliska bankructwa, postanawia więc zamknąć interes. Niespodziewanie otrzymuje magiczną moc od tajemniczego sprzedawcy krabów. Dzięki niej dziewczyna staje się prawdziwą mistrzynią kuchni.",
+"overviewEn": "After her mother's death, mediocre chef Amanda Shelton is having trouble attracting customers to her family's restaurant. While shopping for ingredients, she is given a magical crab by mysterious Gene O'Reilly. Afterward, Amanda's dishes suddenly become excellent, inducing strong emotional reactions in everyone who eats them. Tom Bartlett, who is preparing to open his own eatery, tries her cooking and falls in love.",
+"popularity": 1.57,
+"title": "Nieodparty urok",
+"titleEn": "Simply Irresistible",
+"tmdbRating": 5.5,
+"trailerKey": "JEhar07n_Xs"
 }
 },
 "movie:1618423": {
@@ -18485,6 +18790,24 @@
 "titleEn": "Blood Covenant",
 "tmdbRating": null,
 "trailerKey": "1lec8pbqfjo"
+}
+},
+"movie:1626064": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/hZ6EFDi5YLtDRWSRAeoNzUyjt4Y.jpg",
+"genres": [
+99
+],
+"imdbId": "tt43725078",
+"kind": "documentary",
+"overview": "In Wright of Passage, Lee Giat, a determined pilot, faces the aftermath of his dad’s fatal plane crash, embarking on a redemption-filled odyssey. Guided by his father's legacy of using aviation as a means for positive change, Lee pilots the \"Spirit of Science\" aircraft on a solo flight halfway across the planet.  Amidst perilous landings, cultural clashes, and unforeseen emergencies, Lee's mission to inspire and uplift becomes a testament to the unbreakable human spirit. This documentary chronicles his journey to heal old wounds, reshape destinies, and redefine limits, showcasing the power of courage, community, and aviation as a catalyst for change.",
+"overviewEn": "In Wright of Passage, Lee Giat, a determined pilot, faces the aftermath of his dad’s fatal plane crash, embarking on a redemption-filled odyssey. Guided by his father's legacy of using aviation as a means for positive change, Lee pilots the \"Spirit of Science\" aircraft on a solo flight halfway across the planet.  Amidst perilous landings, cultural clashes, and unforeseen emergencies, Lee's mission to inspire and uplift becomes a testament to the unbreakable human spirit. This documentary chronicles his journey to heal old wounds, reshape destinies, and redefine limits, showcasing the power of courage, community, and aviation as a catalyst for change.",
+"popularity": 1.64,
+"title": "Wright of Passage",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": "eDXIHb5cDro"
 }
 },
 "movie:1627922": {
@@ -18805,6 +19128,24 @@
 "trailerKey": "pwL3ZKlwEoc"
 }
 },
+"movie:1651214": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": null,
+"genres": [
+35
+],
+"imdbId": null,
+"kind": "movie",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.0,
+"title": "22",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "movie:1653390": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -18961,7 +19302,7 @@
 }
 },
 "movie:1657630": {
-"at": "2026-11-13T21:25:30.931033+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
 "genres": [
@@ -18973,12 +19314,12 @@
 ],
 "imdbId": "tt39120306",
 "kind": "movie",
-"overview": "An elite military unit on a mission in the South American jungle encounters a deadly supernatural force revealing an ancient presence that continues to claim anyone who dares enter its domain.",
+"overview": "Elitarna jednostka wojskowa wyrusza w głąb amazońskiej dżungli, by zlikwidować groźny cel. Operacja zmienia się w walkę o przetrwanie, gdy żołnierze wkraczają na święte terytorium strzeżone przez Mobuyę – starożytnego, nadprzyrodzonego ducha. Historia splata się z losami hiszpańskich konkwistadorów, których 500 lat wcześniej pochłonęła w tym samym miejscu ta sama mroczna siła.",
 "overviewEn": "An elite military unit on a mission in the South American jungle encounters a deadly supernatural force revealing an ancient presence that continues to claim anyone who dares enter its domain.",
-"popularity": 111.87,
+"popularity": 4.49,
 "title": "Przebudzenie",
 "titleEn": "The Awakening",
-"tmdbRating": 6.6,
+"tmdbRating": 6.5,
 "trailerKey": "hj6Cer6bJUI"
 }
 },
@@ -19111,6 +19452,26 @@
 "titleEn": "How to Train Your Dragon: The Hidden World",
 "tmdbRating": 7.7,
 "trailerKey": "5DEdq57E5ls"
+}
+},
+"movie:16643": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/AwkaTlvHAc5qQksrXg982CWMkYJ.jpg",
+"genres": [
+35,
+18,
+10749
+],
+"imdbId": "tt0282687",
+"kind": "movie",
+"overview": "Zadowolona ze swojego życia Lanie dowiaduje się od ulicznego proroka, że za tydzień umrze.",
+"overviewEn": "A reporter Lanie Kerrigan interviews a psychic homeless man for a fluff piece about a football game's score. Instead he tells her that her life has no meaning and is going to end in just a few days, which sparks her to action, trying to change the pattern of her life...",
+"popularity": 3.15,
+"title": "Co za życie",
+"titleEn": "Life or Something Like It",
+"tmdbRating": 5.7,
+"trailerKey": "oSlLBjwauQE"
 }
 },
 "movie:1664682": {
@@ -19435,7 +19796,7 @@
 }
 },
 "movie:1686178": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/3FSuZw2UzJ25uyBTnDi0lZmwGUT.jpg",
 "genres": [
@@ -19643,7 +20004,7 @@
 }
 },
 "movie:1705729": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jEvff0AJue5DtzNd2rvFDgSNVuH.jpg",
 "genres": [
@@ -20557,7 +20918,7 @@
 }
 },
 "movie:1756543": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jUwaAscUDiJNyIIgopLRdQMCRVt.jpg",
 "genres": [
@@ -20763,7 +21124,7 @@
 }
 },
 "movie:1771850": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/sPJAVSEiCL8pm8QhZGw03OXem4i.jpg",
 "genres": [
@@ -20894,6 +21255,25 @@
 "trailerKey": "syrk8co1qog"
 }
 },
+"movie:1780359": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/xPUukLKoGhcV3zBWPKbBqtX9QuC.jpg",
+"genres": [
+99,
+10402
+],
+"imdbId": "tt43732472",
+"kind": "documentary",
+"overview": "Po długiej przerwie i nagłej śmierci ojca jedna z największych brazylijskich gwiazd popu, Jão, powraca na scenę i do muzyki, którą kiedyś zamierzał porzucić.",
+"overviewEn": "Surrounded by his closest friends, family and pets, Jão prepares for his return to the stage after a long break and the loss of his father.",
+"popularity": 3.68,
+"title": "Jão: Opowieści z nicości",
+"titleEn": "Jão: Tales from the Void",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "movie:1780407": {
 "at": "2026-11-16T13:36:17.243003+00:00",
 "meta": {
@@ -20952,7 +21332,7 @@
 }
 },
 "movie:1788455": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ntmdwjiRIBYTOJntTUSP0hZLhap.jpg",
 "genres": [
@@ -20965,6 +21345,24 @@
 "popularity": 0.43,
 "title": "I Want to Be Like You",
 "titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
+}
+},
+"movie:1791638": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/8TR0Y2Yl2ZazxbzPkGkYLUrkoOb.jpg",
+"genres": [
+99
+],
+"imdbId": null,
+"kind": "documentary",
+"overview": "A triple jump on ice skates lasts just a few seconds, but requires years of physical training and mental isolation. This time-lapse portrait of Barbora Vránková, three-time Czech figure skating champion, captures a pivotal period in her life between the ages of fifteen and eighteen. Her days are filled with online lessons, physiotherapy sessions and, above all, a rigorous training routine. The camera, synchronised with the protagonist’s movements, takes us straight onto the ice, where the screech of blades and the thumping of pop hits blend with the shouts of her coaches. Without any contrived pathos, the film follows how, fall after fall, the young athlete works her way towards precision on the ice and autonomy off it.",
+"overviewEn": "A triple jump on ice skates lasts just a few seconds, but requires years of physical training and mental isolation. This time-lapse portrait of Barbora Vránková, three-time Czech figure skating champion, captures a pivotal period in her life between the ages of fifteen and eighteen. Her days are filled with online lessons, physiotherapy sessions and, above all, a rigorous training routine. The camera, synchronised with the protagonist’s movements, takes us straight onto the ice, where the screech of blades and the thumping of pop hits blend with the shouts of her coaches. Without any contrived pathos, the film follows how, fall after fall, the young athlete works her way towards precision on the ice and autonomy off it.",
+"popularity": 0.18,
+"title": "Znovu vstaň",
+"titleEn": "Up Again",
 "tmdbRating": null,
 "trailerKey": null
 }
@@ -21172,6 +21570,26 @@
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": "l4criw1uAL4"
+}
+},
+"movie:1801852": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+"genres": [
+35,
+10751,
+10402
+],
+"imdbId": "tt50901529",
+"kind": "movie",
+"overview": "Święta w Skale Fraglesów! Wembley z wielkim zapałem stara się roztaczać ducha świąt. Gdy ten jednak podupada, postanawia odkryć, co tak naprawdę czyni święta wyjątkowymi.",
+"overviewEn": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
+"popularity": 1.25,
+"title": "Fraglesy: Świąteczny prezent",
+"titleEn": "Fraggle Rock: A Holiday Gift",
+"tmdbRating": null,
+"trailerKey": "JhIwpmslObY"
 }
 },
 "movie:1802674": {
@@ -22188,7 +22606,7 @@
 }
 },
 "movie:1841173": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
 "genres": [
@@ -22197,7 +22615,7 @@
 "imdbId": "tt50986427",
 "kind": "documentary",
 "overview": "W 1994 r. zamaskowany mężczyzna został twarzą powstania zapatystów. Ten dokument to snuta przez subcomandante Marcosa opowieść o trwającym do dziś oporze.",
-"overviewEn": "Covers the 1994 Zapatista Army of National Liberation (EZLN) uprising, the figure of Subcomandante Marcos, and ongoing resistance in Chiapas.",
+"overviewEn": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
 "popularity": 5.17,
 "title": "Marcos: Inny świat jest możliwy",
 "titleEn": "Marcos: Another World Is Possible",
@@ -22241,6 +22659,26 @@
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"movie:1844": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/rsV4f4dzHyJIZ3WGNykh7K2WMHZ.jpg",
+"genres": [
+10749,
+18,
+9648
+],
+"imdbId": "tt0137494",
+"kind": "movie",
+"overview": "Z nowojorskiej galerii sztuki znika dzieło Rembrandta. Podejrzenie pada na słynnego włamywacza Roberta MacDougala (Sean Connery). Przedstawicielka firmy ubezpieczeniowej, Virginia Baker (Catherine Zeta Jones) układa plan złapania przestępcy. Aby zdobyć jego zaufanie, przedstawia się jako koleżanka po fachu, a po pewnym czasie zostaje jego wspólniczką. Sytuacja komplikuje się, kiedy Virginia i Robert odkrywają, że łączy ich coś więcej niż praca...",
+"overviewEn": "Two thieves, who travel in elegant circles, try to outsmart each other and, in the process, end up falling in love.",
+"popularity": 7.57,
+"title": "Osaczeni",
+"titleEn": "Entrapment",
+"tmdbRating": 6.2,
+"trailerKey": "LFSpRNtxd8I"
 }
 },
 "movie:1845462": {
@@ -23364,7 +23802,7 @@
 }
 },
 "movie:205775": {
-"at": "2026-11-06T20:52:16.000365+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/4LRLz2V63TSwuQhBVNXsbnHxgoY.jpg",
 "genres": [
@@ -23378,7 +23816,7 @@
 "kind": "movie",
 "overview": "Zimą 1820 r. płynący z Nowej Anglii statek wielorybniczy Essex został zaatakowany przez przerażające stworzenie - gigantycznego kaszalota o niezłomnej woli i niemal ludzkim pragnieniu zemsty. Ta autentyczna katastrofa morska zainspirowała Hermana Melville'a do stworzenia powieści \"Moby Dick\". Jednak autor książki opisał tylko część tej historii. Film \" In the Heart of the Sea\" przedstawia, jak uczestnicy wyprawy, którzy pozostali przy życiu po starciu z wielorybem, walczą o przetrwanie, przekraczając granice własnej wytrzymałości i dokonując niemożliwego. W obliczu żywiołu i głodu przerażona i zrozpaczona załoga statku Essex, zwątpi w swoje najgłębsze przekonania: wartość ludzkiego życia i moralność swojego zajęcia. Tymczasem kapitan będzie próbował odnaleźć drogę do domu, a pierwszy oficer postawi sobie za cel pokonanie wieloryba.",
 "overviewEn": "In the winter of 1820, the New England whaling ship Essex is assaulted by something no one could believe—a whale of mammoth size and will, and an almost human sense of vengeance.",
-"popularity": 8.06,
+"popularity": 9.9,
 "title": "W samym sercu morza",
 "titleEn": "In the Heart of the Sea",
 "tmdbRating": 6.8,
@@ -25124,6 +25562,24 @@
 "trailerKey": "sHXI2kRpwGE"
 }
 },
+"movie:250066": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/vIrQp74LyBd7ktEIgMdd0Nfyb3U.jpg",
+"genres": [
+28
+],
+"imdbId": "tt2923316",
+"kind": "movie",
+"overview": "Mający za sobą kryminalną przeszłość James (Hayden Christensen) planuje się ustatkować. U boku pięknej kobiety snuje marzenia o założeniu własnej firmy. Tymczasem po dziesięcioletniej odsiadce z więzienia wychodzi jego brat Frankie (Adrien Brody), który, nie mając wielkich perspektyw na przyszłość, planuje napad na bank.",
+"overviewEn": "Two brothers, both with troubled paths, find themselves in the middle of one last bank job.",
+"popularity": 2.18,
+"title": "American Heist. Skok życia",
+"titleEn": "American Heist",
+"tmdbRating": 4.8,
+"trailerKey": "QY_IOn0fsc0"
+}
+},
 "movie:250535": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -25607,6 +26063,25 @@
 "titleEn": "Storm Catcher",
 "tmdbRating": 3.7,
 "trailerKey": "wli1iud9v3E"
+}
+},
+"movie:262": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/7Mh1DM4kCMbN93C2MlUavYbH5YM.jpg",
+"genres": [
+18,
+35
+],
+"imdbId": "tt0085794",
+"kind": "movie",
+"overview": "Pozbawiony talentu Rupert Pupkin (Robert De Niro) widzi siebie w roli komika estradowego. Próbuje przeniknąć w świat show-biznesu, na razie łowiąc autografy gwiazdorów. Jego bożyszczem jest znany telewizyjny komik, Jerry Langford. Przy pomocy znajomej, Mashy, udaje mu się zbliżyć do komika, podstępem wślizgując się do jego auta i prosząc o autograf. Uratowawszy go rzekomo przed awansami pełnej temperamentu Mashy, oczekuje wdzięczności. Od tej pory Pupkin nęka gwiazdora, prosząc o pomoc w zrobieniu kariery.",
+"overviewEn": "Aspiring comic Rupert Pupkin attempts to achieve success in show business by stalking his idol, a late night talk-show host who craves his own privacy.",
+"popularity": 5.01,
+"title": "Król komedii",
+"titleEn": "The King of Comedy",
+"tmdbRating": 7.8,
+"trailerKey": "0wVhCCo02P4"
 }
 },
 "movie:263109": {
@@ -26198,6 +26673,28 @@
 "trailerKey": "40wycr0oMYA"
 }
 },
+"movie:274862": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/6BQis8u6Q8U5J4EHqdyRRIE0njI.jpg",
+"genres": [
+16,
+35,
+12,
+28,
+10751
+],
+"imdbId": "tt3014284",
+"kind": "animation",
+"overview": "W pełnometrażowym filmie \"Ninjago\" do walki o Ninjago City staną: młody Lloyd, zwany również Zielonym Ninją, oraz jego przyjaciele – tajni wojownicy i Master Builderzy LEGO. Grupie przewodzi mistrz kung fu, Wu, równie mądry, co dowcipny. Bohaterowie filmu muszą pokonać złego lorda Garmadona, Najgorszego Gościa Wszech Czasów — i jednocześnie ojca samego Lloyda. To epickie starcie mecha z mechem i ojca z synem wystawi na próbę członków groźnej, choć niezdyscyplinowanej grupy współczesnych wojowników ninja. Każdy z nich będzie musiał poskromić swoje ego i uczynić wszystko, by pokazać swoją prawdziwą moc.",
+"overviewEn": "Six young ninjas are tasked with defending their island home of Ninjago. By night, they're gifted warriors using their skill and awesome fleet of vehicles to fight villains and monsters. By day, they're ordinary teens struggling against their greatest enemy....high school.",
+"popularity": 8.91,
+"title": "LEGO® Ninjago: Film",
+"titleEn": "The Lego Ninjago Movie",
+"tmdbRating": 6.5,
+"trailerKey": "LYIoEt_mZGY"
+}
+},
 "movie:276905": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -26334,6 +26831,26 @@
 "titleEn": "Love Wrecked",
 "tmdbRating": 5.2,
 "trailerKey": "4pcyz_2JMpc"
+}
+},
+"movie:279641": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/vZuAKGPq0uRyvXg0A1ONxhBQogS.jpg",
+"genres": [
+35,
+18,
+10752
+],
+"imdbId": "tt3553442",
+"kind": "movie",
+"overview": "Zmęczona rutyną reporterka Kim Baker postanawia zmienić swoje życie. Rzuca pracę za biurkiem w Nowym Jorku i podejmuje się niebezpiecznego zadania w Afganistanie. Daleko od domu, pozbawiona wygód, przeżywająca szok kulturowy Kim zaprzyjaźnia się z kochającą przygody reporterką, zwariowanym pułkownikiem i czarującym fotoreporterem, którzy pomagają jej odnaleźć się w szalonym, nowym dla niej świecie. W tym całym chaosie, Kim odkrywa w sobie prawdziwą siłę i ryzykuje wszystko, by zdobyć kolejny wielki temat.",
+"overviewEn": "Stuck in a rut, reporter Kim Baker decides to shake things up by leaving her desk job in New York and taking a dangerous assignment in Afghanistan. Far from home and completely out of her comfort zone, a culture-shocked Kim befriends an adventurous reporter Tanya Vanderpoel, a stern Colonel, and a charming photojournalist to help her navigate this crazy new world.",
+"popularity": 3.77,
+"title": "Whiskey Tango Foxtrot",
+"titleEn": null,
+"tmdbRating": 6.3,
+"trailerKey": "dxAcIWDi8ps"
 }
 },
 "movie:280": {
@@ -27628,6 +28145,22 @@
 "trailerKey": "eND72dzh7EU"
 }
 },
+"movie:306433": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": null,
+"genres": [],
+"imdbId": null,
+"kind": "movie",
+"overview": "Celebrate the magic of the season with the acclaimed soprano and special guests.",
+"overviewEn": "Celebrate the magic of the season with the acclaimed soprano and special guests.",
+"popularity": 0.01,
+"title": "Renée Fleming: Christmas in New York",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "movie:307510": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -28648,6 +29181,27 @@
 "titleEn": "My Little Pony: The Movie",
 "tmdbRating": 7.3,
 "trailerKey": "kIv_ConaZ1c"
+}
+},
+"movie:335409": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/ouU5UG8WuaR4ZlfRdGlh4v7AwPI.jpg",
+"genres": [
+10770,
+878,
+28,
+27
+],
+"imdbId": "tt3403194",
+"kind": "movie",
+"overview": "When a fracking mishap accidentally rips apart the earth’s crust, the resulting hole opens up a gaping underground water way to a vast and mysterious ocean somewhere deep below. Instantly, giant prehistoric sharks begin wending their way upward toward a murky bog in the heart of the Arkansas Bayou. Unfortunately, for a group of female prisoners on a work detail in the swamp, the deadly sharks attack without warning – pinning a hapless group of intended victims in a small deserted cabin in the heart of the wetlands. Death may be the only means of escape!",
+"overviewEn": "When a fracking mishap accidentally rips apart the earth’s crust, the resulting hole opens up a gaping underground water way to a vast and mysterious ocean somewhere deep below. Instantly, giant prehistoric sharks begin wending their way upward toward a murky bog in the heart of the Arkansas Bayou. Unfortunately, for a group of female prisoners on a work detail in the swamp, the deadly sharks attack without warning – pinning a hapless group of intended victims in a small deserted cabin in the heart of the wetlands. Death may be the only means of escape!",
+"popularity": 1.28,
+"title": "Super rekiny kontra więźniarki",
+"titleEn": "Sharkansas Women's Prison Massacre",
+"tmdbRating": 4.5,
+"trailerKey": "3KP5Iw1cVf8"
 }
 },
 "movie:335777": {
@@ -31246,6 +31800,25 @@
 "trailerKey": null
 }
 },
+"movie:39451": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/sLDoVwrzmKNdiBmykPSxaJA7uQh.jpg",
+"genres": [
+35,
+10749
+],
+"imdbId": "tt0970866",
+"kind": "movie",
+"overview": "Greg Focker (Ben Stiller) wreszcie, po latach zaczyna zdobywać szacunek swojego teścia, Jacka Byrnesa (Robert DeNiro), byłego agenta CIA. Jednak najważniejszy sprawdzian jest jeszcze przed nim. Czy Greg udowodni, że ma \"to coś\" niezbędne, by zostać następnym patriarchą domu... czy może krąg zaufania tym razem zostanie przerwany na dobre?",
+"overviewEn": "It has taken 10 years, two little Fockers with wife Pam and countless hurdles for Greg to finally get in with his tightly wound father-in-law, Jack. After the cash-strapped dad takes a job moonlighting for a drug company, Jack's suspicions about his favorite male nurse come roaring back. When Greg and Pam's entire clan descends for the twins' birthday party, Greg must prove to the skeptical Jack that he's fully capable as the man of the house.",
+"popularity": 10.5,
+"title": "Poznaj naszą rodzinkę",
+"titleEn": "Little Fockers",
+"tmdbRating": 5.7,
+"trailerKey": "N09wTU1LiPk"
+}
+},
 "movie:394759": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -32043,6 +32616,28 @@
 "trailerKey": "0IlxnwQyUIQ"
 }
 },
+"movie:413644": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/xydu6XhKVFf5FomLi9diWjoWc5d.jpg",
+"genres": [
+10751,
+16,
+35,
+12,
+878
+],
+"imdbId": "tt5715410",
+"kind": "animation",
+"overview": "Adam jest zwyczajnym, trochę nieśmiałym nastolatkiem. Pewnego dnia wyrusza na wyprawę w poszukiwaniu dawno zaginionego taty. Nie spodziewa się, że już wkrótce odkryje pewien włochaty rodzinny sekret. Otóż jego tata jest potomkiem legendarnego Yeti i od lat mieszka w puszczy. Oczywiście Adam też ma w sobie geny tej niezwykłej istoty, a to niesie ze sobą pewne niezwykłe konsekwencje. Chłopak podobnie jak jego tata posiada szczególne super moce. Wkrótce będzie musiał ich użyć, by obronić siebie i ojca przed tropicielami, którzy na zlecenie pewnej firmy futrzarskiej od lat szukają Yeti. Szykuje się wieeeelka przygoda!",
+"overviewEn": "Teenage outsider Adam sets out on an epic and daring quest to uncover the mystery behind his long-lost dad, only to find out that he is none other than the legendary Bigfoot! He has been hiding deep in the forest for years to protect himself and his family from HairCo., a giant corporation eager to run scientific experiments with his special DNA. As father and son start making up for lost time after the boy's initial disbelief, Adam soon discovers that he too is gifted with superpowers beyond his imagination. But little do they know, HairCo. is on their tail as Adam's traces have led them to Bigfoot!",
+"popularity": 4.3,
+"title": "Mała Wielka Stopa",
+"titleEn": "The Son of Bigfoot",
+"tmdbRating": 6.6,
+"trailerKey": "hNqBAdBR8_k"
+}
+},
 "movie:413852": {
 "at": "2026-11-08T11:54:44.711297+00:00",
 "meta": {
@@ -32121,6 +32716,25 @@
 "titleEn": "Arctic Dogs",
 "tmdbRating": 5.9,
 "trailerKey": "MD6u7h7Z8uo"
+}
+},
+"movie:41630": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/rSEfKLHDZKiMQWsyJIfKr9D0CaC.jpg",
+"genres": [
+35,
+10749
+],
+"imdbId": "tt1411238",
+"kind": "movie",
+"overview": "Emma (Natalie Portman) i Adam (Ashton Kutcher) przypadkowo spotykają się po latach. Ponieważ Emma cierpi na swego rodzaju \"alergię na związki\", a Adam zupełnie je odrzucił – zresztą dlatego, że jego ojciec (Kevin Kline) zaczął spotykać się z jego byłą dziewczyną - oboje decydują wyrzec się emocji, z jakimi ma się do czynienia będąc w romantycznym związku i zostać przyjaciółmi. Zero zaangażowania, kłamstw, zazdrości, wspólnych śniadań, tęsknoty... jednym słowem żadnych zobowiązań.",
+"overviewEn": "Emma is a busy doctor who sets up a seemingly perfect arrangement when she offers her best friend Adam a relationship with one rule: No strings attached. But when a fling becomes a thing, can sex friends stay best friends?",
+"popularity": 6.51,
+"title": "Sex Story",
+"titleEn": "No Strings Attached",
+"tmdbRating": 6.3,
+"trailerKey": "a9hs1VGVu7k"
 }
 },
 "movie:416905": {
@@ -33070,6 +33684,26 @@
 "trailerKey": "kYXxfBXE7OM"
 }
 },
+"movie:438799": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/sHNC8hjAu4ZKXYhG3cp8ghRZ02B.jpg",
+"genres": [
+27,
+10752,
+878
+],
+"imdbId": "tt4530422",
+"kind": "movie",
+"overview": "Na godziny przed słynnym dziś D-Day, grupa amerykańskich spadochroniarzy ląduje w okupowanej przez nazistów Francji. Zniszczony nadajnik radiowy znajduje się na szczycie ufortyfikowanego kościoła. W dążeniu do przejęcia budynku, żołnierze łączą siły z młodą Francuzką. W piwnicach kościoła natrafiają jednak na tajne nazistowskie laboratorium. Spotkają tam wrogów, jakich nikt nigdy dotąd nie widział…",
+"overviewEn": "On the eve of D-Day, a team of American paratroopers crash behind enemy lines and come face-to-face with a Nazi threat unlike any the world has ever seen.",
+"popularity": 6.28,
+"title": "Operacja Overlord",
+"titleEn": "Overlord",
+"tmdbRating": 6.7,
+"trailerKey": "USPd0vX2sdc"
+}
+},
 "movie:44027": {
 "at": "2026-11-24T15:50:28.805366+00:00",
 "meta": {
@@ -33206,7 +33840,7 @@
 }
 },
 "movie:445466": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/lneqlgbg3XUjNaeGYk8arhgzczo.jpg",
 "genres": [
@@ -33549,6 +34183,26 @@
 "trailerKey": "MKZkZr_ke_o"
 }
 },
+"movie:44862": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/TIDU7z586pmSOaTLYMurFRWAA6.jpg",
+"genres": [
+18,
+28,
+80
+],
+"imdbId": "tt1087524",
+"kind": "movie",
+"overview": "When Chance (Brian Presley) returns home after five years in jail, he is determined to escape his past, start a new life and make peace with his father, (Ed Harris, Golden Globe® winner), who is the head of the Aryan Brotherhood prison gang and serving a life sentence for murder. Upon his release, his dreams of a crime-free future begin to disintegrate when he is forced to assume his best friend's outrageous debt to a local mobster. Despite being thrust back into a world of organized fighting, drug dealing and ties to corrupt police agents, Chance falls in love with Pearl (Academy Award® nominee Taraji P. Henson) and the prospect of living a normal life seems almost within reach. But will he be able to escape the crimes of his father and his past?",
+"overviewEn": "When Chance (Brian Presley) returns home after five years in jail, he is determined to escape his past, start a new life and make peace with his father, (Ed Harris, Golden Globe® winner), who is the head of the Aryan Brotherhood prison gang and serving a life sentence for murder. Upon his release, his dreams of a crime-free future begin to disintegrate when he is forced to assume his best friend's outrageous debt to a local mobster. Despite being thrust back into a world of organized fighting, drug dealing and ties to corrupt police agents, Chance falls in love with Pearl (Academy Award® nominee Taraji P. Henson) and the prospect of living a normal life seems almost within reach. But will he be able to escape the crimes of his father and his past?",
+"popularity": 1.01,
+"title": "Once Fallen",
+"titleEn": null,
+"tmdbRating": 5.2,
+"trailerKey": "OxhMP7rzgN8"
+}
+},
 "movie:44866": {
 "at": "2026-11-24T15:50:28.805366+00:00",
 "meta": {
@@ -33865,7 +34519,7 @@
 }
 },
 "movie:454992": {
-"at": "2026-11-06T20:52:16.000365+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/9CqzJn0nLaDNM6QWfGkuox2Oi93.jpg",
 "genres": [
@@ -33877,7 +34531,7 @@
 "kind": "movie",
 "overview": "Audrey (Mila Kunis) i Morgan (Kate McKinnon) to dwie przyjaciółki z Los Angeles. Trzydziestolatki niespodziewane zostają wplątane w międzynarodową aferę kryminalną, kiedy okazuje się, że były chłopak Audrey jest tajnym super-agentem, którego tropem podąża oddział zawodowych zabójców. Ku własnemu zdumieniu dziewczyny wskoczą w sam środek akcji, próbując uratować świat, jednocześnie uciekając przez Europę przed niebezpiecznymi przestępcami oraz pewnym czarującym, acz lekko podejrzanym brytyjskim agentem.",
 "overviewEn": "A couple of thirtysomething best friends unwittingly become entangled in an international conspiracy when one’s ex-boyfriend shows up at their apartment with a team of deadly assassins on his trail.",
-"popularity": 7.39,
+"popularity": 6.4,
 "title": "Szpieg, który Mnie Rzucił",
 "titleEn": "The Spy Who Dumped Me",
 "tmdbRating": 6.4,
@@ -34135,6 +34789,24 @@
 "titleEn": "The Haunted House on Kirby Road",
 "tmdbRating": null,
 "trailerKey": "rL0Xh0qQ_M4"
+}
+},
+"movie:461195": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/21QIYVPDAHxuSyOZLoaHjOKXJo5.jpg",
+"genres": [
+18
+],
+"imdbId": "tt4771568",
+"kind": "movie",
+"overview": "Po śmierci ciężarnej żony Robert (Kipan Rothbury) odrzuca wiarę w Boga i w ramach zemsty rzuca wyzwanie samemu Diabłu. Film porusza szeroko dyskutowane tematy, takie jak: aborcja, celibat, spowiedź w obliczu zbrodni czy kryzys wiary.",
+"overviewEn": "After the death of his pregnant wife, a religious man rejects his Faith, and mockingly challenges God and the Devil as he struggles with the desire for revenge.",
+"popularity": 0.35,
+"title": "Szatańskie starcie",
+"titleEn": "Sacred Heart",
+"tmdbRating": null,
+"trailerKey": "p8ex8SOjjmg"
 }
 },
 "movie:4614": {
@@ -34548,6 +35220,24 @@
 "titleEn": "Black Cop",
 "tmdbRating": null,
 "trailerKey": "xHLDGsZRELA"
+}
+},
+"movie:472815": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/z1VcsfkSHhByeqloNnu7m0YRB9v.jpg",
+"genres": [
+35
+],
+"imdbId": "tt7070818",
+"kind": "movie",
+"overview": "Josh Duhamel w roli głównej w tej dzikiej i zabawnej komedii, w której wszystkie chwyty są dozwolone. Wieloletni przyjaciele spotykają się po pięcioletniej przerwie z inicjatywy Boba, znanego jako „Bobfather”, by wziąć udział w zabawie o nazwie „wyzwanie dla kumpla” - szalonych i absurdalnych wyzwaniach z nagrodą główną w wysokości 150 000 $. Wszystko może się zdarzyć, gdy zdeterminowani kumple walczą, drapią i imprezują, by zgarnąć wielką kasę.",
+"overviewEn": "After six lifelong friends have a five-year falling out, “The Bobfather”, reunites his pals for the Buddy Games, an insane competition of absurd physical and mental challenges with the chance to win a $150,000 pot. Now all bets are off, as the determined dudes' fight, claw, and party for the big bucks.",
+"popularity": 3.48,
+"title": "Wyzwanie dla kumpla",
+"titleEn": "Buddy Games",
+"tmdbRating": 5.2,
+"trailerKey": "jDW2AUrTq-E"
 }
 },
 "movie:47282": {
@@ -35462,6 +36152,25 @@
 "titleEn": "Talking Heads",
 "tmdbRating": 7.7,
 "trailerKey": null
+}
+},
+"movie:491418": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/hgESQ2sK21j22Yode4w99jfwj44.jpg",
+"genres": [
+35,
+18
+],
+"imdbId": "tt7401588",
+"kind": "movie",
+"overview": "Kiedy Pete i Ellie postanawiają założyć rodzinę, trafiają w sam środek skomplikowanego, wymagającego świata adopcji. Wkrótce spotykają troje rodzeństwa, w tym zbuntowaną piętnastolatkę i w ciągu jednego dnia z bezdzietnej pary stają się rodziną dla aż trojga dzieci. Teraz Pete i Ellie muszą szybko nauczyć się nawiązywać kontakt z dziećmi, aby stać się prawdziwą rodziną. Towarzyszy temu mnóstwo nieoczekiwanych, zabawnych sytuacji i zwrotów akcji.",
+"overviewEn": "When Pete and Ellie decide to start a family, they stumble into the world of foster care adoption. They hope to take in one small child but when they meet three siblings, including a rebellious 15 year old girl, they find themselves speeding from zero to three kids overnight.",
+"popularity": 5.94,
+"title": "Rodzina od zaraz",
+"titleEn": "Instant Family",
+"tmdbRating": 7.5,
+"trailerKey": "IUfZq3DUd3Y"
 }
 },
 "movie:491926": {
@@ -37055,6 +37764,26 @@
 "trailerKey": "6OkJht5KB-I"
 }
 },
+"movie:532293": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/u7DwcSpTxI1L2UpSF2Bv4HF6oxz.jpg",
+"genres": [
+16,
+10751,
+14
+],
+"imdbId": "tt7105440",
+"kind": "animation",
+"overview": "Emmy to dziewczynka jakich wiele. No może nie do końca. Po pierwsze jest księżniczką, a po drugie... posiada niezwykły dar. Jako jedyna w całym królestwie potrafi rozmawiać z końmi. Dopóki w jej życiu nie pojawiła się irytująca kuzynka Gizana, było ono pozbawione większych trosk. Teraz razem mają przygotowywać się do pełnienia oficjalnych dworskich ról. Czy bycie \"dorosłą” księżniczką da się pogodzić z dziecięcymi marzeniami? Mimo niesprzyjających okoliczności Emmy zrobi wszystko, by nie utracić swojego daru i zachować najwspanialszych przyjaciół.",
+"overviewEn": "Princess Emmy has a secret gift – she is the only one in the kingdom of Kandis who can speak to horses. She has a wonderful time with her best friends, a stable full of amazing horses. When her scheming cousin, Gizana, appears, Emmy’s chance to become an officially inaugurated princess is threatened. She must undergo a test for the right to keep her special gift.",
+"popularity": 0.77,
+"title": "Księżniczka Emmy",
+"titleEn": "Princess Emmy",
+"tmdbRating": null,
+"trailerKey": "Lr5KTOv1NQo"
+}
+},
 "movie:533535": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -38085,6 +38814,26 @@
 "titleEn": "Christmas with a Prince",
 "tmdbRating": 5.6,
 "trailerKey": "8Mx8cUNfNCE"
+}
+},
+"movie:567788": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/7nYiblQqOpIaqkJy2uFKN1Kgr4G.jpg",
+"genres": [
+16,
+35,
+10751
+],
+"imdbId": "tt9558946",
+"kind": "animation",
+"overview": "In this \"Oddbods\" special, Bubbles's latest invention, the Naughty-or-Nice Machine, zaps Santa Claus, jeopardising the whole festive Christmas season.",
+"overviewEn": "In this \"Oddbods\" special, Bubbles's latest invention, the Naughty-or-Nice Machine, zaps Santa Claus, jeopardising the whole festive Christmas season.",
+"popularity": 0.79,
+"title": "Oddbods: Świąteczne szaleństwo",
+"titleEn": "Oddbods: The Festive Menace",
+"tmdbRating": null,
+"trailerKey": "__9tvDNvcBc"
 }
 },
 "movie:567811": {
@@ -41260,7 +42009,7 @@
 }
 },
 "movie:669659": {
-"at": "2026-11-24T15:50:28.805366+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/oqtAlHqntNqjzDXbwu2KCkSkKxz.jpg",
 "genres": [
@@ -41271,7 +42020,7 @@
 "kind": "movie",
 "overview": "Zrzędliwy, emerytowany pisarz niechętnie wyrusza w trasę promocyjną swojej ostatniej książki, aby pomóc młodemu wydawcy.",
 "overviewEn": "A cranky, retired author reluctantly embarks on a final book tour to help out a young publisher.",
-"popularity": 1.49,
+"popularity": 1.84,
 "title": "Jak stworzyć besteller",
 "titleEn": "Best Sellers",
 "tmdbRating": 6.3,
@@ -44944,7 +45693,7 @@
 }
 },
 "movie:804370": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
 "genres": [
@@ -44957,7 +45706,7 @@
 "kind": "animation",
 "overview": "A co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu, traci kontrolę i spada w przeszłość w roku 2075. Iris, mała dziewczynka w jego wieku, widziała, jak spada z nieba. Przyjmuje go i będzie mu pomagać wszelkimi sposobami, aby mógł wrócić do domu...",
 "overviewEn": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era.",
-"popularity": 3.86,
+"popularity": 3.76,
 "title": "Arco",
 "titleEn": null,
 "tmdbRating": 7.5,
@@ -46837,6 +47586,27 @@
 "trailerKey": null
 }
 },
+"movie:852981": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/vPQ9BqIXvBqMf0VU1HyRmFBySwY.jpg",
+"genres": [
+53,
+9648,
+80,
+18
+],
+"imdbId": "tt10572658",
+"kind": "movie",
+"overview": "Pogrążony w żałobie ojciec zmaga się z obskurnym, manipulacyjnym światem windykacji, walcząc jednocześnie z demonami swojej przeszłości.",
+"overviewEn": "A grieving father grapples with the seedy, manipulative world of high stakes debt collection while struggling to shed the tragedies of his past. He find's  himself pitted against his best friend with troubling consequences.",
+"popularity": 1.38,
+"title": "Windykator",
+"titleEn": "Payback - The Debt Collector",
+"tmdbRating": 5.2,
+"trailerKey": "vP7gAk18DBc"
+}
+},
 "movie:853": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -46985,6 +47755,25 @@
 "titleEn": "Saving Private Ryan",
 "tmdbRating": 8.2,
 "trailerKey": "y4SA9yUDgW8"
+}
+},
+"movie:8583": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/nT6udCjGaYih9VUZQU7xnwX99RK.jpg",
+"genres": [
+18,
+10749
+],
+"imdbId": "tt0118892",
+"kind": "movie",
+"overview": "W XVI-wiecznej Wenecji jedynie kurtyzany mogły się kształcić. Tę drogę wybiera Weronika, kiedy jej ukochany poślubia wyznaczoną mu przez rodziców arystokratkę.",
+"overviewEn": "Veronica is brilliant, gifted and beautiful, but the handsome aristocrat she loves, Marco Venier, cannot marry her because she is penniless and of questionable family. So Veronica's mother, Paola, teaches her to become a courtesan, one of the exotic companions favored by the richest and most powerful Venetian men. Veronica courageously uses her charms to change destiny -- and to give herself a chance at true love.",
+"popularity": 3.75,
+"title": "Niebezpieczna piękność",
+"titleEn": "Dangerous Beauty",
+"tmdbRating": 7.0,
+"trailerKey": "n_g4qspx3es"
 }
 },
 "movie:85905": {
@@ -47527,6 +48316,24 @@
 "trailerKey": null
 }
 },
+"movie:87818": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/9bOjEovR9cdiFUYwZY7fyfNGWyL.jpg",
+"genres": [
+35
+],
+"imdbId": "tt1333125",
+"kind": "movie",
+"overview": "Twórcy \"Sposobu na blondynkę\" oraz \"Głupiego i głupszego\" zapraszają na serię krótkich filmów komediowych w wykonaniu 11 różnych reżyserów. Mega obsada, mega skandal, mega komedia! Wymieszaj najzabawniejszych reżyserów kina, dodaj największe gwiazdy współczesnego kina, dopraw pierwszorzędnym poczuciem humoru, a na końcu usuń wszystkie zahamowania i bariery. A teraz… odsuń się i pękaj ze śmiechu!",
+"overviewEn": "A series of interconnected short films are the backdrop for a maniac screenwriter who pitches insane storylines featuring some of Hollywood's biggest and brightest.  In some countries, like the United Kingdom and the Netherlands, the structure differs. Instead of a pitch, the films are connected by a group of three teenagers searching for the most banned film in the world, Movie 43, which will ultimately lead to the destruction of civilization.",
+"popularity": 5.65,
+"title": "Movie 43",
+"titleEn": null,
+"tmdbRating": 4.7,
+"trailerKey": "RrvFBjsglA4"
+}
+},
 "movie:878607": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -47638,6 +48445,25 @@
 "titleEn": "Smile",
 "tmdbRating": 6.7,
 "trailerKey": "-8d987Wtkxs"
+}
+},
+"movie:8845": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/ihBDaN7OwT7D9DVri8SmxCnuRLB.jpg",
+"genres": [
+28,
+53
+],
+"imdbId": "tt0105690",
+"kind": "movie",
+"overview": "Okręt amerykańskiej marynarki wojennej wiozący nuklearny ładunek wyrusza w swój ostatni rejs po Pacyfiku. Drugi oficer (Gary Busey) i eks - agent CIA (Tommy Lee Jones) uknuli spisek, by sterroryzować załogę i przejąć bezcenny śmiercionośny ładunek. Ale na pokładzie znajduje się jeden człowiek, który może powstrzymać szaleńców. Okrętowy kucharz Casey Ryback (Steven Seagal), w przeszłości wyborowy agent do zadań specjalnych, oprócz świetnych przepisów kulinarnych zna super-przepis na super-skomplikowane sytuacje.  [opis dystrybutora dvd]",
+"overviewEn": "A disgruntled ex-CIA operative, his assistant and their assembled group of terrorists seize a battleship with nuclear blackmail in mind. They've planned for every contingency but ignore the ship's cook, former Navy SEAL Casey Ryback—an error that could be fatal.",
+"popularity": 5.79,
+"title": "Liberator",
+"titleEn": "Under Siege",
+"tmdbRating": 6.3,
+"trailerKey": "yvBwrhI8fR8"
 }
 },
 "movie:885121": {
@@ -48743,6 +49569,24 @@
 "trailerKey": null
 }
 },
+"movie:93077": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/gsv3MgUCs3sMk5XtMZmmt7ccnm3.jpg",
+"genres": [
+53
+],
+"imdbId": "tt1745958",
+"kind": "movie",
+"overview": "Student antropologii zaprasza znajomych oraz profesora na opuszczone ranczo swojej rodziny, aby przeprowadzić starożytny rytuał.",
+"overviewEn": "Anthropology students and their professor experience terror when they visit a sacred burial ground.",
+"popularity": 1.53,
+"title": "Rytuał przejścia",
+"titleEn": "Rites of Passage",
+"tmdbRating": 4.9,
+"trailerKey": "9mLi1LwznwA"
+}
+},
 "movie:931102": {
 "at": "2026-11-24T15:50:28.805366+00:00",
 "meta": {
@@ -48783,7 +49627,7 @@
 }
 },
 "movie:931285": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/4EAAwpylq313qrDqpCxulUrXBNF.jpg",
 "genres": [
@@ -48902,7 +49746,7 @@
 }
 },
 "movie:936075": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
 "genres": [
@@ -48913,7 +49757,7 @@
 "kind": "movie",
 "overview": "Film pokazuje historię Michaela Jacksona nie tylko przez pryzmat jego muzyki - od momentu, gdy został odkryty jako wokalista Jackson Five, aż po czasy, gdy stał się wizjonerem i dążył do tego, by zostać największym artystą rozrywkowym na świecie. Oprócz życia prywatnego, film przywołuje też jego najsłynniejsze występy z początków solowej kariery, dając widzom wyjątkową okazję, by zobaczyć Michaela Jacksona jak nigdy dotąd. To tutaj zaczyna się jego historia.",
 "overviewEn": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
-"popularity": 30.44,
+"popularity": 31.03,
 "title": "Michael",
 "titleEn": null,
 "tmdbRating": 8.6,
@@ -49358,7 +50202,7 @@
 }
 },
 "movie:950028": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
 "genres": [
@@ -51069,7 +51913,7 @@
 }
 },
 "tv:101352": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
 "genres": [
@@ -51088,7 +51932,7 @@
 }
 },
 "tv:103540": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
 "genres": [
@@ -51109,7 +51953,7 @@
 }
 },
 "tv:105009": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
 "genres": [
@@ -51122,7 +51966,7 @@
 "kind": "series",
 "overview": "Po tym, jak gang Tokyo Manji zabija byłą dziewczynę Takemichiego Hanagaki, w mężczyźnie coś pęka i marzy on, aby nigdy nie doszło do tej tragedii. Zdecydowanie może ułatwić mu to niespodziewana podróż w czasie do przeszłości — wtedy, gdy on i jego była dziewczyna byli jeszcze parą. Chcąc uratować ukochaną za wszelką cenę, Takemichi zaczyna piąć się w górę po stopniach w gangu, który za dwanaście lat ma być odpowiedzialny za morderstwo ważnej dla niego osoby.",
 "overviewEn": "Takemichi Hanagaki is a freelancer that’s reached the absolute pits of despair in his life. He finds out that the only girlfriend he ever had, in middle school, Hinata Tachibana, had been killed by the ruthless Tokyo Manji Gang. The day after hearing about her death, he’s standing on the station platform and ends up being pushed over onto the tracks by a herd of people. He closes his eyes thinking he’s about to die, but when he opens his eyes back up, he somehow had gone back in time 12 years. Now that he’s back living the best days of his life, Takemichi decides to get revenge on his life.",
-"popularity": 49.77,
+"popularity": 50.12,
 "title": "Tokyo Revengers",
 "titleEn": null,
 "tmdbRating": 8.4,
@@ -51130,7 +51974,7 @@
 }
 },
 "tv:107113": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
 "genres": [
@@ -51150,7 +51994,7 @@
 }
 },
 "tv:108255": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
 "genres": [
@@ -51261,7 +52105,7 @@
 }
 },
 "tv:112922": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/A7CNCA6bbYfLmSec9UOaMqo5vY3.jpg",
 "genres": [
@@ -51299,7 +52143,7 @@
 }
 },
 "tv:117488": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
 "genres": [
@@ -51450,7 +52294,7 @@
 }
 },
 "tv:125935": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
 "genres": [
@@ -51468,7 +52312,7 @@
 }
 },
 "tv:126027": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/p5FOkor90VRBJEEhUMFdFdkixfe.jpg",
 "genres": [
@@ -51508,7 +52352,7 @@
 }
 },
 "tv:127635": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
 "genres": [
@@ -51625,7 +52469,7 @@
 }
 },
 "tv:130853": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
 "genres": [
@@ -51659,6 +52503,24 @@
 "titleEn": "The Empress",
 "tmdbRating": 7.7,
 "trailerKey": "_uoZ8JoI-90"
+}
+},
+"tv:132156": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/k1huLkUD5pjYW3k1hLHfVWXHU2z.jpg",
+"genres": [
+35
+],
+"imdbId": "tt12994356",
+"kind": "series",
+"overview": "Certyfikowany czyściciel Paul Wickstead zawodowo usuwa wszelkie ślady zbrodni.",
+"overviewEn": "After CSI have done their stuff, the cleaner mops up the grisly remains. For Wicky, a bloodbath and the pub is all in a day's work.",
+"popularity": 9.87,
+"title": "Czyściciel",
+"titleEn": "The Cleaner",
+"tmdbRating": 7.0,
+"trailerKey": "4_xaJ7eKBLE"
 }
 },
 "tv:132716": {
@@ -51785,7 +52647,7 @@
 }
 },
 "tv:139434": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/5iOySYfc1vV8nDvmqWQ0sHk7q2q.jpg",
 "genres": [
@@ -51796,7 +52658,7 @@
 "kind": "doc_series",
 "overview": "Abandoned in the swedish wilderness seven candidates struggle to survive for seven days. Everybody has to get along with seven previously selected items and the clothes they are wearing. Who remains after seven days and collected the most points in the challenges of the day wins. No camera crew, no contact to the outer world, complete isolation.",
 "overviewEn": "Abandoned in the swedish wilderness seven candidates struggle to survive for seven days. Everybody has to get along with seven previously selected items and the clothes they are wearing. Who remains after seven days and collected the most points in the challenges of the day wins. No camera crew, no contact to the outer world, complete isolation.",
-"popularity": 10.23,
+"popularity": 9.8,
 "title": "7 vs. Wild",
 "titleEn": null,
 "tmdbRating": 8.3,
@@ -51804,7 +52666,7 @@
 }
 },
 "tv:14447": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jZhbWvp8tNrCA1zTyQQGPh0kabG.jpg",
 "genres": [
@@ -51822,7 +52684,7 @@
 }
 },
 "tv:14750": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/pmB8uYJF1WKQCZnJjhnAx2IJjhk.jpg",
 "genres": [
@@ -51840,7 +52702,7 @@
 }
 },
 "tv:153312": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
 "genres": [
@@ -51857,6 +52719,24 @@
 "titleEn": "Tulsa King",
 "tmdbRating": 8.3,
 "trailerKey": "aaQSScwZPbA"
+}
+},
+"tv:153720": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/lE1KM0vBd61lho2O0qdPxEa8CYm.jpg",
+"genres": [
+10764
+],
+"imdbId": "tt14950732",
+"kind": "series",
+"overview": "„The Weakest Link” to brytyjski teleturniej łączący wiedzę ogólną, strategię i presję czasu. Gracze wspólnie budują łańcuch poprawnych odpowiedzi, by zgromadzić jak najwyższą pulę – każda pomyłka zrywa łańcuch i zeruje rundę, chyba że ktoś wcześniej „zabankuje” zdobyte pieniądze. Po każdej rundzie uczestnicy głosują, kto był „najsłabszym ogniwem”, oceniając zarówno wyniki, jak i wpływ na drużynę. Charakterystycznym elementem programu jest ostry, ironiczny styl prowadzących – od Anne Robinson po Romesha Ranganathana – oraz słynne pożegnanie: „You are the Weakest Link, goodbye!”. W finale dwóch najlepszych graczy staje do pojedynku „head‑to‑head”, walcząc o całą zgromadzoną kwotę.",
+"overviewEn": "Romesh Ranganathan takes charge of the back-stabbing big money game show. Can the contestants create a chain of answers and avoid the boot?",
+"popularity": 14.8,
+"title": "Najsłabsze ogniwo",
+"titleEn": "The Weakest Link",
+"tmdbRating": null,
+"trailerKey": null
 }
 },
 "tv:153864": {
@@ -51879,7 +52759,7 @@
 }
 },
 "tv:154521": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
 "genres": [
@@ -51897,7 +52777,7 @@
 }
 },
 "tv:1549": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
 "genres": [
@@ -51907,7 +52787,7 @@
 "kind": "series",
 "overview": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
 "overviewEn": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
-"popularity": 108.08,
+"popularity": 109.49,
 "title": "WWE Friday Night SmackDown",
 "titleEn": null,
 "tmdbRating": 7.4,
@@ -51972,9 +52852,9 @@
 }
 },
 "tv:157061": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
-"backdropPath": "/s6lA7O0fD2SQzsBzY2GQRWPuHWb.jpg",
+"backdropPath": "/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
 "genres": [
 9648,
 80,
@@ -52052,7 +52932,7 @@
 }
 },
 "tv:1711": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/d1MtRbMampXOZ7il2dDF6fDTTNU.jpg",
 "genres": [
@@ -52126,7 +53006,7 @@
 }
 },
 "tv:1877": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
 "genres": [
@@ -52275,6 +53155,27 @@
 "trailerKey": null
 }
 },
+"tv:1981": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/ueZFcwAUvkjyAB9beaiqJyg0M8H.jpg",
+"genres": [
+35,
+18,
+9648,
+10765
+],
+"imdbId": "tt0158552",
+"kind": "series",
+"overview": "Serial opowiada o przygodach trzech sióstr czarownic mieszkających w San Francisco. Jak to czarownice posiadają nadprzyrodzone moce, które pomagają im w walce z siłami zła (każda dysponuje innymi zdolnościami). Oprócz problemów z czarownikami, demonami i innymi potworami serial przedstawia ich codzienne problemy życiowe.",
+"overviewEn": "Three sisters (Prue, Piper and Phoebe) reunite and unlock their powers to become the Charmed Ones, the most powerful good witches of all time, whose prophesied destiny is to protect innocent lives from evil beings such as demons and warlocks. Each sister possesses unique magical powers that grow and evolve, while they attempt to maintain normal lives in modern day San Francisco. ",
+"popularity": 119.11,
+"title": "Czarodziejki",
+"titleEn": "Charmed",
+"tmdbRating": 8.1,
+"trailerKey": null
+}
+},
 "tv:201596": {
 "at": "2026-11-16T13:36:17.243003+00:00",
 "meta": {
@@ -52385,7 +53286,7 @@
 }
 },
 "tv:207347": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
 "genres": [
@@ -52442,7 +53343,7 @@
 }
 },
 "tv:208921": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
 "genres": [
@@ -52460,7 +53361,7 @@
 }
 },
 "tv:209504": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/lMIIAqdNUOiyIDlqs8p9H3SHj0G.jpg",
 "genres": [
@@ -52479,7 +53380,7 @@
 }
 },
 "tv:210062": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/pPmETt0honNWgqtmNNUSq9t10fx.jpg",
 "genres": [
@@ -52498,7 +53399,7 @@
 }
 },
 "tv:211288": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
 "genres": [
@@ -52535,7 +53436,7 @@
 }
 },
 "tv:212440": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/vwP8lTgiscnRzbaTucRRzXHpy4G.jpg",
 "genres": [
@@ -52554,7 +53455,7 @@
 }
 },
 "tv:213194": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/a4FHdQfPGT1T2w4DYUEGgRMxSgZ.jpg",
 "genres": [
@@ -52647,7 +53548,7 @@
 }
 },
 "tv:216467": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
 "genres": [
@@ -52659,7 +53560,7 @@
 "kind": "series",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 44.24,
+"popularity": 44.65,
 "title": "Misja: Rodzina Yozakura",
 "titleEn": "Mission: Yozakura Family",
 "tmdbRating": 7.5,
@@ -52743,7 +53644,7 @@
 }
 },
 "tv:218347": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
 "genres": [
@@ -52834,7 +53735,7 @@
 }
 },
 "tv:223397": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
 "genres": [
@@ -52873,7 +53774,7 @@
 }
 },
 "tv:224330": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
 "genres": [
@@ -52883,7 +53784,7 @@
 "kind": "series",
 "overview": "Aby wygrać nagrodę, która odmieni ich życie, pary udają się do prawdziwego raju na Ziemi i stawiają czoła najróżniejszym wyzwaniom z pomocą… teściowych.",
 "overviewEn": "To win a life-changing prize, couples embark on a journey to an earthly paradise and confront challenges with the assistance of their mothers-in-law.",
-"popularity": 5.76,
+"popularity": 5.25,
 "title": "Wakacje z teściową",
 "titleEn": "Stranded with My Mother-in-Law",
 "tmdbRating": null,
@@ -52985,7 +53886,7 @@
 }
 },
 "tv:230003": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/wTVcYDdghQNroQLuBnae9cDp2va.jpg",
 "genres": [
@@ -53063,7 +53964,7 @@
 }
 },
 "tv:231082": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/rZNPOAJLqFu1VQsQxZOhHc66PzY.jpg",
 "genres": [
@@ -53081,7 +53982,7 @@
 }
 },
 "tv:231730": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/cHznGpISn6Uxy9EyLel5eX7WrXG.jpg",
 "genres": [
@@ -53156,7 +54057,7 @@
 }
 },
 "tv:234310": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/oWHbBNiTU2vhRSXh0iZ8E7YBUsj.jpg",
 "genres": [
@@ -53167,7 +54068,7 @@
 "kind": "series",
 "overview": "Gdy córka Klattów znika, jej rodzice biorą sprawy w swoje ręce i obmyślają szalony plan: będą śledzić sąsiadów. W miarę jak coraz lepiej poznają tajniki szpiegostwa, jeden po drugim na jaw wychodzą szokujące sekrety.",
 "overviewEn": "After the Klatts' daughter goes missing, they take matters into their own hands and hatch a wild plan: Spy on the neighborhood. As they make their way into small-time espionage, shocking secrets come to light one by one.",
-"popularity": 17.42,
+"popularity": 17.56,
 "title": "Gdzie jest Wanda?",
 "titleEn": "Where's Wanda?",
 "tmdbRating": 6.6,
@@ -53193,7 +54094,7 @@
 }
 },
 "tv:235904": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/tWunElWzuQKWCkJcyXk3QQ3b3i2.jpg",
 "genres": [
@@ -53212,7 +54113,7 @@
 }
 },
 "tv:237077": {
-"at": "2026-11-26T23:48:51.786356+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/kmc2ubUpMu663nSPw2Kf59Wbue9.jpg",
 "genres": [
@@ -53222,7 +54123,7 @@
 "kind": "doc_series",
 "overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
 "overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
-"popularity": 1.3,
+"popularity": 1.61,
 "title": "Niewyobrażalne",
 "titleEn": "Uncanny",
 "tmdbRating": null,
@@ -53230,7 +54131,7 @@
 }
 },
 "tv:237241": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -53248,7 +54149,7 @@
 }
 },
 "tv:238108": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/fZXW2QPESgq0nls3KI8KmpN94RI.jpg",
 "genres": [
@@ -53287,7 +54188,7 @@
 }
 },
 "tv:238820": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jvsQkpUJhv6db9uCB0bZzoDgdPN.jpg",
 "genres": [
@@ -53355,7 +54256,7 @@
 }
 },
 "tv:243360": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
 "genres": [
@@ -53376,7 +54277,7 @@
 }
 },
 "tv:243875": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
 "genres": [
@@ -53433,7 +54334,7 @@
 }
 },
 "tv:245841": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
 "genres": [
@@ -53470,7 +54371,7 @@
 }
 },
 "tv:247634": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/csmPiAn5MJ0Y8qPDLCBsPbSADEG.jpg",
 "genres": [
@@ -53507,7 +54408,7 @@
 }
 },
 "tv:247769": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
 "genres": [
@@ -53518,7 +54419,7 @@
 "kind": "series",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 20.96,
+"popularity": 20.84,
 "title": "The Great Indian Kapil Show",
 "titleEn": null,
 "tmdbRating": 7.2,
@@ -53526,7 +54427,7 @@
 }
 },
 "tv:248830": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
 "genres": [
@@ -53545,7 +54446,7 @@
 }
 },
 "tv:249522": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
 "genres": [
@@ -53600,7 +54501,7 @@
 }
 },
 "tv:250670": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
 "genres": [
@@ -53674,7 +54575,7 @@
 }
 },
 "tv:253666": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/5EAW4TamNAckZPNBy3ZI6ii7Ng9.jpg",
 "genres": [
@@ -53692,7 +54593,7 @@
 }
 },
 "tv:253811": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
 "genres": [
@@ -53704,7 +54605,7 @@
 "kind": "series",
 "overview": "Shiki, którego przybrany ojciec ginie z rąk zabójcy z agencji Momotarou, przysięga zemstę. Zanim jednak będzie mógł ją spełnić, musi nauczyć się panować nad niedawno przebudzonym dziedzictwem Oni i opanować potężną, lecz niebezpieczną moc. Wciągnięty w odwieczny konflikt między Oni a Momotarou, Shiki staje przed wyborem, który zadecyduje o jego losie i przyszłości obu światów.",
 "overviewEn": "After a Momotaro assassin suddenly kills his adoptive father, Shiki vows to avenge him. But first, he must learn to control his newly awakened Oni blood.",
-"popularity": 25.53,
+"popularity": 24.8,
 "title": "Tougen Anki",
 "titleEn": null,
 "tmdbRating": 7.7,
@@ -53730,7 +54631,7 @@
 }
 },
 "tv:254514": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
 "genres": [
@@ -53740,7 +54641,7 @@
 "kind": "series",
 "overview": "James i Oliver Phelps są gospodarzami programu, w którym duety piekarzy tworzą jadalne eksponaty na planach zdjęciowych filmów o Harrym Potterze.",
 "overviewEn": "Pairs of professional bakers compete to create spellbinding edible showpieces on the actual sets where the Harry Potter films were made.",
-"popularity": 9.81,
+"popularity": 11.19,
 "title": "Harry Potter: Magiczne wypieki",
 "titleEn": "Harry Potter: Wizards of Baking",
 "tmdbRating": 7.9,
@@ -53766,7 +54667,7 @@
 }
 },
 "tv:254630": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
 "genres": [
@@ -53786,7 +54687,7 @@
 }
 },
 "tv:255055": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
 "genres": [
@@ -53880,7 +54781,7 @@
 }
 },
 "tv:256711": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
 "genres": [
@@ -53938,7 +54839,7 @@
 }
 },
 "tv:258742": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg",
 "genres": [
@@ -53975,7 +54876,7 @@
 }
 },
 "tv:259140": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
 "genres": [
@@ -53996,7 +54897,7 @@
 }
 },
 "tv:259909": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
 "genres": [
@@ -54147,7 +55048,7 @@
 }
 },
 "tv:272947": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/rTtg4ENjDclbvYP0w5nygSaCEYN.jpg",
 "genres": [
@@ -54204,7 +55105,7 @@
 }
 },
 "tv:2734": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
 "genres": [
@@ -54223,8 +55124,27 @@
 "trailerKey": "O53wYUc_fA4"
 }
 },
+"tv:273408": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/67j55sFl8ZNXOQ7wVkLEFaJsBXl.jpg",
+"genres": [
+35,
+10764
+],
+"imdbId": "tt33842637",
+"kind": "series",
+"overview": "Pro athletes in disguise! Eli Manning enlists superstar athletes to fool unsuspecting fans & teammates in this hilarious documentary prank series.",
+"overviewEn": "Pro athletes in disguise! Eli Manning enlists superstar athletes to fool unsuspecting fans & teammates in this hilarious documentary prank series.",
+"popularity": 3.38,
+"title": "Eli Manning Presents: The Undercovers",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "tv:273801": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
 "genres": [
@@ -54235,7 +55155,7 @@
 "kind": "series",
 "overview": "Serial komediowy przedstawia najdziwniejsze historie ze Słonecznego Stanu – odtworzone przez ulubionych aktorów Hollywood.",
 "overviewEn": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
-"popularity": 12.17,
+"popularity": 13.04,
 "title": "Człowieku, to jest Floryda",
 "titleEn": "It's Florida, Man.",
 "tmdbRating": 5.5,
@@ -54243,7 +55163,7 @@
 }
 },
 "tv:273866": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
 "genres": [
@@ -54254,7 +55174,7 @@
 "kind": "series",
 "overview": "Mary postanawia wyjść z cienia sióstr i wyrusza w podróż z Meryton do Londynu i Krainy Jezior. Jej dążenie do niezależności prowadzi do nieoczekiwanej historii miłosnej w epoce regencji.",
 "overviewEn": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
-"popularity": 8.19,
+"popularity": 8.99,
 "title": "Ta inna siostra Bennet",
 "titleEn": "The Other Bennet Sister",
 "tmdbRating": 8.2,
@@ -54338,7 +55258,7 @@
 }
 },
 "tv:275139": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/roUD5m2nj6k88azMFsiqBae29cr.jpg",
 "genres": [
@@ -54397,7 +55317,7 @@
 }
 },
 "tv:276021": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/sIE9fqOtxCImHPdNiP4CWHheLd1.jpg",
 "genres": [
@@ -54553,7 +55473,7 @@
 }
 },
 "tv:283428": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
 "genres": [
@@ -54572,7 +55492,7 @@
 }
 },
 "tv:283579": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/p7hlNqTj9clI0F9qzqnEFsvaSL.jpg",
 "genres": [
@@ -54698,7 +55618,7 @@
 }
 },
 "tv:286277": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/bU61zseAE4I4S9uu4cUHFa1kP1H.jpg",
 "genres": [
@@ -54792,6 +55712,24 @@
 "trailerKey": null
 }
 },
+"tv:288672": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+"genres": [
+18
+],
+"imdbId": "tt36475261",
+"kind": "series",
+"overview": "Pomimo kiepskiego pierwszego wrażenia między Elizabeth Bennet a panem Darcym rodzi się uczucie w świeżej, a przy tym wiernej adaptacji klasycznej powieści.",
+"overviewEn": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+"popularity": 50.19,
+"title": "Duma i uprzedzenie",
+"titleEn": "Pride and Prejudice",
+"tmdbRating": null,
+"trailerKey": "_A8hp6afV-0"
+}
+},
 "tv:289214": {
 "at": "2026-11-22T21:01:57.442934+00:00",
 "meta": {
@@ -54811,7 +55749,7 @@
 }
 },
 "tv:289560": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
 "genres": [
@@ -54830,7 +55768,7 @@
 }
 },
 "tv:290388": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/oIcCYbSJKv8wUjT5uxj79jsR5ru.jpg",
 "genres": [
@@ -54848,7 +55786,7 @@
 }
 },
 "tv:290564": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/u33XkP4bARiOCW72AvrQU2MT6ls.jpg",
 "genres": [
@@ -54866,7 +55804,7 @@
 }
 },
 "tv:290856": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
 "genres": [
@@ -54995,9 +55933,9 @@
 }
 },
 "tv:292741": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
-"backdropPath": "/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
+"backdropPath": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
 "genres": [
 80,
 18,
@@ -55007,7 +55945,7 @@
 "kind": "series",
 "overview": "Gdy jedna z ofiar seryjnego zabójcy Jurka Waltera niespodziewanie okazuje się żywa, detektyw Jonah Lynn rozpoczyzna wyścig z czasem, by odnaleźć drugą zaginioną osobę. Jego podopieczna Saga Bauer działa tymczasem pod przykrywką, by wyciągnąć informacje bezpośrednio od zabójcy.",
 "overviewEn": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-"popularity": 44.5,
+"popularity": 45.91,
 "title": "Ukryte w ciemności",
 "titleEn": "Nocturne",
 "tmdbRating": 7.6,
@@ -55104,7 +56042,7 @@
 }
 },
 "tv:294405": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/tqk45yG9Dhi60lX7tFLAKQyWm5b.jpg",
 "genres": [
@@ -55115,7 +56053,7 @@
 "kind": "series",
 "overview": "Historia Toma i Petry, czyli odnoszącej sukcesy pary, która wzbogaciła się dzięki zbudowaniu w Linköping imperium, dużego sklepu Ica Maxi, by następnie razem z synami rozpocząć luksusowe życie na Majorce. Planowali wieczne wakacje, jednak podczas 50. urodzin Toma wszystko niespodziewanie się komplikuje. Na wyspę przeprowadzają się jego brat Timmy wraz z żoną Mają i dziećmi - co doprowadza do prawdziwego chaosu.",
 "overviewEn": "Where the Sun Always Shines follows Tom (Per Lasson) and Petra (Lisa Linnertorp), a successful couple who have built up a large Ica Maxi store in Linköping and sold it for a record sum. They have been living a life of luxury in Mallorca with their sons for a month, ready to enjoy an eternal vacation. But their lives take an unexpected turn during Tom's 50th birthday party, leading his brother Timmy (Erik “Jerka” Johansson) and his wife Maja (Rakel Wärmländer) to move their family to the sunny climes of Mallorca, where chaos ensues.",
-"popularity": 3.55,
+"popularity": 3.8,
 "title": "Gdzie zawsze świeci słońce",
 "titleEn": "Where the Sun Always Shines",
 "tmdbRating": null,
@@ -55123,7 +56061,7 @@
 }
 },
 "tv:294607": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
 "genres": [
@@ -55138,7 +56076,7 @@
 "popularity": 96.14,
 "title": "Trinity",
 "titleEn": null,
-"tmdbRating": 5.7,
+"tmdbRating": 5.9,
 "trailerKey": "oMeVvhr7GZw"
 }
 },
@@ -55162,7 +56100,7 @@
 }
 },
 "tv:295778": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
 "genres": [
@@ -55235,7 +56173,7 @@
 }
 },
 "tv:300397": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/edJgC9m27oXcKiLJonmPJCAkRBW.jpg",
 "genres": [
@@ -55272,7 +56210,7 @@
 }
 },
 "tv:302030": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/9fCnUBYHIuB6I5LtU3a2y6BGlSP.jpg",
 "genres": [
@@ -55443,7 +56381,7 @@
 }
 },
 "tv:305245": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/bbCCaAlzJkCv8C8AFr8l1rBWJyt.jpg",
 "genres": [
@@ -55479,7 +56417,7 @@
 }
 },
 "tv:305551": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
 "genres": [
@@ -55498,7 +56436,7 @@
 }
 },
 "tv:306179": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/1csFLrwh28PrWyWyeUXzgyt4930.jpg",
 "genres": [
@@ -55508,7 +56446,7 @@
 "kind": "doc_series",
 "overview": "Hollywoodzka aktorka i komiczka Nora Lum (znana również jako Awkwafina) pochodzi z rodu restauratorów... ale nie umie gotować. Wyrusz z nią w inspirującą kulinarną podróż, podczas której uczy się rzemiosła i próbuje wskrzesić ukochaną przez wielu chińską restaurację jej rodziny.",
 "overviewEn": "Hollywood actor and comedian Nora Lum (a.k.a. Awkwafina) is the descendant of restaurant royalty...but she can't cook. Join the star on an inspiring culinary road trip as she learns the craft and attempts to revive her family's beloved Chinese eatery.",
-"popularity": 5.1,
+"popularity": 5.54,
 "title": "Awkwafina: kuchenne odkrycia",
 "titleEn": "Awkwafina: The Unlikely Cook",
 "tmdbRating": null,
@@ -55516,7 +56454,7 @@
 }
 },
 "tv:306553": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/viuBeQoE8JMsYmuf4S7350UoM5c.jpg",
 "genres": [
@@ -55611,7 +56549,7 @@
 }
 },
 "tv:310209": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
 "genres": [
@@ -55648,7 +56586,7 @@
 }
 },
 "tv:311955": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/iWeUBHcVZANmKptWXAwm7BG2q5K.jpg",
 "genres": [
@@ -55703,7 +56641,7 @@
 }
 },
 "tv:312359": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
 "genres": [
@@ -55912,7 +56850,7 @@
 }
 },
 "tv:315458": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/6jbV1lCRvsXX07q3S7TVrDTibvu.jpg",
 "genres": [],
@@ -55982,7 +56920,7 @@
 }
 },
 "tv:317771": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/7Mx1wnpe0PDw11wVfenESACejW8.jpg",
 "genres": [
@@ -56073,7 +57011,7 @@
 }
 },
 "tv:31991": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
 "genres": [
@@ -56148,7 +57086,7 @@
 }
 },
 "tv:320933": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/8DHwT0V6Pp07VHUHXoo2TtaQTNA.jpg",
 "genres": [
@@ -56159,7 +57097,7 @@
 "kind": "series",
 "overview": "Marta pracuje jako sprzątaczka w komisariacie w Bielsku-Białej. Pewnego wieczora, nie mogąc oprzeć się pokusie, zaczyna porządkować tablicę śledczą dotyczącą skomplikowanej sprawy, która utknęła w martwym punkcie. Ku zaskoczeniu funkcjonariuszy odkrywa poszlakę, która znacznie przybliża ich do schwytania sprawcy. Wkrótce okazuje się, że Marta ma nieprawdopodobnie wysoki iloraz inteligencji wynoszący 160. Mimo że ponadprzeciętny intelekt nie przynosi jej zbyt wielu korzyści w codziennym życiu, może okazać się potężną bronią w walce z przestępczością – dlatego bystra sprzątaczka zaczyna wspierać policję w rozwiązywaniu spraw kryminalnych.",
 "overviewEn": "Marta works as a cleaner at a police station in Bielsko-Biała. One evening, unable to resist the temptation, she begins tidying up an investigation board for a complex case that has reached a dead end. To the officers' surprise, she uncovers a clue that brings them significantly closer to catching the perpetrator. It soon emerges that Marta possesses an exceptionally high IQ of 160. Although her superior intellect offers little advantage in her everyday life, it proves to be a powerful weapon in the fight against crime—leading the sharp-witted cleaner to begin assisting the police in solving criminal cases.",
-"popularity": 2.22,
+"popularity": 2.23,
 "title": "Genialna M.",
 "titleEn": null,
 "tmdbRating": null,
@@ -56167,7 +57105,7 @@
 }
 },
 "tv:320935": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/82F7t5uoI9eYb6RyZvO6USNgcqF.jpg",
 "genres": [
@@ -56186,7 +57124,7 @@
 }
 },
 "tv:320936": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/aDdbMas98lyOdspbSqWpqbho5Wx.jpg",
 "genres": [
@@ -56205,7 +57143,7 @@
 }
 },
 "tv:321421": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/9BTe8tU3OSA29Gn5487bVEGK44b.jpg",
 "genres": [
@@ -56245,7 +57183,7 @@
 }
 },
 "tv:322640": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jxWOkskps7VMFCTs0wX8P7ZihFQ.jpg",
 "genres": [
@@ -56322,7 +57260,7 @@
 }
 },
 "tv:324326": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/59oBbiLeG3jeDOUmx6zF6Qfmea3.jpg",
 "genres": [
@@ -56342,7 +57280,7 @@
 }
 },
 "tv:325762": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/b86uanEjgbU12B0hbN81dXmIU5C.jpg",
 "genres": [
@@ -56361,7 +57299,7 @@
 }
 },
 "tv:326194": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/gQB1HiIyJXVRQ57ln1icbzuTJIQ.jpg",
 "genres": [
@@ -56416,7 +57354,7 @@
 }
 },
 "tv:328010": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
 "genres": [
@@ -56488,7 +57426,7 @@
 }
 },
 "tv:329490": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/blB4qv0LlOUriouoPqkFJlLe6Ki.jpg",
 "genres": [
@@ -56522,7 +57460,7 @@
 }
 },
 "tv:33101": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/smbz1w5ehquV8zDaVvgtwJpVI7.jpg",
 "genres": [
@@ -56540,7 +57478,7 @@
 }
 },
 "tv:332261": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/7xTvFsxac5k3xIH0cTOkNsEDcm1.jpg",
 "genres": [
@@ -56559,7 +57497,7 @@
 }
 },
 "tv:332649": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/uNk5pCHUNgxGoe4bJuMYjAAuKFf.jpg",
 "genres": [
@@ -56596,7 +57534,7 @@
 }
 },
 "tv:332713": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
 "genres": [
@@ -56630,6 +57568,24 @@
 "titleEn": "The Law of Beasts",
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"tv:333400": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/gg06gfnRxgYiE6bfNdha4BXf0Qz.jpg",
+"genres": [
+10767
+],
+"imdbId": "tt45495066",
+"kind": "series",
+"overview": "Each episode spotlights Howard Stern's boundary-pushing humor, social commentary, and intimate conversations – all with his iconic voice and unique perspective. Recognized as one of the best interviewers in the business, the series also features Howard's in-depth, candid conversations with celebrities, musicians, and more.",
+"overviewEn": "Each episode spotlights Howard Stern's boundary-pushing humor, social commentary, and intimate conversations – all with his iconic voice and unique perspective. Recognized as one of the best interviewers in the business, the series also features Howard's in-depth, candid conversations with celebrities, musicians, and more.",
+"popularity": 2.25,
+"title": "The Howard Stern Show",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": "EW2q8k06zzo"
 }
 },
 "tv:33347": {
@@ -56684,6 +57640,24 @@
 "popularity": 0.49,
 "title": "Kochaj albo wróć",
 "titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
+}
+},
+"tv:334379": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
+"genres": [
+18
+],
+"imdbId": "tt39749939",
+"kind": "series",
+"overview": "Ród Thipayawongse odebrał jej ojca i królestwo. Teraz księżniczka Ananthip rozpoczyna zemstę i nie cofnie się przed niczym, aby odzyskać tron.",
+"overviewEn": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
+"popularity": 14.78,
+"title": "Cesarzowa płomieni",
+"titleEn": "Empress of Flames",
 "tmdbRating": null,
 "trailerKey": null
 }
@@ -56835,7 +57809,7 @@
 }
 },
 "tv:33587": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/njOnS6rOVtOECsoCtZjYBEcd28p.jpg",
 "genres": [
@@ -56929,7 +57903,7 @@
 }
 },
 "tv:337370": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/h0wTEyEJaPT8Gf1YSrJt8FFSUAZ.jpg",
 "genres": [
@@ -56966,7 +57940,7 @@
 }
 },
 "tv:337374": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/kyZo0aSPbZXtyP8BfDhoVCkfDxO.jpg",
 "genres": [
@@ -57041,7 +58015,7 @@
 }
 },
 "tv:338292": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/5Wp70btcm3zuVyrv1lMqzW8r6NO.jpg",
 "genres": [
@@ -57116,7 +58090,7 @@
 }
 },
 "tv:338562": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
 "genres": [
@@ -57126,7 +58100,7 @@
 "kind": "series",
 "overview": "Kiedy jej pieczołowicie budowane życie rozpada się na kawałki, Alicia wraca do praktykowania prawa i odkrywa, że zawodowa rewolucja oznacza też rewolucję osobistą.",
 "overviewEn": "When her carefully built life comes undone, Alicia returns to practicing law and discovers that rebuilding her career also means redefining herself.",
-"popularity": 12.22,
+"popularity": 11.29,
 "title": "Prawo Alicii",
 "titleEn": "Alicia's Law",
 "tmdbRating": null,
@@ -57300,7 +58274,7 @@
 }
 },
 "tv:340728": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/uzPfZrkwHvJ8g7Jxhxwg4hiKkql.jpg",
 "genres": [
@@ -57318,7 +58292,7 @@
 }
 },
 "tv:340862": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
 "genres": [
@@ -57386,7 +58360,7 @@
 }
 },
 "tv:341091": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg",
 "genres": [
@@ -57437,7 +58411,7 @@
 }
 },
 "tv:341164": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
 "genres": [
@@ -57602,7 +58576,7 @@
 }
 },
 "tv:341603": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/xaSO3ejty5l7NO2NSbIieOKWs5c.jpg",
 "genres": [
@@ -57794,7 +58768,7 @@
 }
 },
 "tv:342643": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -57804,7 +58778,7 @@
 "kind": "doc_series",
 "overview": "Poznaj kulisy zmagań Bydgoskiego zespołu. Zobacz emocje, których nie uchwyciły kamery podczas transmisji i przekonaj się, jak naprawdę wygląda walka o najwyższe cele.",
 "overviewEn": null,
-"popularity": 0.21,
+"popularity": 0.2,
 "title": "Polonia Bydgoszcz. Teraz albo nigdy",
 "titleEn": null,
 "tmdbRating": null,
@@ -57932,7 +58906,7 @@
 }
 },
 "tv:343634": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg",
 "genres": [
@@ -57951,7 +58925,7 @@
 }
 },
 "tv:343798": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
 "genres": [
@@ -58063,7 +59037,7 @@
 }
 },
 "tv:34634": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
 "genres": [
@@ -58073,7 +59047,7 @@
 "kind": "series",
 "overview": "W obliczu stygnącej gospodarki rodzina Hoffmanów bierze sprawy w swoje ręce - dosłownie. Wyposażeni w narzędzia będą szukać nowych granic - pod ziemią. \"Gorączka złota\" pokaże sylwetkę głowy rodziny, Todda Hoffmana, i jego rodziny, którzy wspólnie podejmują ogromne ryzyko. Mając nadzieję na wysoki zarobek, kupują dwieście akrów ziemi w północnej Alasce. To kraina o legendarnych wręcz bogactwach, ale ukrytych głęboko w ziemi. Wielka fortuna czeka tych, którzy przezwyciężą własny lęk przed ciemnością i ciasnymi korytarzami, a na bok odłożą przyzwyczajenie do czystości. Górnicy, wydobywający złote samorodki, to ludzie skłonni poświęcić wiele. Będziemy świadkami wielu wyzwań: zawodzący sprzęt, uparta natura, ludzkie słabości, no i nieufność okolicznych mieszkańców - którzy także szukają szczęścia na Alasce. Czy rodzinę Hoffmanów spotka fortuna? A może stracą oszczędności życia?",
 "overviewEn": "Follow the lives of ambitious miners as they head north in pursuit of gold. With new miners, new claims, new machines and new ways to pull gold out of the ground, the stakes are higher than ever. But will big risks lead to an even bigger pay out?",
-"popularity": 42.94,
+"popularity": 44.25,
 "title": "Gorączka Złota",
 "titleEn": "Gold Rush",
 "tmdbRating": 7.2,
@@ -58121,7 +59095,7 @@
 }
 },
 "tv:36576": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/k1CVpoBglraB3R7EKcyyXEDuNlh.jpg",
 "genres": [
@@ -58294,7 +59268,7 @@
 }
 },
 "tv:44006": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
 "genres": [
@@ -58387,7 +59361,7 @@
 }
 },
 "tv:45099": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/bWLi7MqbA2iTcAUNb83o56mxQze.jpg",
 "genres": [
@@ -58405,7 +59379,7 @@
 }
 },
 "tv:456": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
 "genres": [
@@ -58444,7 +59418,7 @@
 }
 },
 "tv:45790": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
 "genres": [
@@ -58464,7 +59438,7 @@
 }
 },
 "tv:4614": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
 "genres": [
@@ -58484,7 +59458,7 @@
 }
 },
 "tv:46268": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
 "genres": [
@@ -58502,7 +59476,7 @@
 }
 },
 "tv:4656": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
 "genres": [
@@ -58540,7 +59514,7 @@
 }
 },
 "tv:46923": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
 "genres": [
@@ -58598,7 +59572,7 @@
 }
 },
 "tv:48175": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/dlbfhHqBIPtqnQ09Rc2GPfaivn3.jpg",
 "genres": [
@@ -58608,7 +59582,7 @@
 "kind": "series",
 "overview": "Serial komediowy, który żartobliwymi scenkami komentuje i puentuje problemy współczesnej rodziny.",
 "overviewEn": "Ludwik and Natalia Boski navigate the chaos of raising three children while also managing their busy careers.",
-"popularity": 28.17,
+"popularity": 28.13,
 "title": "rodzinka.pl",
 "titleEn": "A Polish Family",
 "tmdbRating": null,
@@ -58669,7 +59643,7 @@
 }
 },
 "tv:49394": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/wYGqCZuBdYeL7OLQTDxVA1AnuUl.jpg",
 "genres": [
@@ -58687,7 +59661,7 @@
 }
 },
 "tv:502": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
 "genres": [
@@ -58781,7 +59755,7 @@
 }
 },
 "tv:549": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
 "genres": [
@@ -58792,7 +59766,7 @@
 "kind": "series",
 "overview": "Serial skupia się na zbrodni, zazwyczaj będącą przeróbką aktualnych wiadomości i dzieli się na dwie oddzielne części. Pierwsza część opowiada o śledztwie dotyczącym przestępstwa i prowadzonym przez policję. Natomiast druga część mówi o dochodzeniu w sprawie zbrodni w sądzie.",
 "overviewEn": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
-"popularity": 382.01,
+"popularity": 379.77,
 "title": "Prawo i porządek",
 "titleEn": "Law & Order",
 "tmdbRating": 7.3,
@@ -58818,7 +59792,7 @@
 }
 },
 "tv:55808": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/mmRm55pCBRUmWGscuLncdfcVmGm.jpg",
 "genres": [
@@ -58856,7 +59830,7 @@
 }
 },
 "tv:58841": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
 "genres": [
@@ -58875,7 +59849,7 @@
 }
 },
 "tv:59690": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/5WDj9Byf0UKLqlSxsIupvFTMsmP.jpg",
 "genres": [
@@ -58930,7 +59904,7 @@
 }
 },
 "tv:62543": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/zAKM6hRSA4gigcrseamge38kVCX.jpg",
 "genres": [
@@ -58949,8 +59923,28 @@
 "trailerKey": "ZpyP_hvARuM"
 }
 },
+"tv:62620": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/kzRPbMYm6ony1m0czLamZ15s0dk.jpg",
+"genres": [
+9648,
+80,
+18
+],
+"imdbId": "tt3922704",
+"kind": "series",
+"overview": "Serial skupia się na oddziale policji, który chce oczyścić ulice Manchesteru z wszelkiej przestępczości, co okazuje się syzyfową pracą. Inspektor Vivienne Deering jest twardą i wymagającą szefową, która powierzyła dowództwo nad jednostką Dinah Kowalskiej i Joy Freers. Robią, co muszą aby ulice ich miasta były bezpieczniejsze.",
+"overviewEn": "Keeping these streets clean is a Herculean task, enough to demoralize even the keenest rookie – but there’s a reason why this hotchpotch of committed cops are on this force, on this side of town. Drug labs, arsonists, neo-Nazis and notorious murderers are all in a day’s work for this close-knit team, led by the dizzyingly capable but unquestionably unhinged DI Vivienne Deering. But when a particularly twisted serial killer emerges it leaves even the most hardened of these seasoned coppers reeling.",
+"popularity": 10.35,
+"title": "Bez urazy",
+"titleEn": "No Offence",
+"tmdbRating": 7.5,
+"trailerKey": "Z8IhM2IHgdM"
+}
+},
 "tv:62650": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg",
 "genres": [
@@ -59078,7 +60072,7 @@
 }
 },
 "tv:64840": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/i8DVzXlPYZnJANEoLja1ysXtJ3K.jpg",
 "genres": [
@@ -59091,7 +60085,7 @@
 "kind": "series",
 "overview": "Detektyw z lat 90. łączy się ze współczesnym profilerem za pomocą starej krótkofalówki.",
 "overviewEn": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-"popularity": 15.82,
+"popularity": 17.04,
 "title": "Sygnał",
 "titleEn": "Signal",
 "tmdbRating": 8.2,
@@ -59099,7 +60093,7 @@
 }
 },
 "tv:65334": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
 "genres": [
@@ -59288,7 +60282,7 @@
 }
 },
 "tv:69880": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/u8EUQWxMVYnUENwAhKyoRE5iBCa.jpg",
 "genres": [
@@ -59347,7 +60341,7 @@
 }
 },
 "tv:72748": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
 "genres": [
@@ -59367,7 +60361,7 @@
 }
 },
 "tv:72793": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
 "genres": [
@@ -59382,6 +60376,26 @@
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"tv:73275": {
+"at": "2026-12-04T22:29:36.290033+00:00",
+"meta": {
+"backdropPath": "/62TK8gSYLfSmmm27SEq9guqUqxX.jpg",
+"genres": [
+16,
+10762,
+35
+],
+"imdbId": "tt5607658",
+"kind": "series",
+"overview": "Coś złego dzieje się w Tęczowym Królestwie? Jego spełniająca życzenia strażniczka, Tru, razem z najlepszym przyjacielem, Bazylim, na pewno uratują sytuację.",
+"overviewEn": "When something's wrong in the Rainbow Kingdom, bighearted guardian True and her best friend, Bartleby, are there to grant wishes and save the day.",
+"popularity": 4.26,
+"title": "Tru i Tęczowe Królestwo",
+"titleEn": "True and the Rainbow Kingdom",
+"tmdbRating": 8.5,
+"trailerKey": "wmVrBknE_F0"
 }
 },
 "tv:73758": {
@@ -59476,7 +60490,7 @@
 }
 },
 "tv:76178": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/7oX1mr71ymBEJOBSDS5UZQDrhng.jpg",
 "genres": [
@@ -59612,7 +60626,7 @@
 }
 },
 "tv:80748": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
 "genres": [
@@ -59651,7 +60665,7 @@
 }
 },
 "tv:81723": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
 "genres": [
@@ -59661,7 +60675,7 @@
 "kind": "series",
 "overview": "Pod koniec XIX wieku młoda kobieta zostaje wplątana w konflikt pomiędzy przedstawicielami wyższych sfer Nowego Jorku.",
 "overviewEn": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-"popularity": 1292.82,
+"popularity": 1525.57,
 "title": "Pozłacany wiek",
 "titleEn": "The Gilded Age",
 "tmdbRating": 7.7,
@@ -59706,7 +60720,7 @@
 }
 },
 "tv:82596": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
 "genres": [
@@ -59717,7 +60731,7 @@
 "kind": "series",
 "overview": "Nowe pasje. Nowe trendy. Nowa Emily? Rezolutna amerykańska specjalistka od marketingu rozwija skrzydła w życiu miłosnym i zawodowym, gdy dostaje wymarzoną pracę w Paryżu.",
 "overviewEn": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-"popularity": 40.09,
+"popularity": 43.43,
 "title": "Emily w Paryżu",
 "titleEn": "Emily in Paris",
 "tmdbRating": 7.5,
@@ -59816,7 +60830,7 @@
 }
 },
 "tv:85077": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
 "genres": [
@@ -59828,7 +60842,7 @@
 "kind": "series",
 "overview": "Charyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszcze nie wiedzą, że to początek globalnej rewolucji, która rozpocznie nową erę w historii. ",
 "overviewEn": "The life of Christ through the eyes of those who encountered him.",
-"popularity": 109.09,
+"popularity": 105.59,
 "title": "The Chosen. Wybrani",
 "titleEn": "The Chosen",
 "tmdbRating": 8.9,
@@ -59929,7 +60943,7 @@
 }
 },
 "tv:87826": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/zzAPTDTHi7wrP99iD6x940wLjPy.jpg",
 "genres": [
@@ -59983,7 +60997,7 @@
 }
 },
 "tv:89341": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/8y1K2Q2YvikLiIgH6whgwzbviK4.jpg",
 "genres": [
@@ -60002,7 +61016,7 @@
 }
 },
 "tv:90046": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
 "genres": [
@@ -60077,7 +61091,7 @@
 }
 },
 "tv:93449": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/nAqm5z6Rnbd97mCj25AyDkUy5q2.jpg",
 "genres": [
@@ -60114,7 +61128,7 @@
 }
 },
 "tv:94667": {
-"at": "2026-12-04T05:55:24.114685+00:00",
+"at": "2026-12-04T22:29:36.290033+00:00",
 "meta": {
 "backdropPath": "/3G2a4w0oPl3fGfAAyws3YOdCggN.jpg",
 "genres": [
