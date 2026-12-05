@@ -3885,44 +3885,6 @@
 "tmdbId": 1335544,
 "trailerKey": "jkdu5IsG4Ys"
 },
-"appletv:movie:1339713:paid": {
-"access": "paid",
-"backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-"confirmedAt": "2026-12-03T04:57:23Z",
-"date": "2026-12-03",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "appletv:movie:1339713:paid",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-27,
-53
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie to, o co prosił, ale wkrótce odkrywa, że niektóre pragnienia mają mroczną, złowrogą cenę.",
-"overviewEn": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-"popularity": 63.32,
-"ratings": {
-"imdb": 7.8,
-"imdbVotes": 446997,
-"tmdb": 8.2
-},
-"serviceKey": "appletv",
-"source": "tmdb",
-"status": "live",
-"title": "Obsesja",
-"titleEn": "Obsession",
-"tmdbId": 1339713,
-"trailerKey": "gMC8kkwbIQQ"
-},
 "appletv:movie:1341137:paid": {
 "access": "paid",
 "backdropPath": "/iQodpfb5trczzmqxAgnsUYPw2rv.jpg",
@@ -31092,10 +31054,10 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Julia, oddana studentka muzyki, angażuje się w rozwijający się ruch feministyczny na terenie swojego kampusu uniwersyteckiego – grupowy wysiłek, w którym kobiety stają na wysokości zadania, aby zwrócić uwagę na powszechne nękanie i nadużycia, których doświadcza wiele ich koleżanek. Pośród emocji marszów protestacyjnych Julia dołącza do swoich przyjaciół w tańcu i śpiewie, przypominając sobie własne doświadczenia znęcania się. Gdy zbiera odwagę, aby podzielić się swoją historią, niespodziewanie staje się centralną postacią ruchu – rolą, której nie przewidziała, co zmusza ją do zajęcia się swoją tożsamością jako ocalałej w społeczeństwie, które obiecuje zmianę, ale pozostaje na nią oporne.",
 "overviewEn": "A music student’s testimony ignites a feminist uprising on her campus, where protest becomes performance and collective voice becomes an act of resistance.",
-"popularity": 1.57,
+"popularity": 1.47,
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 343
@@ -31103,7 +31065,7 @@
 "serviceKey": "canalplus",
 "source": "tmdb",
 "status": "live",
-"title": "La Ola",
+"title": "Fala",
 "titleEn": "The Wave",
 "tmdbId": 1229563,
 "trailerKey": "FaESI6koask"
@@ -31132,7 +31094,7 @@
 "origin": "diff",
 "overview": "Julia, oddana studentka muzyki, angażuje się w rozwijający się ruch feministyczny na terenie swojego kampusu uniwersyteckiego – grupowy wysiłek, w którym kobiety stają na wysokości zadania, aby zwrócić uwagę na powszechne nękanie i nadużycia, których doświadcza wiele ich koleżanek. Pośród emocji marszów protestacyjnych Julia dołącza do swoich przyjaciół w tańcu i śpiewie, przypominając sobie własne doświadczenia znęcania się. Gdy zbiera odwagę, aby podzielić się swoją historią, niespodziewanie staje się centralną postacią ruchu – rolą, której nie przewidziała, co zmusza ją do zajęcia się swoją tożsamością jako ocalałej w społeczeństwie, które obiecuje zmianę, ale pozostaje na nią oporne.",
 "overviewEn": "A music student’s testimony ignites a feminist uprising on her campus, where protest becomes performance and collective voice becomes an act of resistance.",
-"popularity": 1.57,
+"popularity": 1.47,
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 343
@@ -31140,7 +31102,7 @@
 "serviceKey": "canalplus",
 "source": "tmdb",
 "status": "live",
-"title": "La Ola",
+"title": "Fala",
 "titleEn": "The Wave",
 "tmdbId": 1229563,
 "trailerKey": "FaESI6koask"
@@ -36810,7 +36772,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -36849,7 +36811,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -37733,44 +37695,6 @@
 "titleEn": "The Kidnapping of Arabella",
 "tmdbId": 1339666,
 "trailerKey": "siZB56IHSUE"
-},
-"canalplus:movie:1339713:paid": {
-"access": "paid",
-"backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-"confirmedAt": "2026-12-03T04:57:23Z",
-"date": "2026-12-03",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "canalplus:movie:1339713:paid",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-27,
-53
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie to, o co prosił, ale wkrótce odkrywa, że niektóre pragnienia mają mroczną, złowrogą cenę.",
-"overviewEn": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-"popularity": 63.32,
-"ratings": {
-"imdb": 7.8,
-"imdbVotes": 446997,
-"tmdb": 8.2
-},
-"serviceKey": "canalplus",
-"source": "tmdb",
-"status": "live",
-"title": "Obsesja",
-"titleEn": "Obsession",
-"tmdbId": 1339713,
-"trailerKey": "gMC8kkwbIQQ"
 },
 "canalplus:movie:1340206:free": {
 "access": "free",
@@ -50908,6 +50832,84 @@
 "titleEn": "The Imitation Game",
 "tmdbId": 205596,
 "trailerKey": "j2jRs4EAvWM"
+},
+"canalplus:movie:205775:paid": {
+"access": "paid",
+"backdropPath": "/4LRLz2V63TSwuQhBVNXsbnHxgoY.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:205775:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+18,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zimą 1820 r. płynący z Nowej Anglii statek wielorybniczy Essex został zaatakowany przez przerażające stworzenie - gigantycznego kaszalota o niezłomnej woli i niemal ludzkim pragnieniu zemsty. Ta autentyczna katastrofa morska zainspirowała Hermana Melville'a do stworzenia powieści \"Moby Dick\". Jednak autor książki opisał tylko część tej historii. Film \" In the Heart of the Sea\" przedstawia, jak uczestnicy wyprawy, którzy pozostali przy życiu po starciu z wielorybem, walczą o przetrwanie, przekraczając granice własnej wytrzymałości i dokonując niemożliwego. W obliczu żywiołu i głodu przerażona i zrozpaczona załoga statku Essex, zwątpi w swoje najgłębsze przekonania: wartość ludzkiego życia i moralność swojego zajęcia. Tymczasem kapitan będzie próbował odnaleźć drogę do domu, a pierwszy oficer postawi sobie za cel pokonanie wieloryba.",
+"overviewEn": "In the winter of 1820, the New England whaling ship Essex is assaulted by something no one could believe—a whale of mammoth size and will, and an almost human sense of vengeance.",
+"popularity": 9.9,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 162594,
+"tmdb": 6.8
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "W samym sercu morza",
+"titleEn": "In the Heart of the Sea",
+"tmdbId": 205775,
+"trailerKey": "goHv0qmQYy4"
+},
+"canalplus:movie:205775:sub": {
+"access": "sub",
+"backdropPath": "/4LRLz2V63TSwuQhBVNXsbnHxgoY.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:205775:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+18,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zimą 1820 r. płynący z Nowej Anglii statek wielorybniczy Essex został zaatakowany przez przerażające stworzenie - gigantycznego kaszalota o niezłomnej woli i niemal ludzkim pragnieniu zemsty. Ta autentyczna katastrofa morska zainspirowała Hermana Melville'a do stworzenia powieści \"Moby Dick\". Jednak autor książki opisał tylko część tej historii. Film \" In the Heart of the Sea\" przedstawia, jak uczestnicy wyprawy, którzy pozostali przy życiu po starciu z wielorybem, walczą o przetrwanie, przekraczając granice własnej wytrzymałości i dokonując niemożliwego. W obliczu żywiołu i głodu przerażona i zrozpaczona załoga statku Essex, zwątpi w swoje najgłębsze przekonania: wartość ludzkiego życia i moralność swojego zajęcia. Tymczasem kapitan będzie próbował odnaleźć drogę do domu, a pierwszy oficer postawi sobie za cel pokonanie wieloryba.",
+"overviewEn": "In the winter of 1820, the New England whaling ship Essex is assaulted by something no one could believe—a whale of mammoth size and will, and an almost human sense of vengeance.",
+"popularity": 9.9,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 162594,
+"tmdb": 6.8
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "W samym sercu morza",
+"titleEn": "In the Heart of the Sea",
+"tmdbId": 205775,
+"trailerKey": "goHv0qmQYy4"
 },
 "canalplus:movie:2057:paid": {
 "access": "paid",
@@ -65882,6 +65884,43 @@
 "titleEn": "The Current War",
 "tmdbId": 418879,
 "trailerKey": "rn6_HE-QA6c"
+},
+"canalplus:movie:419680:sub": {
+"access": "sub",
+"backdropPath": "/wGQZepzZbZpzZW7a4aTZyAu8huy.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:419680:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "\"Co wiecie o swoich dziadkach?\" to kontynuacja przebojowej komedii z 2015 roku \"Tata kontra tata\". Tym razem ojciec Dusty (Mark Wahlberg) i ojczym Brad (Will Ferrell) łączą siły, by pokazać swoim dzieciom, czym są perfekcyjne święta Bożego Narodzenia. Szybko jednak ich nowo powstała przyjaźń zostaje poddana testowi, kiedy w odwiedziny przyjeżdżają ich ojcowie: oldshcoolowy ojciec Dusty’ego, dziadek w typie macho (Mel Gibson) oraz ojciec Brada – przewrażliwiony, uczuciowy i ciepły, typowy dziadek z dawnych czasów (John Lithgow). Te święta będą chaosem…",
+"overviewEn": "Father and stepfather Dusty and Brad join forces to make Christmastime perfect for the children. Their newfound partnership soon gets put to the test when Dusty's old-school, macho dad and Brad's gentle father arrive to turn the holiday upside down. After a sudden change in plans, the four men decide to take the kids to a luxury resort for a fun-filled getaway that turns into a hilarious and chaotic adventure.",
+"popularity": 6.9,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 94785,
+"tmdb": 6.3
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Co wiecie o swoich dziadkach?",
+"titleEn": "Daddy's Home 2",
+"tmdbId": 419680,
+"trailerKey": "hTKMUn87SxA"
 },
 "canalplus:movie:419835:paid": {
 "access": "paid",
@@ -115652,6 +115691,45 @@
 "tmdbId": 613538,
 "trailerKey": null
 },
+"cda:movie:619979:free": {
+"access": "free",
+"backdropPath": "/lcITbesmy0IBO6TXTAgQHJE6Asx.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:619979:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+9648,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Vic i Melinda sprawiają wrażenie pary idealnej, jeśli nie liczyć jednego: Melinda lubi flirtować i romansować. Vic wydaje się tym nie przejmować, jednak sprawy przyjmują nieoczekiwany obrót, gdy jeden z kochanków Melindy znika, a Vic sugeruje jej kolejnemu wielbicielowi, że stoi za tym zniknięciem. Pogłoski zaczynają krążyć. Jest tylko kwestią czasu, kiedy Vic naprawdę ubrudzi ręce krwią...",
+"overviewEn": "A well-to-do husband who allows his wife to have affairs in order to avoid a divorce becomes a prime suspect in the disappearance of her lovers.",
+"popularity": 8.48,
+"ratings": {
+"imdb": 5.5,
+"imdbVotes": 74588,
+"tmdb": 5.8
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Głęboka woda",
+"titleEn": "Deep Water",
+"tmdbId": 619979,
+"trailerKey": "90JsrQwE5CA"
+},
 "cda:movie:621151:paid": {
 "access": "paid",
 "backdropPath": "/en7GPLCPwTRA0KxiR5BxjlSCqaG.jpg",
@@ -117892,6 +117970,82 @@
 "tmdbId": 809699,
 "trailerKey": null
 },
+"cda:movie:820525:paid": {
+"access": "paid",
+"backdropPath": "/fH7kYS9qEOkhFQZc0Dcoa9MFjje.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:820525:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tessa i Hardin nie są już razem. Każde z nich na własną rękę szuka szczęścia i spełnienia. Ona poświęca się pracy i przelotnym romansom. On po sukcesie swojej pierwszej książki korzysta z uroków popularności i imprezuje próbując zapomnieć o ukochanej. Gdy przyjaciele rzucają mu wyzwanie, by uwiódł piękną Natalie, Hardin wyjeżdża za dziewczyną do Lizbony. Pod gorącym słońcem Portugalii rozkwita romans, ale pojawiają się też kłopoty. Uwieczniona na wideo namiętna schadzka z dziewczyną wycieka do Internetu. Ucieczki przed skandalem Hardin szuka w hazardzie, imprezach i kolejnych podbojach. Próbuje także wrócić do pisania, które przypomina mu, że im dalej jest od dawnej ukochanej, tym bardziej czuje pustkę, którą po sobie zostawiła. Czy jest jeszcze szansa, by odzyskać to, co stracone? Czy można naprawić dawne błędy i spróbować jeszcze raz?",
+"overviewEn": "Besieged by writer’s block and the crushing breakup with Tessa, Hardin travels to Portugal in search of a woman he wronged in the past – and to find himself. Hoping to win back Tessa, he realizes he needs to change his ways before he can make the ultimate commitment.",
+"popularity": 4.9,
+"ratings": {
+"imdb": 4.8,
+"imdbVotes": 13016,
+"tmdb": 6.9
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "After 5. Na zawsze",
+"titleEn": "After Everything",
+"tmdbId": 820525,
+"trailerKey": "NsmopvKNSE4"
+},
+"cda:movie:820525:sub": {
+"access": "sub",
+"backdropPath": "/fH7kYS9qEOkhFQZc0Dcoa9MFjje.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:820525:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tessa i Hardin nie są już razem. Każde z nich na własną rękę szuka szczęścia i spełnienia. Ona poświęca się pracy i przelotnym romansom. On po sukcesie swojej pierwszej książki korzysta z uroków popularności i imprezuje próbując zapomnieć o ukochanej. Gdy przyjaciele rzucają mu wyzwanie, by uwiódł piękną Natalie, Hardin wyjeżdża za dziewczyną do Lizbony. Pod gorącym słońcem Portugalii rozkwita romans, ale pojawiają się też kłopoty. Uwieczniona na wideo namiętna schadzka z dziewczyną wycieka do Internetu. Ucieczki przed skandalem Hardin szuka w hazardzie, imprezach i kolejnych podbojach. Próbuje także wrócić do pisania, które przypomina mu, że im dalej jest od dawnej ukochanej, tym bardziej czuje pustkę, którą po sobie zostawiła. Czy jest jeszcze szansa, by odzyskać to, co stracone? Czy można naprawić dawne błędy i spróbować jeszcze raz?",
+"overviewEn": "Besieged by writer’s block and the crushing breakup with Tessa, Hardin travels to Portugal in search of a woman he wronged in the past – and to find himself. Hoping to win back Tessa, he realizes he needs to change his ways before he can make the ultimate commitment.",
+"popularity": 4.9,
+"ratings": {
+"imdb": 4.8,
+"imdbVotes": 13016,
+"tmdb": 6.9
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "After 5. Na zawsze",
+"titleEn": "After Everything",
+"tmdbId": 820525,
+"trailerKey": "NsmopvKNSE4"
+},
 "cda:movie:82390:paid": {
 "access": "paid",
 "backdropPath": "/qrRugDSIN9i9u0ClGP7X193Akjf.jpg",
@@ -117930,6 +118084,45 @@
 "titleEn": "The Paperboy",
 "tmdbId": 82390,
 "trailerKey": "Um-JcpaEwEo"
+},
+"cda:movie:826451:free": {
+"access": "free",
+"backdropPath": "/pgSHldnH24OJzCb5i8R6y602q0h.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:826451:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ashley to niedościgniona Królowa Bożego Narodzenia w swoim miasteczku. Tak jest dopóki nie pojawia się Ben, który kocha święta równie mocno jak ona. Oboje łączą siły w walce o to, by święta w ich miasteczku nabrały jeszcze większego blasku.",
+"overviewEn": "Ashley Mackenzie has always been the preeminent “Christmas Queen” in town. From making hand-crafted  decorations for the office to hosting the town’s annual Christmas sweater competition, she loves everything about the holiday. That is, until she meets her match in Ben Williams, a devilishly handsome new guy in town, who loves Christmas just as much as she does – and unwittingly begins to steal her thunder.",
+"popularity": 1.29,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 559,
+"tmdb": 5.4
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Królowie Bożego Narodzenia",
+"titleEn": "Loving Christmas",
+"tmdbId": 826451,
+"trailerKey": "pgUfu0ONR6U"
 },
 "cda:movie:8281:paid": {
 "access": "paid",
@@ -121111,6 +121304,44 @@
 "titleEn": null,
 "tmdbId": 196979,
 "trailerKey": "BuxzG77LfOo"
+},
+"cda:tv:215597:s4e7:sub": {
+"access": "sub",
+"backdropPath": "/qe7sa1gl4CW4yJaDQ0qmwKUlxSn.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-02",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:tv:215597:s4e7:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 7,
+"episodeTo": 7,
+"genres": [
+16,
+10765,
+10759
+],
+"kind": "series",
+"season": 4,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Once upon a time, in a cottage above the cliffs on the Dark Sea of Darkness, there lived three children and their trusty dog Nugget. Janner Igiby, his brother Tink, and his sister Leeli are gifted children as all children are. Together they discover the secret of the Jewels of the Shining Isle. They will need their special gifts and all the love of their noble mother and ex-pirate grandfather to survive the venomous Fangs, sea dragons, flabbits, and (gulp) toothy cows!\n\nThe Wingfeather Saga blends the whimsy and heart of THE PRINCESS BRIDE with the vastness and peril of THE LORD OF THE RINGS. After living for years under occupation by the evil Fangs of Dang, the Igiby children find a map rumored to lead to the lost Jewels of Anniera---the one thing the Fangs will do anything to find---and the family is thrown headlong into a perilous adventure, uncovering hidden truths about who they are that will change their world forever.",
+"overviewEn": "Once upon a time, in a cottage above the cliffs on the Dark Sea of Darkness, there lived three children and their trusty dog Nugget. Janner Igiby, his brother Tink, and his sister Leeli are gifted children as all children are. Together they discover the secret of the Jewels of the Shining Isle. They will need their special gifts and all the love of their noble mother and ex-pirate grandfather to survive the venomous Fangs, sea dragons, flabbits, and (gulp) toothy cows!\n\nThe Wingfeather Saga blends the whimsy and heart of THE PRINCESS BRIDE with the vastness and peril of THE LORD OF THE RINGS. After living for years under occupation by the evil Fangs of Dang, the Igiby children find a map rumored to lead to the lost Jewels of Anniera---the one thing the Fangs will do anything to find---and the family is thrown headlong into a perilous adventure, uncovering hidden truths about who they are that will change their world forever.",
+"popularity": 7.66,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 1213
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "The Wingfeather Saga",
+"titleEn": null,
+"tmdbId": 215597,
+"trailerKey": null
 },
 "cda:tv:215597:sub": {
 "access": "sub",
@@ -128296,7 +128527,7 @@
 "access": "sub",
 "backdropPath": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
 "confirmedAt": null,
-"date": "2026-12-12",
+"date": "2026-12-11",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "disney:tv:105009:s1e61:sub",
@@ -133905,7 +134136,7 @@
 "origin": "diff",
 "overview": "Julia, oddana studentka muzyki, angażuje się w rozwijający się ruch feministyczny na terenie swojego kampusu uniwersyteckiego – grupowy wysiłek, w którym kobiety stają na wysokości zadania, aby zwrócić uwagę na powszechne nękanie i nadużycia, których doświadcza wiele ich koleżanek. Pośród emocji marszów protestacyjnych Julia dołącza do swoich przyjaciół w tańcu i śpiewie, przypominając sobie własne doświadczenia znęcania się. Gdy zbiera odwagę, aby podzielić się swoją historią, niespodziewanie staje się centralną postacią ruchu – rolą, której nie przewidziała, co zmusza ją do zajęcia się swoją tożsamością jako ocalałej w społeczeństwie, które obiecuje zmianę, ale pozostaje na nią oporne.",
 "overviewEn": "A music student’s testimony ignites a feminist uprising on her campus, where protest becomes performance and collective voice becomes an act of resistance.",
-"popularity": 1.57,
+"popularity": 1.47,
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 343
@@ -133913,7 +134144,7 @@
 "serviceKey": "hbomax",
 "source": "tmdb",
 "status": "live",
-"title": "La Ola",
+"title": "Fala",
 "titleEn": "The Wave",
 "tmdbId": 1229563,
 "trailerKey": "FaESI6koask"
@@ -133922,7 +134153,7 @@
 "access": "sub",
 "backdropPath": "/R8ohCHYFJfjqj33o6sKFKQGJbB.jpg",
 "confirmedAt": "2026-12-02T18:52:41Z",
-"date": "2026-12-02",
+"date": "2026-12-05",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "hbomax:movie:1229563:sub",
@@ -133939,10 +134170,10 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Julia, oddana studentka muzyki, angażuje się w rozwijający się ruch feministyczny na terenie swojego kampusu uniwersyteckiego – grupowy wysiłek, w którym kobiety stają na wysokości zadania, aby zwrócić uwagę na powszechne nękanie i nadużycia, których doświadcza wiele ich koleżanek. Pośród emocji marszów protestacyjnych Julia dołącza do swoich przyjaciół w tańcu i śpiewie, przypominając sobie własne doświadczenia znęcania się. Gdy zbiera odwagę, aby podzielić się swoją historią, niespodziewanie staje się centralną postacią ruchu – rolą, której nie przewidziała, co zmusza ją do zajęcia się swoją tożsamością jako ocalałej w społeczeństwie, które obiecuje zmianę, ale pozostaje na nią oporne.",
 "overviewEn": "A music student’s testimony ignites a feminist uprising on her campus, where protest becomes performance and collective voice becomes an act of resistance.",
-"popularity": 1.57,
+"popularity": 1.47,
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 343
@@ -133950,7 +134181,7 @@
 "serviceKey": "hbomax",
 "source": "tmdb",
 "status": "live",
-"title": "La Ola",
+"title": "Fala",
 "titleEn": "The Wave",
 "tmdbId": 1229563,
 "trailerKey": "FaESI6koask"
@@ -144813,6 +145044,72 @@
 "tmdbId": 235010,
 "trailerKey": null
 },
+"hbomax:tv:237003:s1e13:sub": {
+"access": "sub",
+"backdropPath": "/371vbgkRoGfp0YC7N5Ls3Vng7lL.jpg",
+"confirmedAt": null,
+"date": "2026-12-25",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:237003:s1e13:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 13,
+"episodeTo": 13,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "To wyjątkowy projekt, do którego zostały zaproszone osoby ze spektrum autyzmu. Pod nadzorem profesjonalistów i po merytorycznym przygotowaniu, przeprowadzą oni wywiady z cenionymi i powszechnie znanymi postaciami ze świata polityki, mediów czy sztuki. W roli moderatora, podczas całego procesu, będzie im towarzyszył Maciej Stuhr.",
+"overviewEn": null,
+"popularity": 0.32,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "Autentyczni",
+"titleEn": null,
+"tmdbId": 237003,
+"trailerKey": null
+},
+"hbomax:tv:237003:s1e14:sub": {
+"access": "sub",
+"backdropPath": "/371vbgkRoGfp0YC7N5Ls3Vng7lL.jpg",
+"confirmedAt": null,
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:237003:s1e14:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 14,
+"episodeTo": 14,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "To wyjątkowy projekt, do którego zostały zaproszone osoby ze spektrum autyzmu. Pod nadzorem profesjonalistów i po merytorycznym przygotowaniu, przeprowadzą oni wywiady z cenionymi i powszechnie znanymi postaciami ze świata polityki, mediów czy sztuki. W roli moderatora, podczas całego procesu, będzie im towarzyszył Maciej Stuhr.",
+"overviewEn": null,
+"popularity": 0.32,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "Autentyczni",
+"titleEn": null,
+"tmdbId": 237003,
+"trailerKey": null
+},
 "hbomax:tv:238820:s3e1:sub": {
 "access": "sub",
 "backdropPath": "/jvsQkpUJhv6db9uCB0bZzoDgdPN.jpg",
@@ -147308,6 +147605,40 @@
 "tmdbId": 320166,
 "trailerKey": "lQnTwNNnTDE"
 },
+"hbomax:tv:328128:s1:sub": {
+"access": "sub",
+"backdropPath": "/q8z7lv2eQeza2rEt7O0YH8lAAbw.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-04",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:328128:s1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+99
+],
+"kind": "doc_series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "The horrifying true story of Italy's worst environmental catastrophe and one of the most severe in the world, in which an industrial accident at a chemical plant near Milan in July 1976 resulted in the release of dioxin into the air.",
+"overviewEn": "The horrifying true story of Italy's worst environmental catastrophe and one of the most severe in the world, in which an industrial accident at a chemical plant near Milan in July 1976 resulted in the release of dioxin into the air.",
+"popularity": 3.56,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Seveso: il disastro della diossina",
+"titleEn": "Seveso: The Dioxin Disaster",
+"tmdbId": 328128,
+"trailerKey": null
+},
 "hbomax:tv:328128:sub": {
 "access": "sub",
 "backdropPath": "/q8z7lv2eQeza2rEt7O0YH8lAAbw.jpg",
@@ -148754,6 +149085,142 @@
 "titleEn": null,
 "tmdbId": 342122,
 "trailerKey": null
+},
+"hbomax:tv:342644:s1e1:sub": {
+"access": "sub",
+"backdropPath": "/lMI54pwxRVpI75jnWs1wp8BAxHa.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-04",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342644:s1e1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 1,
+"episodeTo": 1,
+"genres": [
+99,
+80
+],
+"kind": "doc_series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
+"overviewEn": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
+"popularity": 2.99,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "My Favorite Murder",
+"titleEn": null,
+"tmdbId": 342644,
+"trailerKey": "6wejTPRi7KA"
+},
+"hbomax:tv:342644:s1e2:sub": {
+"access": "sub",
+"backdropPath": "/lMI54pwxRVpI75jnWs1wp8BAxHa.jpg",
+"confirmedAt": null,
+"date": "2026-12-11",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342644:s1e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [
+99,
+80
+],
+"kind": "doc_series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
+"overviewEn": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
+"popularity": 2.99,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "My Favorite Murder",
+"titleEn": null,
+"tmdbId": 342644,
+"trailerKey": "6wejTPRi7KA"
+},
+"hbomax:tv:342644:s1e3:sub": {
+"access": "sub",
+"backdropPath": "/lMI54pwxRVpI75jnWs1wp8BAxHa.jpg",
+"confirmedAt": null,
+"date": "2026-12-18",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342644:s1e3:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 3,
+"episodeTo": 3,
+"genres": [
+99,
+80
+],
+"kind": "doc_series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
+"overviewEn": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
+"popularity": 2.99,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "My Favorite Murder",
+"titleEn": null,
+"tmdbId": 342644,
+"trailerKey": "6wejTPRi7KA"
+},
+"hbomax:tv:342644:s1e4:sub": {
+"access": "sub",
+"backdropPath": "/lMI54pwxRVpI75jnWs1wp8BAxHa.jpg",
+"confirmedAt": null,
+"date": "2026-12-25",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342644:s1e4:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 4,
+"episodeTo": 4,
+"genres": [
+99,
+80
+],
+"kind": "doc_series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
+"overviewEn": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
+"popularity": 2.99,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "My Favorite Murder",
+"titleEn": null,
+"tmdbId": 342644,
+"trailerKey": "6wejTPRi7KA"
 },
 "hbomax:tv:342644:sub": {
 "access": "sub",
@@ -151986,7 +152453,7 @@
 "access": "sub",
 "backdropPath": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
 "confirmedAt": "2026-12-05T14:18:33Z",
-"date": "2026-12-05",
+"date": "2026-12-04",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:movie:1379537:sub",
@@ -152003,14 +152470,14 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Zdesperowana właścicielka galerii jest gotowa zrobić wszystko, by ożywić swoją karierę, posuwa się nawet do tego, by przedstawić zwłoki jako współczesne dzieło sztuki na Art Basel w Miami...",
 "overviewEn": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
 "popularity": 74.22,
 "ratings": {
 "imdb": 5.1,
 "imdbVotes": 738,
-"tmdb": 6.4
+"tmdb": 6.3
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -153383,7 +153850,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 1656,
-"tmdb": 6.9
+"tmdb": 6.7
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -153998,7 +154465,7 @@
 "access": "sub",
 "backdropPath": "/yvLN3JRt877C7IQmtzGtL01aTqK.jpg",
 "confirmedAt": "2026-12-05T14:18:33Z",
-"date": "2026-12-05",
+"date": "2026-12-02",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:movie:1677118:sub",
@@ -154014,7 +154481,7 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "The landmark Japanese Tokusatsu TV series Ultraman became a massive social phenomenon upon its debut in 1966, reaching a staggering peak viewership rating of 42.8%. Six decades later, Tsuburaya Productions continues to introduce new entries into the Ultraman series, expanding its unique universe to a global audience across generations. This documentary brings together leading voices from the fields of cinema, Tokusatsu, and design. Witness profound testimonies from an international assembly of creators, including: Guillermo del Toro, Hirokazu Kore-eda, Hideo Kojima, Hideaki Anno, Shinji Higuchi, and Nicolas Winding Refn.",
 "overviewEn": "The landmark Japanese Tokusatsu TV series Ultraman became a massive social phenomenon upon its debut in 1966, reaching a staggering peak viewership rating of 42.8%. Six decades later, Tsuburaya Productions continues to introduce new entries into the Ultraman series, expanding its unique universe to a global audience across generations. This documentary brings together leading voices from the fields of cinema, Tokusatsu, and design. Witness profound testimonies from an international assembly of creators, including: Guillermo del Toro, Hirokazu Kore-eda, Hideo Kojima, Hideaki Anno, Shinji Higuchi, and Nicolas Winding Refn.",
 "popularity": 2.75,
@@ -154072,7 +154539,7 @@
 "access": "sub",
 "backdropPath": "/vNwGYqYqI7GKO218QL9yqQpqTKG.jpg",
 "confirmedAt": "2026-12-05T14:18:33Z",
-"date": "2026-12-05",
+"date": "2026-12-03",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:movie:1730388:sub",
@@ -154088,7 +154555,7 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Determined to take back control, Cherry embarks on a wild road trip with her bridesmaids and wedding planner on a mission to lose her virginity, while a remorseful Jude tries to win her back.",
 "overviewEn": "Determined to take back control, Cherry embarks on a wild road trip with her bridesmaids and wedding planner on a mission to lose her virginity, while a remorseful Jude tries to win her back.",
 "popularity": 3.72,
@@ -154945,7 +155412,7 @@
 "netflix:movie:1818957:sub": {
 "access": "sub",
 "backdropPath": "/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg",
-"confirmedAt": "2026-12-05T14:18:33Z",
+"confirmedAt": "2026-12-05T22:17:51Z",
 "date": "2026-12-03",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -155091,7 +155558,7 @@
 "access": "sub",
 "backdropPath": "/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
 "confirmedAt": "2026-12-05T14:18:33Z",
-"date": "2026-12-05",
+"date": "2026-12-04",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:movie:1824685:sub",
@@ -155108,7 +155575,7 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Rekonstrukcja prawdziwego śledztwa w sprawie nierozwiązanego morderstwa hiszpańskiej multimilionerki.",
 "overviewEn": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company’s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker’s wife?",
 "popularity": 6.1,
@@ -157869,6 +158336,118 @@
 "titleEn": "Rock On 2",
 "tmdbId": 413588,
 "trailerKey": "0IlxnwQyUIQ"
+},
+"netflix:movie:418029:sub": {
+"access": "sub",
+"backdropPath": "/2KPHiHSv7CZMbTQ95QNxRTrMj3o.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:418029:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+878,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The film consists of re-edited material from the original television series Ultraman. Episodes 1, 8, 26, and 27 were used for the film. They were narrated by Hikari Urano as an \"Ultraman Documentary\". Allegedly only one new scene was shot, and that some parts of the movie where shot in black and white for unknown reasons. The movie screened at the same time as the Toho movie King Kong Escapes.",
+"overviewEn": "The film consists of re-edited material from the original television series Ultraman. Episodes 1, 8, 26, and 27 were used for the film. They were narrated by Hikari Urano as an \"Ultraman Documentary\". Allegedly only one new scene was shot, and that some parts of the movie where shot in black and white for unknown reasons. The movie screened at the same time as the Toho movie King Kong Escapes.",
+"popularity": 1.79,
+"ratings": {
+"imdb": 7.2,
+"imdbVotes": 386
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "長篇怪獣映画ウルトラマン",
+"titleEn": "Ultraman the Movie",
+"tmdbId": 418029,
+"trailerKey": null
+},
+"netflix:movie:419680:paid": {
+"access": "paid",
+"backdropPath": "/wGQZepzZbZpzZW7a4aTZyAu8huy.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:419680:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "\"Co wiecie o swoich dziadkach?\" to kontynuacja przebojowej komedii z 2015 roku \"Tata kontra tata\". Tym razem ojciec Dusty (Mark Wahlberg) i ojczym Brad (Will Ferrell) łączą siły, by pokazać swoim dzieciom, czym są perfekcyjne święta Bożego Narodzenia. Szybko jednak ich nowo powstała przyjaźń zostaje poddana testowi, kiedy w odwiedziny przyjeżdżają ich ojcowie: oldshcoolowy ojciec Dusty’ego, dziadek w typie macho (Mel Gibson) oraz ojciec Brada – przewrażliwiony, uczuciowy i ciepły, typowy dziadek z dawnych czasów (John Lithgow). Te święta będą chaosem…",
+"overviewEn": "Father and stepfather Dusty and Brad join forces to make Christmastime perfect for the children. Their newfound partnership soon gets put to the test when Dusty's old-school, macho dad and Brad's gentle father arrive to turn the holiday upside down. After a sudden change in plans, the four men decide to take the kids to a luxury resort for a fun-filled getaway that turns into a hilarious and chaotic adventure.",
+"popularity": 6.9,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 94785,
+"tmdb": 6.3
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Co wiecie o swoich dziadkach?",
+"titleEn": "Daddy's Home 2",
+"tmdbId": 419680,
+"trailerKey": "hTKMUn87SxA"
+},
+"netflix:movie:419680:sub": {
+"access": "sub",
+"backdropPath": "/wGQZepzZbZpzZW7a4aTZyAu8huy.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:419680:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "\"Co wiecie o swoich dziadkach?\" to kontynuacja przebojowej komedii z 2015 roku \"Tata kontra tata\". Tym razem ojciec Dusty (Mark Wahlberg) i ojczym Brad (Will Ferrell) łączą siły, by pokazać swoim dzieciom, czym są perfekcyjne święta Bożego Narodzenia. Szybko jednak ich nowo powstała przyjaźń zostaje poddana testowi, kiedy w odwiedziny przyjeżdżają ich ojcowie: oldshcoolowy ojciec Dusty’ego, dziadek w typie macho (Mel Gibson) oraz ojciec Brada – przewrażliwiony, uczuciowy i ciepły, typowy dziadek z dawnych czasów (John Lithgow). Te święta będą chaosem…",
+"overviewEn": "Father and stepfather Dusty and Brad join forces to make Christmastime perfect for the children. Their newfound partnership soon gets put to the test when Dusty's old-school, macho dad and Brad's gentle father arrive to turn the holiday upside down. After a sudden change in plans, the four men decide to take the kids to a luxury resort for a fun-filled getaway that turns into a hilarious and chaotic adventure.",
+"popularity": 6.9,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 94785,
+"tmdb": 6.3
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Co wiecie o swoich dziadkach?",
+"titleEn": "Daddy's Home 2",
+"tmdbId": 419680,
+"trailerKey": "hTKMUn87SxA"
 },
 "netflix:movie:425:paid": {
 "access": "paid",
@@ -162386,7 +162965,7 @@
 "origin": "schedule",
 "overview": "Megastar Jay Chou joins his A-list friends in this globe-trotting variety show packed with music and magic tricks.",
 "overviewEn": "Megastar Jay Chou joins his A-list friends in this globe-trotting variety show packed with music and magic tricks.",
-"popularity": 5.61,
+"popularity": 6.63,
 "ratings": {
 "imdb": 5.0,
 "imdbVotes": 139
@@ -162394,6 +162973,42 @@
 "serviceKey": "netflix",
 "source": "tmdb",
 "status": "announced",
+"title": "周遊記",
+"titleEn": "J-Style Trip",
+"tmdbId": 100833,
+"trailerKey": null
+},
+"netflix:tv:100833:s4e2:sub": {
+"access": "sub",
+"backdropPath": "/tDo8TmCGZv8xlvuej628rJptouM.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:100833:s4e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 4,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Megastar Jay Chou joins his A-list friends in this globe-trotting variety show packed with music and magic tricks.",
+"overviewEn": "Megastar Jay Chou joins his A-list friends in this globe-trotting variety show packed with music and magic tricks.",
+"popularity": 6.63,
+"ratings": {
+"imdb": 5.0,
+"imdbVotes": 139
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
 "title": "周遊記",
 "titleEn": "J-Style Trip",
 "tmdbId": 100833,
@@ -164279,6 +164894,39 @@
 "tmdbId": 230915,
 "trailerKey": null
 },
+"netflix:tv:233732:s1:sub": {
+"access": "sub",
+"backdropPath": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-04",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:233732:s1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Trzy pokolenia par, których szczęście determinują przeszłe wybory, szukają miłości, rozwiązują problemy małżeńskie i konfrontują się z oczekiwaniami najbliższych.",
+"overviewEn": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+"popularity": 49.08,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Cała miłość naszych serc",
+"titleEn": "All the Love Our Hearts Carry",
+"tmdbId": 233732,
+"trailerKey": "HGY8x0qy0aI"
+},
 "netflix:tv:233732:sub": {
 "access": "sub",
 "backdropPath": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
@@ -164450,7 +165098,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36332,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -164488,7 +165136,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36332,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -164526,7 +165174,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36332,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -164564,7 +165212,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36332,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -164602,7 +165250,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36332,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -164920,6 +165568,42 @@
 "titleEn": null,
 "tmdbId": 253811,
 "trailerKey": "j_0eK6R7fm8"
+},
+"netflix:tv:255690:s3:sub": {
+"access": "sub",
+"backdropPath": "/i21aRmSOavuhps0jvB1rZXBDwwb.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:255690:s3:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 3,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Magnat branży nieruchomości Ryan Serhant kieruje jedną z największych agencji w Nowym Jorku i prowadzi swoich agentów do sukcesów dzięki najdroższym ofertom.",
+"overviewEn": "Real estate mogul Ryan Serhant leads one of the biggest firms in New York and pushes his agents to greatness while tackling the most expensive listings.",
+"popularity": 3.66,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 2060
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Podbić Manhattan",
+"titleEn": "Owning Manhattan",
+"tmdbId": 255690,
+"trailerKey": "OfnFU99-uds"
 },
 "netflix:tv:256711:s2e10:sub": {
 "access": "sub",
@@ -165721,6 +166405,39 @@
 "titleEn": null,
 "tmdbId": 275204,
 "trailerKey": "IUsiTOUo3HE"
+},
+"netflix:tv:281722:s1:sub": {
+"access": "sub",
+"backdropPath": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-04",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:281722:s1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Gdy Karan dowiaduje się, że jego żona, Roshni, ma romans, postanawia zrobić wszystko, aby ją uszczęśliwić — chociaż zaczyna go to niszczyć od środka.",
+"overviewEn": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
+"popularity": 9.22,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "O Saathi Re: Kształt pożądania",
+"titleEn": "O Saathi Re",
+"tmdbId": 281722,
+"trailerKey": "ONcwarkfq90"
 },
 "netflix:tv:281722:sub": {
 "access": "sub",
@@ -172722,6 +173439,105 @@
 "tmdbId": 334629,
 "trailerKey": null
 },
+"netflix:tv:334629:s1e2:sub": {
+"access": "sub",
+"backdropPath": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
+"confirmedAt": null,
+"date": "2026-12-11",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:334629:s1e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+"overviewEn": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+"popularity": 3.18,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "Love Is Blind: South Africa",
+"titleEn": null,
+"tmdbId": 334629,
+"trailerKey": null
+},
+"netflix:tv:334629:s1e3:sub": {
+"access": "sub",
+"backdropPath": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
+"confirmedAt": null,
+"date": "2026-12-18",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:334629:s1e3:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 3,
+"episodeTo": 3,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+"overviewEn": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+"popularity": 3.18,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "Love Is Blind: South Africa",
+"titleEn": null,
+"tmdbId": 334629,
+"trailerKey": null
+},
+"netflix:tv:334629:s1e4:sub": {
+"access": "sub",
+"backdropPath": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
+"confirmedAt": null,
+"date": "2026-12-25",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:334629:s1e4:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 4,
+"episodeTo": 4,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+"overviewEn": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+"popularity": 3.18,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "Love Is Blind: South Africa",
+"titleEn": null,
+"tmdbId": 334629,
+"trailerKey": null
+},
 "netflix:tv:334629:sub": {
 "access": "sub",
 "backdropPath": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
@@ -174851,7 +175667,7 @@
 },
 "netflix:tv:343955:sub": {
 "access": "sub",
-"backdropPath": null,
+"backdropPath": "/lQiLpZ5KPHLU0MaAYA9OTX6O4go.jpg",
 "confirmedAt": "2026-12-02T18:52:41Z",
 "date": "2026-12-02",
 "dateConfirmed": true,
@@ -174872,7 +175688,7 @@
 "origin": "diff",
 "overview": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
 "overviewEn": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
-"popularity": 3.24,
+"popularity": 3.84,
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -180149,6 +180965,44 @@
 "tmdbId": 1195506,
 "trailerKey": "L63vbrf8cNc"
 },
+"player:movie:1200320:free": {
+"access": "free",
+"backdropPath": "/dC15RaDX4mmPB0omILrjTKMGy6W.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1200320:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+37
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Latem 1859 roku owdowiały lekarz niechętnie zgadza się zabrać niedawno uwolnioną niewolnicę i jej tajemniczą białą córkę w pięciodniową podróż przez krwawy Zachód, aby odnaleźć Uzdrowiciela Wiary z odległego miasta. Kobieta wierzy, że jej córka jest opętana. Lekarz uważa, że ​​jest ona po prostu nosicielem Choroby. Tak czy inaczej, faktem pozostaje, że każda żywa istota, której dotknie dziewczyna, w tajemniczy sposób umiera.",
+"overviewEn": "In the summer of 1859, a widowed physician reluctantly agrees to take a recently freed slave and her mysterious Caucasian daughter on a five-day journey through the bloody West to find a distant town's Faith Healer. The woman believes her daughter is possessed. The doctor believes she simply carries The Sickness. Either way the fact remains that every living thing the girl touches mysteriously dies.",
+"popularity": 1.8,
+"ratings": {
+"imdb": 5.6,
+"imdbVotes": 2554,
+"tmdb": 6.3
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Zdążyć przed śmiercią",
+"titleEn": "Killing Faith",
+"tmdbId": 1200320,
+"trailerKey": "XMnm5bpyI7o"
+},
 "player:movie:1211066:paid": {
 "access": "paid",
 "backdropPath": "/kS1mrZJr56m6tRxpmaIybfuOUEr.jpg",
@@ -182436,7 +183290,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -182475,7 +183329,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -182821,44 +183675,6 @@
 "titleEn": "Affection",
 "tmdbId": 1339210,
 "trailerKey": "_3IZzygr-HA"
-},
-"player:movie:1339713:paid": {
-"access": "paid",
-"backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-"confirmedAt": "2026-12-03T04:57:23Z",
-"date": "2026-12-03",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "player:movie:1339713:paid",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-27,
-53
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie to, o co prosił, ale wkrótce odkrywa, że niektóre pragnienia mają mroczną, złowrogą cenę.",
-"overviewEn": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-"popularity": 63.32,
-"ratings": {
-"imdb": 7.8,
-"imdbVotes": 446997,
-"tmdb": 8.2
-},
-"serviceKey": "player",
-"source": "tmdb",
-"status": "live",
-"title": "Obsesja",
-"titleEn": "Obsession",
-"tmdbId": 1339713,
-"trailerKey": "gMC8kkwbIQQ"
 },
 "player:movie:1340206:free": {
 "access": "free",
@@ -183926,6 +184742,39 @@
 "titleEn": "One Night Only",
 "tmdbId": 1433367,
 "trailerKey": "AvKoSR3O4NQ"
+},
+"player:movie:1436969:sub": {
+"access": "sub",
+"backdropPath": "/sDtWI3oGPc3uLxanYl8AdiWRuxV.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1436969:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Humanity is heading towards a \"climate apartheid\". The rich will pay to escape global warming, famine and conflict, while the poorest will suffer the worst consequences. By 2050, Bangladesh will have approximately 220 million inhabitants and a large part of its territory will be permanently submerged.This situation could lead to the forced displacement of between 10 and 30 million inhabitants of the country's southern coastline, forcing many Bangladeshis to flee the country as \"climate refugees\", a human collective that is expected to reach 250 million people worldwide by mid-century.On a planetary scale, we are talking about the largest mass migration in human history. How long will Dhaka be able to cope with the influx of so many people, where will these people go when the cities collapse, who will take them in?We are sitting on a big time bomb.",
+"overviewEn": "Humanity is heading towards a \"climate apartheid\". The rich will pay to escape global warming, famine and conflict, while the poorest will suffer the worst consequences. By 2050, Bangladesh will have approximately 220 million inhabitants and a large part of its territory will be permanently submerged.This situation could lead to the forced displacement of between 10 and 30 million inhabitants of the country's southern coastline, forcing many Bangladeshis to flee the country as \"climate refugees\", a human collective that is expected to reach 250 million people worldwide by mid-century.On a planetary scale, we are talking about the largest mass migration in human history. How long will Dhaka be able to cope with the influx of so many people, where will these people go when the cities collapse, who will take them in?We are sitting on a big time bomb.",
+"popularity": 0.32,
+"ratings": null,
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Black Water",
+"titleEn": null,
+"tmdbId": 1436969,
+"trailerKey": null
 },
 "player:movie:1437696:paid": {
 "access": "paid",
@@ -185142,6 +185991,43 @@
 "titleEn": "Smartie and Me",
 "tmdbId": 1584452,
 "trailerKey": "BYFMeDMq2oE"
+},
+"player:movie:1602206:free": {
+"access": "free",
+"backdropPath": null,
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1602206:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Świąteczna atmosfera, rodzinne dylematy i nowe uczucia. Kate staje przed decyzją, która może odmienić jej życie.",
+"overviewEn": "Single mom Kate is contemplating leaving the floundering small-town family business behind for the big-city life when she finds romance in an unlikely source in her hometown.",
+"popularity": 0.52,
+"ratings": {
+"imdb": 4.7,
+"imdbVotes": 39
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Kartki świąteczne",
+"titleEn": "Christmas Cards",
+"tmdbId": 1602206,
+"trailerKey": null
 },
 "player:movie:1624183:paid": {
 "access": "paid",
@@ -187691,6 +188577,43 @@
 "tmdbId": 414906,
 "trailerKey": "vc7_mH2PWHs"
 },
+"player:movie:419680:sub": {
+"access": "sub",
+"backdropPath": "/wGQZepzZbZpzZW7a4aTZyAu8huy.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:419680:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "\"Co wiecie o swoich dziadkach?\" to kontynuacja przebojowej komedii z 2015 roku \"Tata kontra tata\". Tym razem ojciec Dusty (Mark Wahlberg) i ojczym Brad (Will Ferrell) łączą siły, by pokazać swoim dzieciom, czym są perfekcyjne święta Bożego Narodzenia. Szybko jednak ich nowo powstała przyjaźń zostaje poddana testowi, kiedy w odwiedziny przyjeżdżają ich ojcowie: oldshcoolowy ojciec Dusty’ego, dziadek w typie macho (Mel Gibson) oraz ojciec Brada – przewrażliwiony, uczuciowy i ciepły, typowy dziadek z dawnych czasów (John Lithgow). Te święta będą chaosem…",
+"overviewEn": "Father and stepfather Dusty and Brad join forces to make Christmastime perfect for the children. Their newfound partnership soon gets put to the test when Dusty's old-school, macho dad and Brad's gentle father arrive to turn the holiday upside down. After a sudden change in plans, the four men decide to take the kids to a luxury resort for a fun-filled getaway that turns into a hilarious and chaotic adventure.",
+"popularity": 6.9,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 94785,
+"tmdb": 6.3
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Co wiecie o swoich dziadkach?",
+"titleEn": "Daddy's Home 2",
+"tmdbId": 419680,
+"trailerKey": "hTKMUn87SxA"
+},
 "player:movie:427641:sub": {
 "access": "sub",
 "backdropPath": "/vm8mhrjk5nQ562UQ0KbUzi0yOHr.jpg",
@@ -187960,6 +188883,84 @@
 "titleEn": null,
 "tmdbId": 44896,
 "trailerKey": "_gQys92pTqM"
+},
+"player:movie:454992:paid": {
+"access": "paid",
+"backdropPath": "/9CqzJn0nLaDNM6QWfGkuox2Oi93.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:454992:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+28,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Audrey (Mila Kunis) i Morgan (Kate McKinnon) to dwie przyjaciółki z Los Angeles. Trzydziestolatki niespodziewane zostają wplątane w międzynarodową aferę kryminalną, kiedy okazuje się, że były chłopak Audrey jest tajnym super-agentem, którego tropem podąża oddział zawodowych zabójców. Ku własnemu zdumieniu dziewczyny wskoczą w sam środek akcji, próbując uratować świat, jednocześnie uciekając przez Europę przed niebezpiecznymi przestępcami oraz pewnym czarującym, acz lekko podejrzanym brytyjskim agentem.",
+"overviewEn": "A couple of thirtysomething best friends unwittingly become entangled in an international conspiracy when one’s ex-boyfriend shows up at their apartment with a team of deadly assassins on his trail.",
+"popularity": 6.4,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 88316,
+"tmdb": 6.4
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Szpieg, który Mnie Rzucił",
+"titleEn": "The Spy Who Dumped Me",
+"tmdbId": 454992,
+"trailerKey": "CXkUaaVrB_s"
+},
+"player:movie:454992:sub": {
+"access": "sub",
+"backdropPath": "/9CqzJn0nLaDNM6QWfGkuox2Oi93.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:454992:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+28,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Audrey (Mila Kunis) i Morgan (Kate McKinnon) to dwie przyjaciółki z Los Angeles. Trzydziestolatki niespodziewane zostają wplątane w międzynarodową aferę kryminalną, kiedy okazuje się, że były chłopak Audrey jest tajnym super-agentem, którego tropem podąża oddział zawodowych zabójców. Ku własnemu zdumieniu dziewczyny wskoczą w sam środek akcji, próbując uratować świat, jednocześnie uciekając przez Europę przed niebezpiecznymi przestępcami oraz pewnym czarującym, acz lekko podejrzanym brytyjskim agentem.",
+"overviewEn": "A couple of thirtysomething best friends unwittingly become entangled in an international conspiracy when one’s ex-boyfriend shows up at their apartment with a team of deadly assassins on his trail.",
+"popularity": 6.4,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 88316,
+"tmdb": 6.4
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Szpieg, który Mnie Rzucił",
+"titleEn": "The Spy Who Dumped Me",
+"tmdbId": 454992,
+"trailerKey": "CXkUaaVrB_s"
 },
 "player:movie:4564:sub": {
 "access": "sub",
@@ -190291,6 +191292,43 @@
 "tmdbId": 643193,
 "trailerKey": null
 },
+"player:movie:643199:sub": {
+"access": "sub",
+"backdropPath": "/wXffQHXU4NcpJ2t9JuwYbT3R3kA.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:643199:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ambitna specjalistka od marketingu otrzymuje szansę życia, ma poprowadzić kluczowy projekt dla firmy. Jednak tuż przed wielką prezentacją śnieżyca uwięzi ją i jej szefa w górskim ośrodku. Odcięci od świata, zaczynają dostrzegać, że łączy ich coś więcej niż tylko praca… a świąteczna atmosfera sprzyja uczuciom, których żadne z nich się nie spodziewało.",
+"overviewEn": "A marketing executive is invited by her charming and handsome boss to pitch a major project to prospective clients at a posh resort and the two get snowed in together before any of the other guests can arrive. Now, with the hotel to themselves, a fairytale snowscape outside and sparks flying inside, they find that being alone together is all the Christmas magic they need.",
+"popularity": 0.79,
+"ratings": {
+"imdb": 5.3,
+"imdbVotes": 810
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Bardzo śnieżne święta",
+"titleEn": "Snowbound for Christmas",
+"tmdbId": 643199,
+"trailerKey": null
+},
 "player:movie:64682:sub": {
 "access": "sub",
 "backdropPath": "/cf4YmtSnNhdG7s9ERmXyaDEznEw.jpg",
@@ -192079,6 +193117,45 @@
 "titleEn": "The Paperboy",
 "tmdbId": 82390,
 "trailerKey": "Um-JcpaEwEo"
+},
+"player:movie:826451:free": {
+"access": "free",
+"backdropPath": "/pgSHldnH24OJzCb5i8R6y602q0h.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:826451:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ashley to niedościgniona Królowa Bożego Narodzenia w swoim miasteczku. Tak jest dopóki nie pojawia się Ben, który kocha święta równie mocno jak ona. Oboje łączą siły w walce o to, by święta w ich miasteczku nabrały jeszcze większego blasku.",
+"overviewEn": "Ashley Mackenzie has always been the preeminent “Christmas Queen” in town. From making hand-crafted  decorations for the office to hosting the town’s annual Christmas sweater competition, she loves everything about the holiday. That is, until she meets her match in Ben Williams, a devilishly handsome new guy in town, who loves Christmas just as much as she does – and unwittingly begins to steal her thunder.",
+"popularity": 1.29,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 559,
+"tmdb": 5.4
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Królowie Bożego Narodzenia",
+"titleEn": "Loving Christmas",
+"tmdbId": 826451,
+"trailerKey": "pgUfu0ONR6U"
 },
 "player:movie:827315:sub": {
 "access": "sub",
@@ -197678,6 +198755,72 @@
 "titleEn": null,
 "tmdbId": 235904,
 "trailerKey": "wJfvUrDssh8"
+},
+"player:tv:237003:s1e13:sub": {
+"access": "sub",
+"backdropPath": "/371vbgkRoGfp0YC7N5Ls3Vng7lL.jpg",
+"confirmedAt": null,
+"date": "2026-12-25",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:tv:237003:s1e13:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 13,
+"episodeTo": 13,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "To wyjątkowy projekt, do którego zostały zaproszone osoby ze spektrum autyzmu. Pod nadzorem profesjonalistów i po merytorycznym przygotowaniu, przeprowadzą oni wywiady z cenionymi i powszechnie znanymi postaciami ze świata polityki, mediów czy sztuki. W roli moderatora, podczas całego procesu, będzie im towarzyszył Maciej Stuhr.",
+"overviewEn": null,
+"popularity": 0.32,
+"ratings": null,
+"serviceKey": "player",
+"source": "tmdb",
+"status": "announced",
+"title": "Autentyczni",
+"titleEn": null,
+"tmdbId": 237003,
+"trailerKey": null
+},
+"player:tv:237003:s1e14:sub": {
+"access": "sub",
+"backdropPath": "/371vbgkRoGfp0YC7N5Ls3Vng7lL.jpg",
+"confirmedAt": null,
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:tv:237003:s1e14:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 14,
+"episodeTo": 14,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "To wyjątkowy projekt, do którego zostały zaproszone osoby ze spektrum autyzmu. Pod nadzorem profesjonalistów i po merytorycznym przygotowaniu, przeprowadzą oni wywiady z cenionymi i powszechnie znanymi postaciami ze świata polityki, mediów czy sztuki. W roli moderatora, podczas całego procesu, będzie im towarzyszył Maciej Stuhr.",
+"overviewEn": null,
+"popularity": 0.32,
+"ratings": null,
+"serviceKey": "player",
+"source": "tmdb",
+"status": "announced",
+"title": "Autentyczni",
+"titleEn": null,
+"tmdbId": 237003,
+"trailerKey": null
 },
 "player:tv:239710:s8e12:sub": {
 "access": "sub",
@@ -209956,7 +211099,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -209995,7 +211138,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -224995,7 +226138,7 @@
 "ratings": {
 "imdb": 5.7,
 "imdbVotes": 4336,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -229813,44 +230956,6 @@
 "titleEn": "War Flowers",
 "tmdbId": 133206,
 "trailerKey": "2KPNzgy4vlg"
-},
-"prime:movie:1339713:paid": {
-"access": "paid",
-"backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-"confirmedAt": "2026-12-03T04:57:23Z",
-"date": "2026-12-03",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "prime:movie:1339713:paid",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-27,
-53
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie to, o co prosił, ale wkrótce odkrywa, że niektóre pragnienia mają mroczną, złowrogą cenę.",
-"overviewEn": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-"popularity": 63.32,
-"ratings": {
-"imdb": 7.8,
-"imdbVotes": 446997,
-"tmdb": 8.2
-},
-"serviceKey": "prime",
-"source": "tmdb",
-"status": "live",
-"title": "Obsesja",
-"titleEn": "Obsession",
-"tmdbId": 1339713,
-"trailerKey": "gMC8kkwbIQQ"
 },
 "prime:movie:1340206:free": {
 "access": "free",
@@ -242008,6 +243113,43 @@
 "tmdbId": 416905,
 "trailerKey": null
 },
+"prime:movie:419680:sub": {
+"access": "sub",
+"backdropPath": "/wGQZepzZbZpzZW7a4aTZyAu8huy.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:419680:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "\"Co wiecie o swoich dziadkach?\" to kontynuacja przebojowej komedii z 2015 roku \"Tata kontra tata\". Tym razem ojciec Dusty (Mark Wahlberg) i ojczym Brad (Will Ferrell) łączą siły, by pokazać swoim dzieciom, czym są perfekcyjne święta Bożego Narodzenia. Szybko jednak ich nowo powstała przyjaźń zostaje poddana testowi, kiedy w odwiedziny przyjeżdżają ich ojcowie: oldshcoolowy ojciec Dusty’ego, dziadek w typie macho (Mel Gibson) oraz ojciec Brada – przewrażliwiony, uczuciowy i ciepły, typowy dziadek z dawnych czasów (John Lithgow). Te święta będą chaosem…",
+"overviewEn": "Father and stepfather Dusty and Brad join forces to make Christmastime perfect for the children. Their newfound partnership soon gets put to the test when Dusty's old-school, macho dad and Brad's gentle father arrive to turn the holiday upside down. After a sudden change in plans, the four men decide to take the kids to a luxury resort for a fun-filled getaway that turns into a hilarious and chaotic adventure.",
+"popularity": 6.9,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 94785,
+"tmdb": 6.3
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Co wiecie o swoich dziadkach?",
+"titleEn": "Daddy's Home 2",
+"tmdbId": 419680,
+"trailerKey": "hTKMUn87SxA"
+},
 "prime:movie:426258:sub": {
 "access": "sub",
 "backdropPath": "/vJOG6eOrusXe3CnEGiAVkQp1bXu.jpg",
@@ -246908,6 +248050,44 @@
 "tmdbId": 612,
 "trailerKey": "kuehOfHwnYY"
 },
+"prime:movie:613538:free": {
+"access": "free",
+"backdropPath": "/l2TRkix4bn7P7ML5hfqJpOA5BR6.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:613538:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10752,
+28,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Film oparty na prawdziwej historii. Dwaj bojownicy z Ochotniczego Batalionu \"Donbas\" zostają uwięzieni w mieście Iłowski po tym, jak regularna armia rosyjska wkracza na Ukrainę i ostrzeliwuje otoczone dywizje armii ukraińskiej w niesławnym \"zielonym korytarzu\". Bojownicy przeżywają dzięki pomocy miejscowej ludności i udaje im się przedostać przez linię frontu, by dotrzeć do wyzwolonego terytorium.",
+"overviewEn": "Based on a true story. Two fighters of 'Donbas' Volunteer Battalion get locked inside city of Ilovaysk after regular Russian army enters Ukraine and shells the surrounded divisions of Ukrainian Army in the infamous would-be 'green corridor'. The fighters survive thanks to the help of the locals and manage to break out through the front line to reach the freed territory. Taras Kostanchuk who is playing himself as 'Beshoot' is that same Donbas commander who is the prototype of the story. Half of the actors and extras are real 'Donbas' volunteers who survived the battle.",
+"popularity": 0.7,
+"ratings": {
+"imdb": 7.5,
+"imdbVotes": 696
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Batalion Donbas",
+"titleEn": "Beshoot",
+"tmdbId": 613538,
+"trailerKey": null
+},
 "prime:movie:614917:sub": {
 "access": "sub",
 "backdropPath": "/ljCKYCSRMNyZNyke5Lc1I8nW5b2.jpg",
@@ -247021,6 +248201,45 @@
 "titleEn": "Arthur the King",
 "tmdbId": 618588,
 "trailerKey": "_koQEI34KSQ"
+},
+"prime:movie:619979:free": {
+"access": "free",
+"backdropPath": "/lcITbesmy0IBO6TXTAgQHJE6Asx.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:619979:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+9648,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Vic i Melinda sprawiają wrażenie pary idealnej, jeśli nie liczyć jednego: Melinda lubi flirtować i romansować. Vic wydaje się tym nie przejmować, jednak sprawy przyjmują nieoczekiwany obrót, gdy jeden z kochanków Melindy znika, a Vic sugeruje jej kolejnemu wielbicielowi, że stoi za tym zniknięciem. Pogłoski zaczynają krążyć. Jest tylko kwestią czasu, kiedy Vic naprawdę ubrudzi ręce krwią...",
+"overviewEn": "A well-to-do husband who allows his wife to have affairs in order to avoid a divorce becomes a prime suspect in the disappearance of her lovers.",
+"popularity": 8.48,
+"ratings": {
+"imdb": 5.5,
+"imdbVotes": 74588,
+"tmdb": 5.8
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Głęboka woda",
+"titleEn": "Deep Water",
+"tmdbId": 619979,
+"trailerKey": "90JsrQwE5CA"
 },
 "prime:movie:625136:sub": {
 "access": "sub",
@@ -266006,7 +267225,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -266045,7 +267264,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -266207,44 +267426,6 @@
 "titleEn": null,
 "tmdbId": 1329016,
 "trailerKey": "AMGTKmTGBOU"
-},
-"rakuten:movie:1339713:paid": {
-"access": "paid",
-"backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-"confirmedAt": "2026-12-03T04:57:23Z",
-"date": "2026-12-03",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "rakuten:movie:1339713:paid",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-27,
-53
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie to, o co prosił, ale wkrótce odkrywa, że niektóre pragnienia mają mroczną, złowrogą cenę.",
-"overviewEn": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-"popularity": 63.32,
-"ratings": {
-"imdb": 7.8,
-"imdbVotes": 446997,
-"tmdb": 8.2
-},
-"serviceKey": "rakuten",
-"source": "tmdb",
-"status": "live",
-"title": "Obsesja",
-"titleEn": "Obsession",
-"tmdbId": 1339713,
-"trailerKey": "gMC8kkwbIQQ"
 },
 "rakuten:movie:1340206:free": {
 "access": "free",
@@ -272682,6 +273863,45 @@
 "titleEn": "King Richard",
 "tmdbId": 614917,
 "trailerKey": "_6bsugyNpDU"
+},
+"rakuten:movie:619979:sub": {
+"access": "sub",
+"backdropPath": "/lcITbesmy0IBO6TXTAgQHJE6Asx.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:619979:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+9648,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Vic i Melinda sprawiają wrażenie pary idealnej, jeśli nie liczyć jednego: Melinda lubi flirtować i romansować. Vic wydaje się tym nie przejmować, jednak sprawy przyjmują nieoczekiwany obrót, gdy jeden z kochanków Melindy znika, a Vic sugeruje jej kolejnemu wielbicielowi, że stoi za tym zniknięciem. Pogłoski zaczynają krążyć. Jest tylko kwestią czasu, kiedy Vic naprawdę ubrudzi ręce krwią...",
+"overviewEn": "A well-to-do husband who allows his wife to have affairs in order to avoid a divorce becomes a prime suspect in the disappearance of her lovers.",
+"popularity": 8.48,
+"ratings": {
+"imdb": 5.5,
+"imdbVotes": 74588,
+"tmdb": 5.8
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Głęboka woda",
+"titleEn": "Deep Water",
+"tmdbId": 619979,
+"trailerKey": "90JsrQwE5CA"
 },
 "rakuten:movie:628704:paid": {
 "access": "paid",
@@ -289542,7 +290762,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -289581,7 +290801,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 46044,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -291625,6 +292845,80 @@
 "titleEn": "Smartie and Me",
 "tmdbId": 1584452,
 "trailerKey": "BYFMeDMq2oE"
+},
+"tvpvod:movie:1602206:free": {
+"access": "free",
+"backdropPath": null,
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1602206:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Świąteczna atmosfera, rodzinne dylematy i nowe uczucia. Kate staje przed decyzją, która może odmienić jej życie.",
+"overviewEn": "Single mom Kate is contemplating leaving the floundering small-town family business behind for the big-city life when she finds romance in an unlikely source in her hometown.",
+"popularity": 0.52,
+"ratings": {
+"imdb": 4.7,
+"imdbVotes": 39
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Kartki świąteczne",
+"titleEn": "Christmas Cards",
+"tmdbId": 1602206,
+"trailerKey": null
+},
+"tvpvod:movie:1602206:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1602206:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Świąteczna atmosfera, rodzinne dylematy i nowe uczucia. Kate staje przed decyzją, która może odmienić jej życie.",
+"overviewEn": "Single mom Kate is contemplating leaving the floundering small-town family business behind for the big-city life when she finds romance in an unlikely source in her hometown.",
+"popularity": 0.52,
+"ratings": {
+"imdb": 4.7,
+"imdbVotes": 39
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Kartki świąteczne",
+"titleEn": "Christmas Cards",
+"tmdbId": 1602206,
+"trailerKey": null
 },
 "tvpvod:movie:1604303:free": {
 "access": "free",
@@ -301796,6 +303090,84 @@
 "titleEn": "Monster Family 2",
 "tmdbId": 823609,
 "trailerKey": "46stXhjVF8Y"
+},
+"tvpvod:movie:826451:free": {
+"access": "free",
+"backdropPath": "/pgSHldnH24OJzCb5i8R6y602q0h.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:826451:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ashley to niedościgniona Królowa Bożego Narodzenia w swoim miasteczku. Tak jest dopóki nie pojawia się Ben, który kocha święta równie mocno jak ona. Oboje łączą siły w walce o to, by święta w ich miasteczku nabrały jeszcze większego blasku.",
+"overviewEn": "Ashley Mackenzie has always been the preeminent “Christmas Queen” in town. From making hand-crafted  decorations for the office to hosting the town’s annual Christmas sweater competition, she loves everything about the holiday. That is, until she meets her match in Ben Williams, a devilishly handsome new guy in town, who loves Christmas just as much as she does – and unwittingly begins to steal her thunder.",
+"popularity": 1.29,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 559,
+"tmdb": 5.4
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Królowie Bożego Narodzenia",
+"titleEn": "Loving Christmas",
+"tmdbId": 826451,
+"trailerKey": "pgUfu0ONR6U"
+},
+"tvpvod:movie:826451:sub": {
+"access": "sub",
+"backdropPath": "/pgSHldnH24OJzCb5i8R6y602q0h.jpg",
+"confirmedAt": "2026-12-05T22:17:51Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:826451:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ashley to niedościgniona Królowa Bożego Narodzenia w swoim miasteczku. Tak jest dopóki nie pojawia się Ben, który kocha święta równie mocno jak ona. Oboje łączą siły w walce o to, by święta w ich miasteczku nabrały jeszcze większego blasku.",
+"overviewEn": "Ashley Mackenzie has always been the preeminent “Christmas Queen” in town. From making hand-crafted  decorations for the office to hosting the town’s annual Christmas sweater competition, she loves everything about the holiday. That is, until she meets her match in Ben Williams, a devilishly handsome new guy in town, who loves Christmas just as much as she does – and unwittingly begins to steal her thunder.",
+"popularity": 1.29,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 559,
+"tmdb": 5.4
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Królowie Bożego Narodzenia",
+"titleEn": "Loving Christmas",
+"tmdbId": 826451,
+"trailerKey": "pgUfu0ONR6U"
 },
 "tvpvod:movie:844404:paid": {
 "access": "paid",
