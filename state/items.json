@@ -4821,7 +4821,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1950,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "appletv",
 "source": "tmdb",
@@ -10100,6 +10100,39 @@
 "titleEn": null,
 "tmdbId": 1853999,
 "trailerKey": null
+},
+"appletv:movie:1860429:paid": {
+"access": "paid",
+"backdropPath": "/vTFQDyi0Pg8Eeb2DYja62k27A2y.jpg",
+"confirmedAt": "2026-12-06T22:21:53Z",
+"date": "2026-12-06",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1860429:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Through personal stories from people who have transformed their health and insights from experts, Reversing Diabetes challenges the idea that type 2 diabetes is inevitably progressive and explores nutrition as a powerful tool for improving health. Grounded in decades of medical research, the film offers a hopeful, science-backed look at how food can help transform the course of a chronic disease.",
+"overviewEn": "Through personal stories from people who have transformed their health and insights from experts, Reversing Diabetes challenges the idea that type 2 diabetes is inevitably progressive and explores nutrition as a powerful tool for improving health. Grounded in decades of medical research, the film offers a hopeful, science-backed look at how food can help transform the course of a chronic disease.",
+"popularity": 0.1,
+"ratings": null,
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Reversing Diabetes",
+"titleEn": null,
+"tmdbId": 1860429,
+"trailerKey": "rQklxEbnYSI"
 },
 "appletv:movie:18683:sub": {
 "access": "sub",
@@ -26740,7 +26773,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -26779,7 +26812,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -29575,7 +29608,7 @@
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 3226,
-"tmdb": 8.2
+"tmdb": 8.1
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -35327,7 +35360,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -35366,7 +35399,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -39906,7 +39939,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10884,
-"tmdb": 6.8
+"tmdb": 6.7
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -39945,7 +39978,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10884,
-"tmdb": 6.8
+"tmdb": 6.7
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -126527,7 +126560,7 @@
 "access": "sub",
 "backdropPath": "/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
 "confirmedAt": "2026-12-02T18:52:41Z",
-"date": "2026-11-29",
+"date": "2026-12-05",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "disney:movie:1594516:sub",
@@ -126548,10 +126581,11 @@
 "origin": "schedule",
 "overview": "Po nieudanej randce w ciemno Lindsey i Philip przypadkowo wpadają na siebie w Walt Disney World Resort, gdzie jedno świąteczne życzenie daje im szansę na wspólne „i żyli długo i szczęśliwie”.",
 "overviewEn": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
-"popularity": 21.64,
+"popularity": 23.56,
 "ratings": {
 "imdb": 6.3,
-"imdbVotes": 1553
+"imdbVotes": 1553,
+"tmdb": 7.4
 },
 "serviceKey": "disney",
 "source": "tmdb",
@@ -149088,7 +149122,7 @@
 },
 "hbomax:tv:328128:s1:sub": {
 "access": "sub",
-"backdropPath": "/q8z7lv2eQeza2rEt7O0YH8lAAbw.jpg",
+"backdropPath": "/jsxGF4pamTv3OeNtzB2TCZrlphz.jpg",
 "confirmedAt": "2026-12-05T22:17:51Z",
 "date": "2026-12-04",
 "dateConfirmed": true,
@@ -149122,7 +149156,7 @@
 },
 "hbomax:tv:328128:sub": {
 "access": "sub",
-"backdropPath": "/q8z7lv2eQeza2rEt7O0YH8lAAbw.jpg",
+"backdropPath": "/jsxGF4pamTv3OeNtzB2TCZrlphz.jpg",
 "confirmedAt": "2026-12-05T14:18:33Z",
 "date": "2026-12-05",
 "dateConfirmed": true,
@@ -152272,74 +152306,6 @@
 "tmdbId": 89341,
 "trailerKey": null
 },
-"hbomax:tv:89341:s13e11:sub": {
-"access": "sub",
-"backdropPath": "/8y1K2Q2YvikLiIgH6whgwzbviK4.jpg",
-"confirmedAt": "2026-12-06T14:22:39Z",
-"date": "2026-12-06",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "hbomax:tv:89341:s13e11:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 11,
-"episodeTo": 11,
-"genres": [
-10764,
-99
-],
-"kind": "doc_series",
-"season": 13,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Stylista fryzur Andrzej Wierzbicki i mistrz koloryzacji Tomasz Schmidt odwiedzą podupadające zakłady fryzjerskie. Znajdą przyczyny kłopotów, podpowiedzą, jakie wprowadzić zmiany. W programie kłótnie, awantury, urażone ambicje, łzy, ale też zapał i chęć wprowadzenia drastycznych zmian oraz radość z sukcesu.",
-"overviewEn": null,
-"popularity": 1.07,
-"ratings": null,
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "live",
-"title": "Ostre cięcie",
-"titleEn": null,
-"tmdbId": 89341,
-"trailerKey": null
-},
-"hbomax:tv:89341:s13e12:sub": {
-"access": "sub",
-"backdropPath": "/8y1K2Q2YvikLiIgH6whgwzbviK4.jpg",
-"confirmedAt": null,
-"date": "2026-12-13",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "hbomax:tv:89341:s13e12:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 12,
-"episodeTo": 12,
-"genres": [
-10764,
-99
-],
-"kind": "doc_series",
-"season": 13,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Stylista fryzur Andrzej Wierzbicki i mistrz koloryzacji Tomasz Schmidt odwiedzą podupadające zakłady fryzjerskie. Znajdą przyczyny kłopotów, podpowiedzą, jakie wprowadzić zmiany. W programie kłótnie, awantury, urażone ambicje, łzy, ale też zapał i chęć wprowadzenia drastycznych zmian oraz radość z sukcesu.",
-"overviewEn": null,
-"popularity": 1.07,
-"ratings": null,
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "announced",
-"title": "Ostre cięcie",
-"titleEn": null,
-"tmdbId": 89341,
-"trailerKey": null
-},
 "hbomax:tv:89341:s13e7:sub": {
 "access": "sub",
 "backdropPath": "/8y1K2Q2YvikLiIgH6whgwzbviK4.jpg",
@@ -154099,7 +154065,7 @@
 },
 "netflix:movie:1379537:sub": {
 "access": "sub",
-"backdropPath": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+"backdropPath": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
 "confirmedAt": "2026-12-05T14:18:33Z",
 "date": "2026-12-04",
 "dateConfirmed": true,
@@ -154125,7 +154091,7 @@
 "ratings": {
 "imdb": 5.3,
 "imdbVotes": 1477,
-"tmdb": 6.5
+"tmdb": 6.4
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -154370,7 +154336,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 7253,
-"tmdb": 7.9
+"tmdb": 7.7
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -155135,7 +155101,7 @@
 "access": "sub",
 "backdropPath": "/i96RRYy6x3B7odA85n1jy37rTmz.jpg",
 "confirmedAt": "2026-12-06T14:22:39Z",
-"date": "2026-12-06",
+"date": "2026-12-04",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:movie:1532787:sub",
@@ -155151,7 +155117,7 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Filming five friends for nearly fifty-years—first as free-spirited guides on the Colorado River—director Robb Moss now finds the group in their seventies grappling with the choices they’ve made as individuals and as a generation. The film interweaves moments from the distant past with those of the recent present, exploring the inexorable flow of aging and the unfinished project of living.",
 "overviewEn": "Filming five friends for nearly fifty-years—first as free-spirited guides on the Colorado River—director Robb Moss now finds the group in their seventies grappling with the choices they’ve made as individuals and as a generation. The film interweaves moments from the distant past with those of the recent present, exploring the inexorable flow of aging and the unfinished project of living.",
 "popularity": 2.01,
@@ -166808,7 +166774,7 @@
 "source": "tmdb",
 "status": "live",
 "title": "Cała miłość naszych serc",
-"titleEn": "All the Love Our Hearts Carry",
+"titleEn": "Jo Bachay Hain Sang Samait Lo",
 "tmdbId": 233732,
 "trailerKey": "HGY8x0qy0aI"
 },
@@ -166844,7 +166810,7 @@
 "source": "tmdb",
 "status": "live",
 "title": "Cała miłość naszych serc",
-"titleEn": "All the Love Our Hearts Carry",
+"titleEn": "Jo Bachay Hain Sang Samait Lo",
 "tmdbId": 233732,
 "trailerKey": "HGY8x0qy0aI"
 },
@@ -167029,6 +166995,44 @@
 "serviceKey": "netflix",
 "source": "tmdb",
 "status": "live",
+"title": "The Great Indian Kapil Show",
+"titleEn": null,
+"tmdbId": 247769,
+"trailerKey": "bftjfqS3v6k"
+},
+"netflix:tv:247769:s5e12:sub": {
+"access": "sub",
+"backdropPath": "/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
+"confirmedAt": null,
+"date": "2026-12-12",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:247769:s5e12:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 12,
+"episodeTo": 12,
+"genres": [
+10767,
+35
+],
+"kind": "series",
+"season": 5,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
+"overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
+"popularity": 21.98,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 36332,
+"tmdb": 7.3
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
 "title": "The Great Indian Kapil Show",
 "titleEn": null,
 "tmdbId": 247769,
@@ -172776,6 +172780,40 @@
 "tmdbId": 320936,
 "trailerKey": null
 },
+"netflix:tv:320936:s1e15:sub": {
+"access": "sub",
+"backdropPath": "/aDdbMas98lyOdspbSqWpqbho5Wx.jpg",
+"confirmedAt": null,
+"date": "2026-12-11",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:320936:s1e15:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 15,
+"episodeTo": 15,
+"genres": [
+80,
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Stephanie Soo dives deep into today's most explosive cases to uncover killers and predators who thought their stories would stay buried.",
+"overviewEn": "Stephanie Soo dives deep into today's most explosive cases to uncover killers and predators who thought their stories would stay buried.",
+"popularity": 1.74,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "The Rotten Files with Stephanie Soo",
+"titleEn": null,
+"tmdbId": 320936,
+"trailerKey": null
+},
 "netflix:tv:321421:s1e879:sub": {
 "access": "sub",
 "backdropPath": "/9BTe8tU3OSA29Gn5487bVEGK44b.jpg",
@@ -174902,43 +174940,6 @@
 "serviceKey": "netflix",
 "source": "tmdb",
 "status": "live",
-"title": "Cienie dziesięciu ninja",
-"titleEn": "Shadows of the Ten Ninja",
-"tmdbId": 332649,
-"trailerKey": null
-},
-"netflix:tv:332649:s1e8:sub": {
-"access": "sub",
-"backdropPath": "/uNk5pCHUNgxGoe4bJuMYjAAuKFf.jpg",
-"confirmedAt": null,
-"date": "2026-12-11",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "netflix:tv:332649:s1e8:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 8,
-"episodeTo": 8,
-"genres": [
-10759,
-10768
-],
-"kind": "series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Czternaście lat po bitwie pod Sekigaharą uwięziony wojownik Sanada Yukimura łączy siły z wyjątkowo utalentowanym ninja Sasuke Sarutobi i dziewięcioma innymi wojownikami, by uciec z niewoli i chronić rodzinę Toyotomi przed ambicjami Ieyasu Tokugawy. Gdy Sanada Ten Braves zmierzają ku oblężeniu Osaki, stają wobec zdrad, rywalizacji i niebezpiecznych intryg, jednocześnie tworząc niezłomne więzi i stawiając wyzwanie potężnemu reżimowi Tokugawy.",
-"overviewEn": "When Ieyasu Tokugawa declares war on the Toyotomi, the Sanada Ten Braves come together in a decisive battle against the current ruler of Japan.",
-"popularity": 13.0,
-"ratings": {
-"imdb": 5.5,
-"imdbVotes": 114
-},
-"serviceKey": "netflix",
-"source": "tmdb",
-"status": "announced",
 "title": "Cienie dziesięciu ninja",
 "titleEn": "Shadows of the Ten Ninja",
 "tmdbId": 332649,
@@ -180623,7 +180624,7 @@
 "ratings": {
 "imdb": 4.2,
 "imdbVotes": 9473,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -181894,7 +181895,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -181933,7 +181934,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -182964,7 +182965,7 @@
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 3226,
-"tmdb": 8.2
+"tmdb": 8.1
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -184573,7 +184574,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -184612,7 +184613,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -186354,7 +186355,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10884,
-"tmdb": 6.8
+"tmdb": 6.7
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -186661,7 +186662,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1950,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -208069,74 +208070,6 @@
 "tmdbId": 89341,
 "trailerKey": null
 },
-"player:tv:89341:s13e11:sub": {
-"access": "sub",
-"backdropPath": "/8y1K2Q2YvikLiIgH6whgwzbviK4.jpg",
-"confirmedAt": "2026-12-06T14:22:39Z",
-"date": "2026-12-06",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "player:tv:89341:s13e11:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 11,
-"episodeTo": 11,
-"genres": [
-10764,
-99
-],
-"kind": "doc_series",
-"season": 13,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Stylista fryzur Andrzej Wierzbicki i mistrz koloryzacji Tomasz Schmidt odwiedzą podupadające zakłady fryzjerskie. Znajdą przyczyny kłopotów, podpowiedzą, jakie wprowadzić zmiany. W programie kłótnie, awantury, urażone ambicje, łzy, ale też zapał i chęć wprowadzenia drastycznych zmian oraz radość z sukcesu.",
-"overviewEn": null,
-"popularity": 1.07,
-"ratings": null,
-"serviceKey": "player",
-"source": "tmdb",
-"status": "live",
-"title": "Ostre cięcie",
-"titleEn": null,
-"tmdbId": 89341,
-"trailerKey": null
-},
-"player:tv:89341:s13e12:sub": {
-"access": "sub",
-"backdropPath": "/8y1K2Q2YvikLiIgH6whgwzbviK4.jpg",
-"confirmedAt": null,
-"date": "2026-12-13",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "player:tv:89341:s13e12:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 12,
-"episodeTo": 12,
-"genres": [
-10764,
-99
-],
-"kind": "doc_series",
-"season": 13,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Stylista fryzur Andrzej Wierzbicki i mistrz koloryzacji Tomasz Schmidt odwiedzą podupadające zakłady fryzjerskie. Znajdą przyczyny kłopotów, podpowiedzą, jakie wprowadzić zmiany. W programie kłótnie, awantury, urażone ambicje, łzy, ale też zapał i chęć wprowadzenia drastycznych zmian oraz radość z sukcesu.",
-"overviewEn": null,
-"popularity": 1.07,
-"ratings": null,
-"serviceKey": "player",
-"source": "tmdb",
-"status": "announced",
-"title": "Ostre cięcie",
-"titleEn": null,
-"tmdbId": 89341,
-"trailerKey": null
-},
 "player:tv:89341:s13e7:sub": {
 "access": "sub",
 "backdropPath": "/8y1K2Q2YvikLiIgH6whgwzbviK4.jpg",
@@ -209137,7 +209070,7 @@
 "ratings": {
 "imdb": 4.2,
 "imdbVotes": 9473,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -210526,7 +210459,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -210564,7 +210497,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -212993,7 +212926,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -213032,7 +212965,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -214816,7 +214749,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10884,
-"tmdb": 6.8
+"tmdb": 6.7
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -215192,7 +215125,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1950,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -226595,7 +226528,7 @@
 "ratings": {
 "imdb": 4.2,
 "imdbVotes": 9473,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -228339,7 +228272,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -228378,7 +228311,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -230055,7 +229988,7 @@
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 3226,
-"tmdb": 8.2
+"tmdb": 8.1
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -230749,8 +230682,8 @@
 "serviceKey": "prime",
 "source": "tmdb",
 "status": "announced",
-"title": "I Love Boosters",
-"titleEn": null,
+"title": "Królowe butików",
+"titleEn": "I Love Boosters",
 "tmdbId": 1227877,
 "trailerKey": "I1xZegSgN8w"
 },
@@ -232618,7 +232551,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -232657,7 +232590,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -234856,7 +234789,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10884,
-"tmdb": 6.8
+"tmdb": 6.7
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -235414,7 +235347,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1950,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -260754,9 +260687,281 @@
 "tmdbId": 258488,
 "trailerKey": "NRu-AQjby7M"
 },
+"prime:tv:258862:s1e1:sub": {
+"access": "sub",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+"confirmedAt": "2026-12-06T22:21:53Z",
+"date": "2026-12-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:tv:258862:s1e1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 1,
+"episodeTo": 1,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W 1258 roku, gdy po trzech dekadach wojny z Mongołami klęska Goryeo wydaje się nieunikniona, cesarz rozkazuje odnaleźć święty klejnot Awalokiteśwary. Elitarni wojownicy Yabyeolcho wyruszają z Gangdo w poszukiwaniu nadziei. Przemierzają spustoszone ziemie, unikając oddziałów wroga. Gdy docierają na kontynent, zastają Goryeo w ruinie. Ich tropem rusza najgroźniejsza mongolska jednostka.",
+"overviewEn": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+"popularity": 24.44,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Święty klejnot",
+"titleEn": "Sacred Jewel",
+"tmdbId": 258862,
+"trailerKey": "7tcOmzjf2m0"
+},
+"prime:tv:258862:s1e2:sub": {
+"access": "sub",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+"confirmedAt": "2026-12-06T22:21:53Z",
+"date": "2026-12-06",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:tv:258862:s1e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W 1258 roku, gdy po trzech dekadach wojny z Mongołami klęska Goryeo wydaje się nieunikniona, cesarz rozkazuje odnaleźć święty klejnot Awalokiteśwary. Elitarni wojownicy Yabyeolcho wyruszają z Gangdo w poszukiwaniu nadziei. Przemierzają spustoszone ziemie, unikając oddziałów wroga. Gdy docierają na kontynent, zastają Goryeo w ruinie. Ich tropem rusza najgroźniejsza mongolska jednostka.",
+"overviewEn": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+"popularity": 24.44,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Święty klejnot",
+"titleEn": "Sacred Jewel",
+"tmdbId": 258862,
+"trailerKey": "7tcOmzjf2m0"
+},
+"prime:tv:258862:s1e3:sub": {
+"access": "sub",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+"confirmedAt": null,
+"date": "2026-12-12",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:tv:258862:s1e3:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 3,
+"episodeTo": 3,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W 1258 roku, gdy po trzech dekadach wojny z Mongołami klęska Goryeo wydaje się nieunikniona, cesarz rozkazuje odnaleźć święty klejnot Awalokiteśwary. Elitarni wojownicy Yabyeolcho wyruszają z Gangdo w poszukiwaniu nadziei. Przemierzają spustoszone ziemie, unikając oddziałów wroga. Gdy docierają na kontynent, zastają Goryeo w ruinie. Ich tropem rusza najgroźniejsza mongolska jednostka.",
+"overviewEn": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+"popularity": 24.44,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "announced",
+"title": "Święty klejnot",
+"titleEn": "Sacred Jewel",
+"tmdbId": 258862,
+"trailerKey": "7tcOmzjf2m0"
+},
+"prime:tv:258862:s1e4:sub": {
+"access": "sub",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+"confirmedAt": null,
+"date": "2026-12-13",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:tv:258862:s1e4:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 4,
+"episodeTo": 4,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W 1258 roku, gdy po trzech dekadach wojny z Mongołami klęska Goryeo wydaje się nieunikniona, cesarz rozkazuje odnaleźć święty klejnot Awalokiteśwary. Elitarni wojownicy Yabyeolcho wyruszają z Gangdo w poszukiwaniu nadziei. Przemierzają spustoszone ziemie, unikając oddziałów wroga. Gdy docierają na kontynent, zastają Goryeo w ruinie. Ich tropem rusza najgroźniejsza mongolska jednostka.",
+"overviewEn": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+"popularity": 24.44,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "announced",
+"title": "Święty klejnot",
+"titleEn": "Sacred Jewel",
+"tmdbId": 258862,
+"trailerKey": "7tcOmzjf2m0"
+},
+"prime:tv:258862:s1e5:sub": {
+"access": "sub",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+"confirmedAt": null,
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:tv:258862:s1e5:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 5,
+"episodeTo": 5,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W 1258 roku, gdy po trzech dekadach wojny z Mongołami klęska Goryeo wydaje się nieunikniona, cesarz rozkazuje odnaleźć święty klejnot Awalokiteśwary. Elitarni wojownicy Yabyeolcho wyruszają z Gangdo w poszukiwaniu nadziei. Przemierzają spustoszone ziemie, unikając oddziałów wroga. Gdy docierają na kontynent, zastają Goryeo w ruinie. Ich tropem rusza najgroźniejsza mongolska jednostka.",
+"overviewEn": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+"popularity": 24.44,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "announced",
+"title": "Święty klejnot",
+"titleEn": "Sacred Jewel",
+"tmdbId": 258862,
+"trailerKey": "7tcOmzjf2m0"
+},
+"prime:tv:258862:s1e6:sub": {
+"access": "sub",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+"confirmedAt": null,
+"date": "2026-12-20",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:tv:258862:s1e6:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 6,
+"episodeTo": 6,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W 1258 roku, gdy po trzech dekadach wojny z Mongołami klęska Goryeo wydaje się nieunikniona, cesarz rozkazuje odnaleźć święty klejnot Awalokiteśwary. Elitarni wojownicy Yabyeolcho wyruszają z Gangdo w poszukiwaniu nadziei. Przemierzają spustoszone ziemie, unikając oddziałów wroga. Gdy docierają na kontynent, zastają Goryeo w ruinie. Ich tropem rusza najgroźniejsza mongolska jednostka.",
+"overviewEn": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+"popularity": 24.44,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "announced",
+"title": "Święty klejnot",
+"titleEn": "Sacred Jewel",
+"tmdbId": 258862,
+"trailerKey": "7tcOmzjf2m0"
+},
+"prime:tv:258862:s1e7:sub": {
+"access": "sub",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+"confirmedAt": null,
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:tv:258862:s1e7:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 7,
+"episodeTo": 7,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W 1258 roku, gdy po trzech dekadach wojny z Mongołami klęska Goryeo wydaje się nieunikniona, cesarz rozkazuje odnaleźć święty klejnot Awalokiteśwary. Elitarni wojownicy Yabyeolcho wyruszają z Gangdo w poszukiwaniu nadziei. Przemierzają spustoszone ziemie, unikając oddziałów wroga. Gdy docierają na kontynent, zastają Goryeo w ruinie. Ich tropem rusza najgroźniejsza mongolska jednostka.",
+"overviewEn": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+"popularity": 24.44,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "announced",
+"title": "Święty klejnot",
+"titleEn": "Sacred Jewel",
+"tmdbId": 258862,
+"trailerKey": "7tcOmzjf2m0"
+},
+"prime:tv:258862:s1e8:sub": {
+"access": "sub",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+"confirmedAt": null,
+"date": "2026-12-27",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:tv:258862:s1e8:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 8,
+"episodeTo": 8,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W 1258 roku, gdy po trzech dekadach wojny z Mongołami klęska Goryeo wydaje się nieunikniona, cesarz rozkazuje odnaleźć święty klejnot Awalokiteśwary. Elitarni wojownicy Yabyeolcho wyruszają z Gangdo w poszukiwaniu nadziei. Przemierzają spustoszone ziemie, unikając oddziałów wroga. Gdy docierają na kontynent, zastają Goryeo w ruinie. Ich tropem rusza najgroźniejsza mongolska jednostka.",
+"overviewEn": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+"popularity": 24.44,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "announced",
+"title": "Święty klejnot",
+"titleEn": "Sacred Jewel",
+"tmdbId": 258862,
+"trailerKey": "7tcOmzjf2m0"
+},
 "prime:tv:258862:sub": {
 "access": "sub",
-"backdropPath": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+"backdropPath": "/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
 "confirmedAt": "2026-12-06T14:22:39Z",
 "date": "2026-12-06",
 "dateConfirmed": true,
@@ -266499,7 +266704,7 @@
 "ratings": {
 "imdb": 4.2,
 "imdbVotes": 9473,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -267493,7 +267698,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -267532,7 +267737,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -268377,7 +268582,7 @@
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 3226,
-"tmdb": 8.2
+"tmdb": 8.1
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -269792,7 +269997,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -269831,7 +270036,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -271316,7 +271521,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10884,
-"tmdb": 6.8
+"tmdb": 6.7
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -271734,7 +271939,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1950,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -289343,7 +289548,7 @@
 "ratings": {
 "imdb": 4.2,
 "imdbVotes": 9473,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -290706,7 +290911,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -290745,7 +290950,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10192,
-"tmdb": 6.7
+"tmdb": 6.6
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -293728,7 +293933,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -293767,7 +293972,7 @@
 "ratings": {
 "imdb": 5.8,
 "imdbVotes": 9847,
-"tmdb": 6.0
+"tmdb": 5.9
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -295079,7 +295284,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 10884,
-"tmdb": 6.8
+"tmdb": 6.7
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
