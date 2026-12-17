@@ -4844,7 +4844,7 @@
 },
 "appletv:movie:1368337:paid": {
 "access": "paid",
-"backdropPath": "/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
+"backdropPath": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
 "confirmedAt": "2026-11-19T14:24:06Z",
 "date": "2026-11-18",
 "dateConfirmed": true,
@@ -4867,7 +4867,7 @@
 "origin": "schedule",
 "overview": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
 "overviewEn": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-"popularity": 481.72,
+"popularity": 145.74,
 "ratings": {
 "imdb": 8.3,
 "imdbVotes": 627302,
@@ -4917,6 +4917,43 @@
 "titleEn": null,
 "tmdbId": 1371,
 "trailerKey": "o7vbDPUMWDc"
+},
+"appletv:movie:1374:free": {
+"access": "free",
+"backdropPath": "/uiUb4KJ6tadldqlJme49TW1r3jA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1374:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tym razem Rocky Balboa zmierzy się z radzieckim mistrzem świata amatorów Ivanem Drago, zwanym \"Syberyjskim Expresem\".  Do USA przybywa Drago - mistrz Związku Radzieckiego w boksie. Apollo Creed, przeciwnik Rocky'ego z części I i II, pragnie efektownie zakończyć karierę i dlatego decyduje się na pokazową walkę z Drago. Starcie bokserów kończy się tragedią - Apollo w wyniku ran umiera na ringu. Rocky, czując się odpowiedzialnym za śmierć przyjaciela, wyjeżdża do ZSRR, aby stoczyć największą i najniebezpieczniejszą walkę swego życia.",
+"overviewEn": "Rocky Balboa holds the world heavyweight championship, but a new challenger has stepped forward: Drago, a six-foot-four, 261-pound fighter who has the backing of the Soviet Union. This time, Rocky's training regimen takes him to Siberia, where he prepares for a globally televised match in the heart of Moscow. But nothing can truly prepare him for what he's about to face – a fight to the finish, in which he must defend not only himself, but also the honor of his country!",
+"popularity": 9.61,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 252855,
+"tmdb": 7.1
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Rocky IV",
+"titleEn": null,
+"tmdbId": 1374,
+"trailerKey": "kp1e9ReSD0E"
 },
 "appletv:movie:1376706:free": {
 "access": "free",
@@ -12570,6 +12607,44 @@
 "tmdbId": 205775,
 "trailerKey": "goHv0qmQYy4"
 },
+"appletv:movie:209247:free": {
+"access": "free",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:209247:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
+},
 "appletv:movie:211672:sub": {
 "access": "sub",
 "backdropPath": "/wKrxeY6lbu7KFBsWVcMH6M8avwr.jpg",
@@ -13859,6 +13934,45 @@
 "titleEn": "Despicable Me 3",
 "tmdbId": 324852,
 "trailerKey": "oagwBHoh6Rs"
+},
+"appletv:movie:329440:sub": {
+"access": "sub",
+"backdropPath": "/c6GGumaw3bvhX15NXK30heuCnaC.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:329440:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53,
+9648
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Japoński las Aokigahara ma swoją smutną, przerażającą historię. To miejsce, do którego zmierzają ludzie z całej Japonii, by odebrać sobie życie. Sara nie chce umierać, a jednak i ona wybiera się do tajemniczego, pełnego grozy lasu. To tam zaginęła jej bliźniacza siostra. Sara chce poznać jej tajemnicę. Ale w lesie czekają głodne nowych ofiar dusze samobójców...",
+"overviewEn": "Set in the Aokigahara Forest, a real-life place in Japan where people go to end their lives. Against this backdrop, a young American woman comes in search of her twin sister, who has mysteriously disappeared.",
+"popularity": 4.42,
+"ratings": {
+"imdb": 4.8,
+"imdbVotes": 48381,
+"tmdb": 5.2
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Las samobójców",
+"titleEn": "The Forest",
+"tmdbId": 329440,
+"trailerKey": "99_ZXddTnR8"
 },
 "appletv:movie:333371:sub": {
 "access": "sub",
@@ -17371,7 +17485,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68337,
-"tmdb": 6.4
+"tmdb": 6.5
 },
 "serviceKey": "appletv",
 "source": "tmdb",
@@ -24052,6 +24166,45 @@
 "titleEn": "Operation Seawolf",
 "tmdbId": 1018494,
 "trailerKey": "d0EWwDcbtoM"
+},
+"canalplus:movie:10192:paid": {
+"access": "paid",
+"backdropPath": "/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:10192:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Czym zajmują się ogry, kiedy już rozprawią się ze straszliwym smokiem, poślubią piękną królewnę i ocalą królestwo teścia? Shrek został pantoflarzem. Małorolni nie uciekają już przed nim z krzykiem. Dziś proszą, żeby podpisał im się na widłach. Tęskniąc za czasami, kiedy \"żył jak na ogra przystało\", Shrek nieopatrznie zawiera pakt z podstępnym Rumplesnickim i ląduje w rządzonej przez niego, spaczonej, alternatywnej wersji Zasiedmiogórogrodu. Tu na ogry się poluje, a Shrek i Fiona nigdy się nie spotkali. Czy Shrekowi uda się odwrócić zaklęcie, uratować przyjaciół i odzyskać ukochaną?",
+"overviewEn": "A midlife-crisis burdened Shrek, longing for the days of when he felt like a real ogre, makes a pact with magic deal-maker Rumpelstiltskin. But when he's duped and sent to a twisted version of Far Far Away—where Rumpelstiltskin is king, ogres are hunted, and he and Fiona have never met—he sets out to restore his world and reclaim his true love.",
+"popularity": 12.32,
+"ratings": {
+"imdb": 6.4,
+"imdbVotes": 252296,
+"tmdb": 6.4
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Shrek Forever",
+"titleEn": "Shrek Forever After",
+"tmdbId": 10192,
+"trailerKey": "Ma9oseKpj9g"
 },
 "canalplus:movie:1019354:paid": {
 "access": "paid",
@@ -39158,7 +39311,7 @@
 "origin": "diff",
 "overview": "Mathieu Vasseur, pseudonim Matt, jest najpopularniejszym trenerem rozwoju osobistego we Francji. W czasach, gdy ludzie przestają wierzyć w politykę i odwracają się od religii, oferuje swoim zwolennikom dobrze wyćwiczone katharsis, które elektryzuje tłumy i niepokoi władze. Pod ostrzałem krytyków Matt wyrusza w szaleńczy lot, który zaprowadzi go na granice szaleństwa i sławy.",
 "overviewEn": "Matt, a charismatic coach, captivates crowds until he spirals into a disturbing downward spiral.",
-"popularity": 2.69,
+"popularity": 2.42,
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 3177,
@@ -42398,6 +42551,44 @@
 "tmdbId": 1309012,
 "trailerKey": "tnLOr0YTFiQ"
 },
+"canalplus:movie:1310505:sub": {
+"access": "sub",
+"backdropPath": "/yC6lxF30s9IA7X0Vx1ZKFo6Tni6.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1310505:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+12,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Emily zostaje druhną swojej przyjaciółki. Chce, aby ceremonia ślubna, która odbędzie się na Kostaryce, była perfekcyjna. Chwila nieuwagi sprawia jednak, że pozostawiona przez nią bez opieki torebka z obrączkami zostaje skradziona przez małpy. Zdesperowana Emily, z pomocą lokalnego przewodnika Ryana, wyrusza w pościg, aby odzyskać cenną zgubę. Z czasem ich wspólna, pełna humoru przygoda zbliża ich do siebie.",
+"overviewEn": "A clumsy maid of honor gets help from her handsome nemesis when things go awry at her best friend’s Costa Rican wedding.",
+"popularity": 0.86,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 1017
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Ślub w Kostaryce",
+"titleEn": "A Costa Rican Wedding",
+"tmdbId": 1310505,
+"trailerKey": "RMcjxVqdJhk"
+},
 "canalplus:movie:1310634:paid": {
 "access": "paid",
 "backdropPath": "/rMzfJeYJAGvT2QdINjZEZKIwm1Y.jpg",
@@ -44942,7 +45133,7 @@
 "canalplus:movie:1351705:paid": {
 "access": "paid",
 "backdropPath": "/y3KBvJlbvaVO90YErdgiAlB4o16.jpg",
-"confirmedAt": "2026-12-17T11:38:45Z",
+"confirmedAt": "2026-12-17T19:42:57Z",
 "date": "2026-12-16",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -45800,6 +45991,45 @@
 "titleEn": "Passenger",
 "tmdbId": 1368314,
 "trailerKey": "eNIn8kW1kyE"
+},
+"canalplus:movie:1368337:paid": {
+"access": "paid",
+"backdropPath": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1368337:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+28,
+14
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
+"overviewEn": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+"popularity": 145.74,
+"ratings": {
+"imdb": 8.3,
+"imdbVotes": 627302,
+"tmdb": 8.0
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Odyseja",
+"titleEn": "The Odyssey",
+"tmdbId": 1368337,
+"trailerKey": "lftkhtlcXBA"
 },
 "canalplus:movie:13688:paid": {
 "access": "paid",
@@ -57988,6 +58218,72 @@
 "tmdbId": 187017,
 "trailerKey": "qP755JkDxyM"
 },
+"canalplus:movie:1881163:paid": {
+"access": "paid",
+"backdropPath": "/yQvKUIbZCSuQq594JTVcKxTHiuk.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1881163:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ojciec zapomniał o wyjeździe z synem. Chyba nie chciał. Choć trudno powiedzieć, co wiarygodne we własnej pamięci.",
+"overviewEn": null,
+"popularity": 0.1,
+"ratings": null,
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "W pamięci",
+"titleEn": null,
+"tmdbId": 1881163,
+"trailerKey": null
+},
+"canalplus:movie:1881163:sub": {
+"access": "sub",
+"backdropPath": "/yQvKUIbZCSuQq594JTVcKxTHiuk.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1881163:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ojciec zapomniał o wyjeździe z synem. Chyba nie chciał. Choć trudno powiedzieć, co wiarygodne we własnej pamięci.",
+"overviewEn": null,
+"popularity": 0.1,
+"ratings": null,
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "W pamięci",
+"titleEn": null,
+"tmdbId": 1881163,
+"trailerKey": null
+},
 "canalplus:movie:188161:paid": {
 "access": "paid",
 "backdropPath": "/5ZDM988DfYLFPBqy4CNvQ9AXnp4.jpg",
@@ -60088,6 +60384,44 @@
 "tmdbId": 209204,
 "trailerKey": "dzBzcjW1j6c"
 },
+"canalplus:movie:209247:free": {
+"access": "free",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:209247:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
+},
 "canalplus:movie:209247:paid": {
 "access": "paid",
 "backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
@@ -60112,7 +60446,7 @@
 "origin": "diff",
 "overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
 "overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
-"popularity": 2.45,
+"popularity": 2.79,
 "ratings": {
 "imdb": 6.3,
 "imdbVotes": 27519,
@@ -60150,7 +60484,7 @@
 "origin": "diff",
 "overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
 "overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
-"popularity": 2.45,
+"popularity": 2.79,
 "ratings": {
 "imdb": 6.3,
 "imdbVotes": 27519,
@@ -70275,6 +70609,45 @@
 "tmdbId": 328408,
 "trailerKey": "zGHeCGsGHXw"
 },
+"canalplus:movie:329440:sub": {
+"access": "sub",
+"backdropPath": "/c6GGumaw3bvhX15NXK30heuCnaC.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:329440:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53,
+9648
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Japoński las Aokigahara ma swoją smutną, przerażającą historię. To miejsce, do którego zmierzają ludzie z całej Japonii, by odebrać sobie życie. Sara nie chce umierać, a jednak i ona wybiera się do tajemniczego, pełnego grozy lasu. To tam zaginęła jej bliźniacza siostra. Sara chce poznać jej tajemnicę. Ale w lesie czekają głodne nowych ofiar dusze samobójców...",
+"overviewEn": "Set in the Aokigahara Forest, a real-life place in Japan where people go to end their lives. Against this backdrop, a young American woman comes in search of her twin sister, who has mysteriously disappeared.",
+"popularity": 4.42,
+"ratings": {
+"imdb": 4.8,
+"imdbVotes": 48381,
+"tmdb": 5.2
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Las samobójców",
+"titleEn": "The Forest",
+"tmdbId": 329440,
+"trailerKey": "99_ZXddTnR8"
+},
 "canalplus:movie:329550:free": {
 "access": "free",
 "backdropPath": "/8w5X30UiKLzzNVkC4394H1iwuH9.jpg",
@@ -76731,6 +77104,84 @@
 "tmdbId": 417667,
 "trailerKey": null
 },
+"canalplus:movie:417859:paid": {
+"access": "paid",
+"backdropPath": "/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:417859:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+12,
+16
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Przygody uwielbianego przez wszystkich kota… przyjaciela Shreka… Kot w Butach, który jako mistrz fechtunku organizuje napad, którego celem jest kradzież mitycznej gęsi znoszącej złote jaja. Główną rywalką Kota będzie Kitty Kociłapka. Zanim jednak Kot w Butach poznał zielonego ogra, był już znanym w okolicy zawadiaką. Znakomita rozrywka dla widzów w każdym wieku!",
+"overviewEn": "Long before he even met Shrek, the notorious fighter, lover and outlaw Puss in Boots becomes a hero when he sets off on an adventure with the tough and street smart Kitty Softpaws and the mastermind Humpty Dumpty to save his town. This is the true story of The Cat, The Myth, The Legend... The Boots.",
+"popularity": 11.09,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 217508,
+"tmdb": 6.6
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Kot w butach",
+"titleEn": "Puss in Boots",
+"tmdbId": 417859,
+"trailerKey": "Znuq-daWfLE"
+},
+"canalplus:movie:417859:sub": {
+"access": "sub",
+"backdropPath": "/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:417859:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+12,
+16
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Przygody uwielbianego przez wszystkich kota… przyjaciela Shreka… Kot w Butach, który jako mistrz fechtunku organizuje napad, którego celem jest kradzież mitycznej gęsi znoszącej złote jaja. Główną rywalką Kota będzie Kitty Kociłapka. Zanim jednak Kot w Butach poznał zielonego ogra, był już znanym w okolicy zawadiaką. Znakomita rozrywka dla widzów w każdym wieku!",
+"overviewEn": "Long before he even met Shrek, the notorious fighter, lover and outlaw Puss in Boots becomes a hero when he sets off on an adventure with the tough and street smart Kitty Softpaws and the mastermind Humpty Dumpty to save his town. This is the true story of The Cat, The Myth, The Legend... The Boots.",
+"popularity": 11.09,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 217508,
+"tmdb": 6.6
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Kot w butach",
+"titleEn": "Puss in Boots",
+"tmdbId": 417859,
+"trailerKey": "Znuq-daWfLE"
+},
 "canalplus:movie:418243:paid": {
 "access": "paid",
 "backdropPath": null,
@@ -78532,7 +78983,7 @@
 "origin": "diff",
 "overview": "Ancient Korea, 17th century. The powerful Khan of the Jurchen tribe of Manchuria, who fights the Ming dinasty to gain China, becomes the first ruler of the Qing dinasty and demands from King In-jo of Joseon to bow before him; but he refuses, being loyal to the Mings. On December 14th, 1636, the Qing horde invades Joseon, so King In-jo and his court shelter in the mountain fortress of Namhan and prepare to defend the kingdom.",
 "overviewEn": "Ancient Korea, 17th century. The powerful Khan of the Jurchen tribe of Manchuria, who fights the Ming dinasty to gain China, becomes the first ruler of the Qing dinasty and demands from King In-jo of Joseon to bow before him; but he refuses, being loyal to the Mings. On December 14th, 1636, the Qing horde invades Joseon, so King In-jo and his court shelter in the mountain fortress of Namhan and prepare to defend the kingdom.",
-"popularity": 2.32,
+"popularity": 2.78,
 "ratings": {
 "imdb": 6.8,
 "imdbVotes": 4328,
@@ -88742,6 +89193,84 @@
 "tmdbId": 5876,
 "trailerKey": "LhCKXJNGzN8"
 },
+"canalplus:movie:588228:paid": {
+"access": "paid",
+"backdropPath": "/yizL4cEKsVvl17Wc1mGEIrQtM2F.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:588228:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+878,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Podróżnicy w czasie z roku 2051 przybywają z pilną wiadomością: za 30 lat ludzkość będzie przegrywać wojnę ze śmiertelnie niebezpiecznymi obcymi. Jedyną szansą dla świata jest dołączenie do walki żołnierzy i cywili z teraźniejszości. Dan Forester (Chris Pratt), ojciec pragnący uratować Ziemię dla swojej córki, podejmuje współpracę z genialnym naukowcem i ze swoim wyobcowanym ojcem, aby odmienić los planety.",
+"overviewEn": "The world is stunned when a group of time travelers arrive from the year 2051 to deliver an urgent message: Thirty years in the future, mankind is losing a global war against a deadly alien species. The only hope for survival is for soldiers and civilians from the present to be transported to the future and join the fight. Among those recruited is high school teacher and family man Dan Forester. Determined to save the world for his young daughter, Dan teams up with a brilliant scientist and his estranged father in a desperate quest to rewrite the fate of the planet.",
+"popularity": 11.56,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 260321,
+"tmdb": 7.5
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Wojna o jutro",
+"titleEn": "The Tomorrow War",
+"tmdbId": 588228,
+"trailerKey": "RQjEbkV-9ZM"
+},
+"canalplus:movie:588228:sub": {
+"access": "sub",
+"backdropPath": "/yizL4cEKsVvl17Wc1mGEIrQtM2F.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:588228:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+878,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Podróżnicy w czasie z roku 2051 przybywają z pilną wiadomością: za 30 lat ludzkość będzie przegrywać wojnę ze śmiertelnie niebezpiecznymi obcymi. Jedyną szansą dla świata jest dołączenie do walki żołnierzy i cywili z teraźniejszości. Dan Forester (Chris Pratt), ojciec pragnący uratować Ziemię dla swojej córki, podejmuje współpracę z genialnym naukowcem i ze swoim wyobcowanym ojcem, aby odmienić los planety.",
+"overviewEn": "The world is stunned when a group of time travelers arrive from the year 2051 to deliver an urgent message: Thirty years in the future, mankind is losing a global war against a deadly alien species. The only hope for survival is for soldiers and civilians from the present to be transported to the future and join the fight. Among those recruited is high school teacher and family man Dan Forester. Determined to save the world for his young daughter, Dan teams up with a brilliant scientist and his estranged father in a desperate quest to rewrite the fate of the planet.",
+"popularity": 11.56,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 260321,
+"tmdb": 7.5
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Wojna o jutro",
+"titleEn": "The Tomorrow War",
+"tmdbId": 588228,
+"trailerKey": "RQjEbkV-9ZM"
+},
 "canalplus:movie:589594:paid": {
 "access": "paid",
 "backdropPath": "/tv0w5IaY3nHScDRleV61ZRRpWND.jpg",
@@ -97821,6 +98350,82 @@
 "titleEn": "A Quiet Place: Day One",
 "tmdbId": 762441,
 "trailerKey": "Hh3g0F22A4w"
+},
+"canalplus:movie:763165:paid": {
+"access": "paid",
+"backdropPath": "/aOI3o06xhCgLmA6Bcpm4KRDeMXF.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:763165:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Film oparty na faktach. Gdy dżentelmeńska umowa okazuje się oszustwem, właściciel domu pogrzebowego Jeremiah O'Keefe angażuje charyzmatycznego prawnika Williego E. Gary'ego, by ten pomógł mu uratować rodzinny biznes. Pomimo ciągłych starć udaje im się nawiązać przyjaźń i ujawnić korupcję i niesprawiedliwość rasową.",
+"overviewEn": "When a handshake deal goes sour, funeral home owner Jeremiah O'Keefe enlists charismatic, smooth-talking attorney Willie E. Gary to save his family business. Tempers flare and laughter ensues as the unlikely pair bond while exposing corporate corruption and racial injustice.",
+"popularity": 4.43,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 44437,
+"tmdb": 7.1
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Pogrzebani",
+"titleEn": "The Burial",
+"tmdbId": 763165,
+"trailerKey": "ZOhIdaufd3Q"
+},
+"canalplus:movie:763165:sub": {
+"access": "sub",
+"backdropPath": "/aOI3o06xhCgLmA6Bcpm4KRDeMXF.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:763165:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Film oparty na faktach. Gdy dżentelmeńska umowa okazuje się oszustwem, właściciel domu pogrzebowego Jeremiah O'Keefe angażuje charyzmatycznego prawnika Williego E. Gary'ego, by ten pomógł mu uratować rodzinny biznes. Pomimo ciągłych starć udaje im się nawiązać przyjaźń i ujawnić korupcję i niesprawiedliwość rasową.",
+"overviewEn": "When a handshake deal goes sour, funeral home owner Jeremiah O'Keefe enlists charismatic, smooth-talking attorney Willie E. Gary to save his family business. Tempers flare and laughter ensues as the unlikely pair bond while exposing corporate corruption and racial injustice.",
+"popularity": 4.43,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 44437,
+"tmdb": 7.1
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Pogrzebani",
+"titleEn": "The Burial",
+"tmdbId": 763165,
+"trailerKey": "ZOhIdaufd3Q"
 },
 "canalplus:movie:763329:sub": {
 "access": "sub",
@@ -114901,6 +115506,82 @@
 "tmdbId": 1122824,
 "trailerKey": "rZ_-sX3_OQ0"
 },
+"cda:movie:1125899:paid": {
+"access": "paid",
+"backdropPath": "/gsQJOfeW45KLiQeEIsom94QPQwb.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1125899:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy grupa radykalnych aktywistów przejmuje doroczną galę firmy energetycznej i bierze 300 zakładników, była żołnierka, a obecnie czyścicielka okien, zawieszona 50 pięter nad budynkiem, musi uratować uwięzionych w środku, w tym swojego młodszego brata.",
+"overviewEn": "When a group of radical activists take over an energy company's annual gala, seizing 300 hostages, an ex-soldier turned window cleaner suspended 50 storeys up on the outside of the building must save those trapped inside, including her older brother.",
+"popularity": 4.76,
+"ratings": {
+"imdb": 5.2,
+"imdbVotes": 18189,
+"tmdb": 6.6
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Sprzątaczka",
+"titleEn": "Cleaner",
+"tmdbId": 1125899,
+"trailerKey": "c8sf0c-cjzQ"
+},
+"cda:movie:1125899:sub": {
+"access": "sub",
+"backdropPath": "/gsQJOfeW45KLiQeEIsom94QPQwb.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1125899:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy grupa radykalnych aktywistów przejmuje doroczną galę firmy energetycznej i bierze 300 zakładników, była żołnierka, a obecnie czyścicielka okien, zawieszona 50 pięter nad budynkiem, musi uratować uwięzionych w środku, w tym swojego młodszego brata.",
+"overviewEn": "When a group of radical activists take over an energy company's annual gala, seizing 300 hostages, an ex-soldier turned window cleaner suspended 50 storeys up on the outside of the building must save those trapped inside, including her older brother.",
+"popularity": 4.76,
+"ratings": {
+"imdb": 5.2,
+"imdbVotes": 18189,
+"tmdb": 6.6
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Sprzątaczka",
+"titleEn": "Cleaner",
+"tmdbId": 1125899,
+"trailerKey": "c8sf0c-cjzQ"
+},
 "cda:movie:1126934:free": {
 "access": "free",
 "backdropPath": "/sGAvgQDy1HShW8ja7R6pkUqJUKe.jpg",
@@ -115768,6 +116449,44 @@
 "tmdbId": 1172265,
 "trailerKey": "mY0ltgbsjU8"
 },
+"cda:movie:1180262:sub": {
+"access": "sub",
+"backdropPath": "/2OMx6CZ0QPQdTjzdPISb6VSeKpK.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1180262:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy Celeste traci posadę nauczycielki z powodu swoich niekonwencjonalnych metod nauczania, były szef poleca ją na stanowisko niani u owianego złą sławą nowojorskiego potentata nieruchomości.",
+"overviewEn": "When Celeste loses her job as a teacher in Rocheport because of her non-curriculum style of teaching, her boss puts her forward for an au pair job with infamous NY Property Tycoon Richard Trapp. With nothing to lose and an amazing opportunity to gain, Celeste applies and gets the job! As Celeste settles into this new life in the big apple, it isn’t all plain sailing, as she struggles with the children, and this isn’t helped by Richard’s girlfriend Julie – who is desperate to marry Richard and send the children to boarding school.",
+"popularity": 1.77,
+"ratings": {
+"imdb": 5.9,
+"imdbVotes": 489
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Miłość na Manhattanie",
+"titleEn": "A Match in Manhattan",
+"tmdbId": 1180262,
+"trailerKey": "yru3LJb9xUY"
+},
 "cda:movie:1180406:sub": {
 "access": "sub",
 "backdropPath": "/2h12mUzzNoXZVCAomnJPmrbEjP7.jpg",
@@ -116438,6 +117157,43 @@
 "tmdbId": 1225582,
 "trailerKey": "VamkEUq62Sc"
 },
+"cda:movie:1226834:sub": {
+"access": "sub",
+"backdropPath": "/fsogRNuRdI7wBv8Ur1UwE0Yd6HC.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1226834:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po wybudzeniu się ze śpiączki, nie pamiętając niczego i dowiadując się, że jej mąż został aresztowany, ranna kobieta próbuje odtworzyć swoją przeszłość.",
+"overviewEn": "After awakening from a coma with no memory and her husband under arrest, an injured woman pieces together her past, only to suspect she may be responsible for the tragedy.",
+"popularity": 1.93,
+"ratings": {
+"imdb": 4.4,
+"imdbVotes": 391
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "W pułapce pamięci",
+"titleEn": "This Tempting Madness",
+"tmdbId": 1226834,
+"trailerKey": "WuB77rGrlMk"
+},
 "cda:movie:1228682:paid": {
 "access": "paid",
 "backdropPath": "/gjUk32ohE9A05Y4NK9bbkCkAgMB.jpg",
@@ -117000,6 +117756,84 @@
 "titleEn": "When the Light Breaks",
 "tmdbId": 1257407,
 "trailerKey": "5nGXHdz7J2I"
+},
+"cda:movie:1267116:paid": {
+"access": "paid",
+"backdropPath": "/1vpYetmXPalRThqVpxMr02DDQEW.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1267116:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W Colt Lake w stanie Tennessee Sam Evans stawia czoła epidemii metamfetaminy. Jego działania zostają jednak zepchnięte na dalszy plan po przybyciu Bobby’ego Gainesa – agenta działającego pod przykrywką. Mimo że Evans ma lokalne powiązania, to Gaines zostaje okrzyknięty bohaterem. Z czasem pojawiają się podejrzenia wobec Gainesa, co prowadzi do odkrycia złożonej intrygi.",
+"overviewEn": "In Colt Lake, Tennessee, Sam Evans tackles a meth epidemic. He is side-lined on arrival of Bobby Gaines, an undercover agent. Despite Evans' local ties, Gaines is hailed as hero. Suspicions arise on Gaines which unravels a complex narrative.",
+"popularity": 2.13,
+"ratings": {
+"imdb": 4.8,
+"imdbVotes": 2215,
+"tmdb": 5.6
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Bad Man",
+"titleEn": null,
+"tmdbId": 1267116,
+"trailerKey": "L09njvem2A8"
+},
+"cda:movie:1267116:sub": {
+"access": "sub",
+"backdropPath": "/1vpYetmXPalRThqVpxMr02DDQEW.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1267116:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W Colt Lake w stanie Tennessee Sam Evans stawia czoła epidemii metamfetaminy. Jego działania zostają jednak zepchnięte na dalszy plan po przybyciu Bobby’ego Gainesa – agenta działającego pod przykrywką. Mimo że Evans ma lokalne powiązania, to Gaines zostaje okrzyknięty bohaterem. Z czasem pojawiają się podejrzenia wobec Gainesa, co prowadzi do odkrycia złożonej intrygi.",
+"overviewEn": "In Colt Lake, Tennessee, Sam Evans tackles a meth epidemic. He is side-lined on arrival of Bobby Gaines, an undercover agent. Despite Evans' local ties, Gaines is hailed as hero. Suspicions arise on Gaines which unravels a complex narrative.",
+"popularity": 2.13,
+"ratings": {
+"imdb": 4.8,
+"imdbVotes": 2215,
+"tmdb": 5.6
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Bad Man",
+"titleEn": null,
+"tmdbId": 1267116,
+"trailerKey": "L09njvem2A8"
 },
 "cda:movie:1270766:paid": {
 "access": "paid",
@@ -128081,6 +128915,45 @@
 "tmdbId": 37534,
 "trailerKey": "8a2rBUA7hrA"
 },
+"cda:movie:37645:sub": {
+"access": "sub",
+"backdropPath": "/ulv4h7NglaqDl68RZKnpvOPqT2t.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:37645:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+80,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Charly Mattei zrywa z kryminalną przeszłością i rozpoczyna nowe życie. Przez trzy lata żyje wygodnie i spokojnie, poświęcając się żonie i dwojgu dzieciom. Pewnego zimowego poranka budzi się w podziemiach portu w Marsylii z 22 kulami w ciele. Wbrew naturze - nie umiera.",
+"overviewEn": "A retired mobster goes on a revenge spree after being left for dead with 22 bullets in his body by his former childhood friend.",
+"popularity": 3.62,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 38517,
+"tmdb": 6.7
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "22 kule",
+"titleEn": "22 Bullets",
+"tmdbId": 37645,
+"trailerKey": "P0SzfMNmqxQ"
+},
 "cda:movie:37707:paid": {
 "access": "paid",
 "backdropPath": "/pjocJEjenTiJOi6o1vG8JArgt1h.jpg",
@@ -130056,6 +130929,84 @@
 "titleEn": null,
 "tmdbId": 43209,
 "trailerKey": "beFriW40eho"
+},
+"cda:movie:433498:paid": {
+"access": "paid",
+"backdropPath": "/lfMtVr5hkFeGy4dMaEf3XUQr76d.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:433498:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zanim usłyszał wyrok dożywocia, Henri \"Papillon\" Charrière wiódł pełne przygód i niebezpieczeństw życie drobnego paryskiego złodziejaszka. Teraz, skazany za zbrodnię, której nie popełnił, zrobi wszystko, by odzyskać utraconą wolność. Wraz z osadzonym fałszerzem Louisem Degą planują ucieczkę z Diabelskiej Wyspy - owianej złą sławą kolonii karnej w Gujanie Francuskiej. Nie są pierwszymi, którzy chcą się stamtąd wyrwać. Dotąd jednak nie udało się to nikomu.",
+"overviewEn": "Henri “Papillon” Charrière, a safecracker from the Parisian underworld, is wrongfully convicted and sentenced to life imprisonment in the penal colony of French Guiana, where he forges a strong friendship with Louis Dega, a counterfeiter who needs his protection.",
+"popularity": 4.93,
+"ratings": {
+"imdb": 7.2,
+"imdbVotes": 98334,
+"tmdb": 7.3
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Papillon. Motylek",
+"titleEn": "Papillon",
+"tmdbId": 433498,
+"trailerKey": "xqj7XOv9mC8"
+},
+"cda:movie:433498:sub": {
+"access": "sub",
+"backdropPath": "/lfMtVr5hkFeGy4dMaEf3XUQr76d.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:433498:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zanim usłyszał wyrok dożywocia, Henri \"Papillon\" Charrière wiódł pełne przygód i niebezpieczeństw życie drobnego paryskiego złodziejaszka. Teraz, skazany za zbrodnię, której nie popełnił, zrobi wszystko, by odzyskać utraconą wolność. Wraz z osadzonym fałszerzem Louisem Degą planują ucieczkę z Diabelskiej Wyspy - owianej złą sławą kolonii karnej w Gujanie Francuskiej. Nie są pierwszymi, którzy chcą się stamtąd wyrwać. Dotąd jednak nie udało się to nikomu.",
+"overviewEn": "Henri “Papillon” Charrière, a safecracker from the Parisian underworld, is wrongfully convicted and sentenced to life imprisonment in the penal colony of French Guiana, where he forges a strong friendship with Louis Dega, a counterfeiter who needs his protection.",
+"popularity": 4.93,
+"ratings": {
+"imdb": 7.2,
+"imdbVotes": 98334,
+"tmdb": 7.3
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Papillon. Motylek",
+"titleEn": "Papillon",
+"tmdbId": 433498,
+"trailerKey": "xqj7XOv9mC8"
 },
 "cda:movie:433683:paid": {
 "access": "paid",
@@ -138573,6 +139524,45 @@
 "tmdbId": 878607,
 "trailerKey": "2YycBG8PyTw"
 },
+"cda:movie:879538:sub": {
+"access": "sub",
+"backdropPath": "/60UN7vvcWWggLe0Uz9EFZJx718P.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:879538:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+80,
+27
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po byciu świadkiem brutalnego morderstwa w domku, mężczyzna chowa się w pustkowiu, podczas gdy zabójcy przeczesują posiadłość w poszukiwaniu ukrytej fortuny. Gdy się zbliżają, musi zdecydować, czy to miejsce będzie jego grobowcem, czy podjąć walkę o przetrwanie.",
+"overviewEn": "After witnessing a brutal murder in a cabin, a man hides in a crawlspace while the killers scour the property for a hidden fortune. As they draw nearer, he must decide if the crawlspace will be his tomb or the battleground in his fight for survival.",
+"popularity": 2.2,
+"ratings": {
+"imdb": 4.7,
+"imdbVotes": 3154,
+"tmdb": 5.7
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Gra o przetrwanie",
+"titleEn": "Crawlspace",
+"tmdbId": 879538,
+"trailerKey": "uuuyucG4pkI"
+},
 "cda:movie:879547:paid": {
 "access": "paid",
 "backdropPath": "/6OHBJ8jrp7JfbJ18UR17a9bEMaL.jpg",
@@ -142360,11 +143350,11 @@
 "origin": "diff",
 "overview": "Gabriel Book, właściciel antykwariatu, opiera sie na swojej ogromnej kolekcji, aby rozwikłać zagadkowe sprawy. Opiekuje się on grupą sympatycznych, ale niespokojnych osób, zapewniając im nieformalną ochronę i wskazówki.",
 "overviewEn": "Gabriel Book, proprietor of an antiquarian bookshop, relies on his vast collection to unravel baffling cases. He nurtures a group of lovable yet troubled individuals, providing informal protection and guidance.",
-"popularity": 11.01,
+"popularity": 13.27,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 5784,
-"tmdb": 6.2
+"tmdb": 6.1
 },
 "serviceKey": "cda",
 "source": "tmdb",
@@ -143279,6 +144269,40 @@
 "titleEn": null,
 "tmdbId": 310240,
 "trailerKey": "O-l4eZVUyh8"
+},
+"cda:tv:314199:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:tv:314199:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.06,
+"ratings": {
+"imdb": 6.7,
+"imdbVotes": 49
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "My Wife, My Killer & the Secret Footage",
+"titleEn": null,
+"tmdbId": 314199,
+"trailerKey": null
 },
 "cda:tv:318312:sub": {
 "access": "sub",
@@ -145028,6 +146052,42 @@
 "tmdbId": 85273,
 "trailerKey": "Raa_3mohaTs"
 },
+"cda:tv:91420:sub": {
+"access": "sub",
+"backdropPath": "/y9JqtM9e0YkKwltvCZRuRi1Oyny.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:tv:91420:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 2.15,
+"ratings": {
+"imdb": 4.9,
+"imdbVotes": 37
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Místo zločinu Plzeň",
+"titleEn": null,
+"tmdbId": 91420,
+"trailerKey": null
+},
 "cda:tv:93705:sub": {
 "access": "sub",
 "backdropPath": "/8gYgZeVddiiAvDzanZudU0D5OPv.jpg",
@@ -146040,6 +147100,39 @@
 "titleEn": "Super Scam Me",
 "tmdbId": 1771323,
 "trailerKey": "UWSVmS1TTb0"
+},
+"disney:movie:1786711:sub": {
+"access": "sub",
+"backdropPath": "/dWJjerYIPhvtflN3E3bFIMS8Duz.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "disney:movie:1786711:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W szczytowym momencie swojej kariery w sieci twórca i reżyser Wil Aime znika bez słowa wyjaśnienia na ponad pięć lat. Podczas gdy miliony widzów zastanawiają się, co się z nim stało, Wil pracuje nad najbardziej ambitnym projektem w swojej karierze. Dzięki nigdy wcześniej niepokazywanym materiałom archiwalnym, ekskluzywnym ujęciom zza kulis oraz osobistym relacjom w filmie Wil Aime...",
+"overviewEn": null,
+"popularity": 0.29,
+"ratings": null,
+"serviceKey": "disney",
+"source": "tmdb",
+"status": "live",
+"title": "Wil Aime: z bliska",
+"titleEn": "L'envers du détail",
+"tmdbId": 1786711,
+"trailerKey": null
 },
 "disney:movie:1794619:sub": {
 "access": "sub",
@@ -149974,6 +151067,43 @@
 "tmdbId": 154521,
 "trailerKey": null
 },
+"disney:tv:197626:sub": {
+"access": "sub",
+"backdropPath": "/2DbFORkgNBfaR6b22evNNDnKodK.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "disney:tv:197626:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+10765
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Historia zwykłego faceta, Jana Starosteckiego, która zaczyna się od nagłej śmierci i jeszcze bardziej zaskakującego zmartwychwstania.",
+"overviewEn": "An ordinary guy who died of a heart attack from stress is resurrected. Euphoric at first, he discovers that no one worried about his death and that his life so far was quickly thrown into the trash. Now He wonders why he rose from the dead and whether he should reveal himself.",
+"popularity": 2.42,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 240
+},
+"serviceKey": "disney",
+"source": "tmdb",
+"status": "live",
+"title": "Powrót",
+"titleEn": "The Return",
+"tmdbId": 197626,
+"trailerKey": "9l4aM5A9gNw"
+},
 "disney:tv:1981:sub": {
 "access": "sub",
 "backdropPath": "/ueZFcwAUvkjyAB9beaiqJyg0M8H.jpg",
@@ -151314,72 +152444,6 @@
 "titleEn": null,
 "tmdbId": 275724,
 "trailerKey": "eVx7aLjLXH0"
-},
-"disney:tv:278077:s1e8:sub": {
-"access": "sub",
-"backdropPath": "/l4xD2bAX14KE1i2z1Xk4brvVTPi.jpg",
-"confirmedAt": null,
-"date": "2027-01-01",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "disney:tv:278077:s1e8:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 8,
-"episodeTo": 8,
-"genres": [
-35
-],
-"kind": "series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Taskmaster Greg Davies and his fiendish elf Alex Horne ring in the new year by tormenting five celebrities with a series of weird, wonderful one-off challenges",
-"overviewEn": "Taskmaster Greg Davies and his fiendish elf Alex Horne ring in the new year by tormenting five celebrities with a series of weird, wonderful one-off challenges",
-"popularity": 3.49,
-"ratings": null,
-"serviceKey": "disney",
-"source": "tmdb",
-"status": "announced",
-"title": "Taskmaster’s New Year Treat",
-"titleEn": null,
-"tmdbId": 278077,
-"trailerKey": null
-},
-"disney:tv:278077:s1e9:sub": {
-"access": "sub",
-"backdropPath": "/l4xD2bAX14KE1i2z1Xk4brvVTPi.jpg",
-"confirmedAt": null,
-"date": "2027-01-02",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "disney:tv:278077:s1e9:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 9,
-"episodeTo": 9,
-"genres": [
-35
-],
-"kind": "series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Taskmaster Greg Davies and his fiendish elf Alex Horne ring in the new year by tormenting five celebrities with a series of weird, wonderful one-off challenges",
-"overviewEn": "Taskmaster Greg Davies and his fiendish elf Alex Horne ring in the new year by tormenting five celebrities with a series of weird, wonderful one-off challenges",
-"popularity": 3.49,
-"ratings": null,
-"serviceKey": "disney",
-"source": "tmdb",
-"status": "announced",
-"title": "Taskmaster’s New Year Treat",
-"titleEn": null,
-"tmdbId": 278077,
-"trailerKey": null
 },
 "disney:tv:279246:s1e1:sub": {
 "access": "sub",
@@ -158147,6 +159211,43 @@
 "tmdbId": 1371,
 "trailerKey": "o7vbDPUMWDc"
 },
+"hbomax:movie:1374:free": {
+"access": "free",
+"backdropPath": "/uiUb4KJ6tadldqlJme49TW1r3jA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:1374:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tym razem Rocky Balboa zmierzy się z radzieckim mistrzem świata amatorów Ivanem Drago, zwanym \"Syberyjskim Expresem\".  Do USA przybywa Drago - mistrz Związku Radzieckiego w boksie. Apollo Creed, przeciwnik Rocky'ego z części I i II, pragnie efektownie zakończyć karierę i dlatego decyduje się na pokazową walkę z Drago. Starcie bokserów kończy się tragedią - Apollo w wyniku ran umiera na ringu. Rocky, czując się odpowiedzialnym za śmierć przyjaciela, wyjeżdża do ZSRR, aby stoczyć największą i najniebezpieczniejszą walkę swego życia.",
+"overviewEn": "Rocky Balboa holds the world heavyweight championship, but a new challenger has stepped forward: Drago, a six-foot-four, 261-pound fighter who has the backing of the Soviet Union. This time, Rocky's training regimen takes him to Siberia, where he prepares for a globally televised match in the heart of Moscow. But nothing can truly prepare him for what he's about to face – a fight to the finish, in which he must defend not only himself, but also the honor of his country!",
+"popularity": 9.61,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 252855,
+"tmdb": 7.1
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Rocky IV",
+"titleEn": null,
+"tmdbId": 1374,
+"trailerKey": "kp1e9ReSD0E"
+},
 "hbomax:movie:1377267:paid": {
 "access": "paid",
 "backdropPath": "/4u2pzznH9p4qfFu6AYJkgiakpOs.jpg",
@@ -160923,6 +162024,44 @@
 "titleEn": null,
 "tmdbId": 209204,
 "trailerKey": "dzBzcjW1j6c"
+},
+"hbomax:movie:209247:free": {
+"access": "free",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:209247:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
 },
 "hbomax:movie:209355:paid": {
 "access": "paid",
@@ -173700,6 +174839,84 @@
 "tmdbId": 60278,
 "trailerKey": null
 },
+"hbomax:tv:61833:s19e1:sub": {
+"access": "sub",
+"backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
+"confirmedAt": null,
+"date": "2026-12-31",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:61833:s19e1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 1,
+"episodeTo": 1,
+"genres": [
+99,
+10764,
+10759
+],
+"kind": "doc_series",
+"season": 19,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
+"overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
+"popularity": 25.14,
+"ratings": {
+"imdb": 8.2,
+"imdbVotes": 4810,
+"tmdb": 8.1
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "Wyprawa w nieznane",
+"titleEn": "Expedition Unknown",
+"tmdbId": 61833,
+"trailerKey": "zTb3LwEicng"
+},
+"hbomax:tv:61833:s19e2:sub": {
+"access": "sub",
+"backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
+"confirmedAt": null,
+"date": "2027-01-07",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:61833:s19e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [
+99,
+10764,
+10759
+],
+"kind": "doc_series",
+"season": 19,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
+"overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
+"popularity": 25.14,
+"ratings": {
+"imdb": 8.2,
+"imdbVotes": 4810,
+"tmdb": 8.1
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "Wyprawa w nieznane",
+"titleEn": "Expedition Unknown",
+"tmdbId": 61833,
+"trailerKey": "zTb3LwEicng"
+},
 "hbomax:tv:62543:s18e2:sub": {
 "access": "sub",
 "backdropPath": "/zAKM6hRSA4gigcrseamge38kVCX.jpg",
@@ -177987,6 +179204,39 @@
 "tmdbId": 1559980,
 "trailerKey": "lXh2rNl2wdQ"
 },
+"netflix:movie:1559982:sub": {
+"access": "sub",
+"backdropPath": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-16",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:1559982:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Właścicielka piekarni w Chicago jest oszołomiona cudownym odkryciem, które stawia przed nią wyzwanie: odzyskać stracony czas, zagoić dawne rany i odnaleźć nowy sens w nieoczekiwanych okolicznościach.",
+"overviewEn": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+"popularity": 22.93,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Piekarnia cudów",
+"titleEn": "Give Me Some Sugah",
+"tmdbId": 1559982,
+"trailerKey": "tLdpJLVaVRQ"
+},
 "netflix:movie:1567975:sub": {
 "access": "sub",
 "backdropPath": "/imyuMDaaB7lUw8OO2t8PjIP4xGq.jpg",
@@ -179524,7 +180774,7 @@
 "netflix:movie:1760714:sub": {
 "access": "sub",
 "backdropPath": "/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
-"confirmedAt": "2026-12-17T11:38:45Z",
+"confirmedAt": "2026-12-17T19:42:57Z",
 "date": "2026-12-16",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -179542,14 +180792,14 @@
 "withAds": false
 },
 "origin": "schedule",
-"overview": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+"overview": "Młoda para zaprasza do domu małą grupę, co prowadzi do zamieszania i wizyty niespodziewanych gości. Komedia łącząca stand-up z fikcją.",
 "overviewEn": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
 "popularity": 6.31,
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
 "status": "live",
-"title": "Os Crentes",
+"title": "Zgromadzenie wiernych",
 "titleEn": "The Faithful Gathering",
 "tmdbId": 1760714,
 "trailerKey": null
@@ -179710,7 +180960,7 @@
 "access": "sub",
 "backdropPath": "/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
 "confirmedAt": "2026-12-17T11:38:45Z",
-"date": "2026-12-17",
+"date": "2026-12-16",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:movie:1780021:sub",
@@ -179726,8 +180976,8 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
-"overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+"origin": "schedule",
+"overview": "Gdy nowy chłopak jego byłej podbija serca jego dzieci, pechowy tata Joseph obmyśla plan sabotowania ich wyjazdu, wykorzystując jako idealny pretekst przedporodowe wakacje żony.",
 "overviewEn": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
 "popularity": 10.57,
 "ratings": {
@@ -179737,8 +180987,8 @@
 "serviceKey": "netflix",
 "source": "tmdb",
 "status": "live",
-"title": "Another Disaster Holiday",
-"titleEn": null,
+"title": "Najgorsze wakacje pod słońcem 2",
+"titleEn": "Another Disaster Holiday",
 "tmdbId": 1780021,
 "trailerKey": "sKQzj82nrRA"
 },
@@ -180463,6 +181713,39 @@
 "titleEn": "Chiara Ferragni: Front Facing",
 "tmdbId": 1829270,
 "trailerKey": "j51cSe8IoxU"
+},
+"netflix:movie:1831555:sub": {
+"access": "sub",
+"backdropPath": "/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-16",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:1831555:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Gdy mąż Pameli Smart zostaje zamordowany, jej relacja z nastoletnim uczniem staje się kluczem do sprawy, która wstrząsa całym krajem.",
+"overviewEn": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
+"popularity": 10.49,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Zabójczy romans: Historia Pameli Smart",
+"titleEn": "A Deadly Affair: The Pamela Smart Story",
+"tmdbId": 1831555,
+"trailerKey": "fdrO-2S84KI"
 },
 "netflix:movie:1841173:sub": {
 "access": "sub",
@@ -182450,6 +183733,45 @@
 "tmdbId": 324849,
 "trailerKey": "ZgXuq23AeCw"
 },
+"netflix:movie:329440:paid": {
+"access": "paid",
+"backdropPath": "/c6GGumaw3bvhX15NXK30heuCnaC.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:329440:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53,
+9648
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Japoński las Aokigahara ma swoją smutną, przerażającą historię. To miejsce, do którego zmierzają ludzie z całej Japonii, by odebrać sobie życie. Sara nie chce umierać, a jednak i ona wybiera się do tajemniczego, pełnego grozy lasu. To tam zaginęła jej bliźniacza siostra. Sara chce poznać jej tajemnicę. Ale w lesie czekają głodne nowych ofiar dusze samobójców...",
+"overviewEn": "Set in the Aokigahara Forest, a real-life place in Japan where people go to end their lives. Against this backdrop, a young American woman comes in search of her twin sister, who has mysteriously disappeared.",
+"popularity": 4.42,
+"ratings": {
+"imdb": 4.8,
+"imdbVotes": 48381,
+"tmdb": 5.2
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Las samobójców",
+"titleEn": "The Forest",
+"tmdbId": 329440,
+"trailerKey": "99_ZXddTnR8"
+},
 "netflix:movie:329550:free": {
 "access": "free",
 "backdropPath": "/8w5X30UiKLzzNVkC4394H1iwuH9.jpg",
@@ -184087,7 +185409,46 @@
 "origin": "diff",
 "overview": "Ancient Korea, 17th century. The powerful Khan of the Jurchen tribe of Manchuria, who fights the Ming dinasty to gain China, becomes the first ruler of the Qing dinasty and demands from King In-jo of Joseon to bow before him; but he refuses, being loyal to the Mings. On December 14th, 1636, the Qing horde invades Joseon, so King In-jo and his court shelter in the mountain fortress of Namhan and prepare to defend the kingdom.",
 "overviewEn": "Ancient Korea, 17th century. The powerful Khan of the Jurchen tribe of Manchuria, who fights the Ming dinasty to gain China, becomes the first ruler of the Qing dinasty and demands from King In-jo of Joseon to bow before him; but he refuses, being loyal to the Mings. On December 14th, 1636, the Qing horde invades Joseon, so King In-jo and his court shelter in the mountain fortress of Namhan and prepare to defend the kingdom.",
-"popularity": 2.32,
+"popularity": 2.78,
+"ratings": {
+"imdb": 6.8,
+"imdbVotes": 4328,
+"tmdb": 6.8
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "남한산성",
+"titleEn": "The Fortress",
+"tmdbId": 437081,
+"trailerKey": "EYsv-rSW3n0"
+},
+"netflix:movie:437081:sub": {
+"access": "sub",
+"backdropPath": "/yWAixjgr2U8JQsm0zWxCbT6iqUL.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:437081:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10752,
+18,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ancient Korea, 17th century. The powerful Khan of the Jurchen tribe of Manchuria, who fights the Ming dinasty to gain China, becomes the first ruler of the Qing dinasty and demands from King In-jo of Joseon to bow before him; but he refuses, being loyal to the Mings. On December 14th, 1636, the Qing horde invades Joseon, so King In-jo and his court shelter in the mountain fortress of Namhan and prepare to defend the kingdom.",
+"overviewEn": "Ancient Korea, 17th century. The powerful Khan of the Jurchen tribe of Manchuria, who fights the Ming dinasty to gain China, becomes the first ruler of the Qing dinasty and demands from King In-jo of Joseon to bow before him; but he refuses, being loyal to the Mings. On December 14th, 1636, the Qing horde invades Joseon, so King In-jo and his court shelter in the mountain fortress of Namhan and prepare to defend the kingdom.",
+"popularity": 2.78,
 "ratings": {
 "imdb": 6.8,
 "imdbVotes": 4328,
@@ -185289,6 +186650,44 @@
 "tmdbId": 523277,
 "trailerKey": "ToxnuakJrqE"
 },
+"netflix:movie:52528:free": {
+"access": "free",
+"backdropPath": "/tz3nwuoMZC8rx3mtB4K5jA6meOo.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:52528:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+27
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Sześcioro naukowców próbuje rozwikłać zagadkę tajemniczej masakry sprzed lat. W mrocznej posiadłości czekają na nich satanistyczna sekta i… kije do krykieta.",
+"overviewEn": "Six scientists arrive at the creepy Headstone Manor to investigate a strange phenomena which was the site of a mysterious massacre years earlier where 18 guests were killed in one night. It turns out that the house is the place of a satanic cult lead by a sinister monk who plans to kill the scientists who are inhabiting this house of Satan.",
+"popularity": 1.38,
+"ratings": {
+"imdb": 5.0,
+"imdbVotes": 3725,
+"tmdb": 5.3
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Krwawa łaźnia w domu śmierci",
+"titleEn": "Bloodbath at the House of Death",
+"tmdbId": 52528,
+"trailerKey": "kXwEfie4ub4"
+},
 "netflix:movie:5255:paid": {
 "access": "paid",
 "backdropPath": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
@@ -185824,6 +187223,44 @@
 "titleEn": "Black Christmas",
 "tmdbId": 551808,
 "trailerKey": "gF4yRYbo1WE"
+},
+"netflix:movie:5521:free": {
+"access": "free",
+"backdropPath": "/yPCbDXSNBvAKasViTebGGXQJkk5.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:5521:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Friends Tepper, Quigley, Fishman, and Bolan get together for a weekly poker night with two simple rules: Everyone contributes a lottery ticket to the pot, and no one checks the numbers until the game ends. But this particular, stormy night is different: Tepper plans to propose to his girlfriend, and just before the weekly game, he finds a wallet outside his apartment with a winning lottery ticket worth $6 million. Tepper calls the wallet's owner, Avery, to come collect what's his, but keeps the winning ticket for himself...only for Avery to show up and ask to play a hand.",
+"overviewEn": "Friends Tepper, Quigley, Fishman, and Bolan get together for a weekly poker night with two simple rules: Everyone contributes a lottery ticket to the pot, and no one checks the numbers until the game ends. But this particular, stormy night is different: Tepper plans to propose to his girlfriend, and just before the weekly game, he finds a wallet outside his apartment with a winning lottery ticket worth $6 million. Tepper calls the wallet's owner, Avery, to come collect what's his, but keeps the winning ticket for himself...only for Avery to show up and ask to play a hand.",
+"popularity": 1.0,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 3758,
+"tmdb": 6.1
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Finder's Fee",
+"titleEn": null,
+"tmdbId": 5521,
+"trailerKey": "bC8CNPLKvt8"
 },
 "netflix:movie:554279:sub": {
 "access": "sub",
@@ -194469,44 +195906,6 @@
 "allEpisodes": false,
 "episodeFrom": 27,
 "episodeTo": 27,
-"genres": [
-16,
-18
-],
-"kind": "series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Licealistka Koyuki ma problemy z nawiązywaniem kontaktów i lubi spędzać czas samotnie. Aż do chwili, gdy pojawia się Minato, który postanawia roztopić jej ścianę lodu.",
-"overviewEn": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
-"popularity": 26.42,
-"ratings": {
-"imdb": 8.1,
-"imdbVotes": 4027,
-"tmdb": 8.7
-},
-"serviceKey": "netflix",
-"source": "tmdb",
-"status": "announced",
-"title": "The Ramparts of Ice",
-"titleEn": null,
-"tmdbId": 283428,
-"trailerKey": "NXhYsJFZ8bE"
-},
-"netflix:tv:283428:s1e28:sub": {
-"access": "sub",
-"backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-"confirmedAt": null,
-"date": "2026-12-31",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "netflix:tv:283428:s1e28:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 28,
-"episodeTo": 28,
 "genres": [
 16,
 18
@@ -205067,6 +206466,171 @@
 "tmdbId": 343955,
 "trailerKey": "LO3UrX1LIPE"
 },
+"netflix:tv:344150:s1e10:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-25",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e10:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 10,
+"episodeTo": 10,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
+"netflix:tv:344150:s1e11:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-28",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e11:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 11,
+"episodeTo": 11,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
+"netflix:tv:344150:s1e12:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e12:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 12,
+"episodeTo": 12,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
+"netflix:tv:344150:s1e13:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-30",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e13:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 13,
+"episodeTo": 13,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
+"netflix:tv:344150:s1e14:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-31",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e14:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 14,
+"episodeTo": 14,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
 "netflix:tv:344150:s1e1:sub": {
 "access": "sub",
 "backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
@@ -205212,6 +206776,138 @@
 "allEpisodes": false,
 "episodeFrom": 5,
 "episodeTo": 5,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
+"netflix:tv:344150:s1e6:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-21",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e6:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 6,
+"episodeTo": 6,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
+"netflix:tv:344150:s1e7:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-22",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e7:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 7,
+"episodeTo": 7,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
+"netflix:tv:344150:s1e8:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-23",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e8:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 8,
+"episodeTo": 8,
+"genres": [
+10767
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"overviewEn": "Every day brings a new roster of STARTO artists to the breakfast table, sharing untold Countdown Concert stories in a countdown to New Year's Eve 2026.",
+"popularity": 1.41,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "朝のSTARTO",
+"titleEn": "Good Morning STARTO",
+"tmdbId": 344150,
+"trailerKey": null
+},
+"netflix:tv:344150:s1e9:sub": {
+"access": "sub",
+"backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
+"confirmedAt": null,
+"date": "2026-12-24",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:344150:s1e9:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 9,
+"episodeTo": 9,
 "genres": [
 10767
 ],
@@ -212607,7 +214303,7 @@
 "origin": "diff",
 "overview": "Mathieu Vasseur, pseudonim Matt, jest najpopularniejszym trenerem rozwoju osobistego we Francji. W czasach, gdy ludzie przestają wierzyć w politykę i odwracają się od religii, oferuje swoim zwolennikom dobrze wyćwiczone katharsis, które elektryzuje tłumy i niepokoi władze. Pod ostrzałem krytyków Matt wyrusza w szaleńczy lot, który zaprowadzi go na granice szaleństwa i sławy.",
 "overviewEn": "Matt, a charismatic coach, captivates crowds until he spirals into a disturbing downward spiral.",
-"popularity": 2.69,
+"popularity": 2.42,
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 3177,
@@ -214568,44 +216264,6 @@
 "tmdbId": 1339210,
 "trailerKey": "_3IZzygr-HA"
 },
-"player:movie:1339713:paid": {
-"access": "paid",
-"backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-"confirmedAt": null,
-"date": "2027-01-01",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "player:movie:1339713:paid",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-27,
-53
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie to, o co prosił, ale wkrótce odkrywa, że niektóre pragnienia mają mroczną, złowrogą cenę.",
-"overviewEn": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-"popularity": 54.7,
-"ratings": {
-"imdb": 7.8,
-"imdbVotes": 456061,
-"tmdb": 8.1
-},
-"serviceKey": "player",
-"source": "tmdb",
-"status": "announced",
-"title": "Obsesja",
-"titleEn": "Obsession",
-"tmdbId": 1339713,
-"trailerKey": "gMC8kkwbIQQ"
-},
 "player:movie:1340206:free": {
 "access": "free",
 "backdropPath": "/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
@@ -215057,6 +216715,45 @@
 "tmdbId": 1368314,
 "trailerKey": "eNIn8kW1kyE"
 },
+"player:movie:1368337:paid": {
+"access": "paid",
+"backdropPath": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1368337:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+28,
+14
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
+"overviewEn": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+"popularity": 145.74,
+"ratings": {
+"imdb": 8.3,
+"imdbVotes": 627302,
+"tmdb": 8.0
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Odyseja",
+"titleEn": "The Odyssey",
+"tmdbId": 1368337,
+"trailerKey": "lftkhtlcXBA"
+},
 "player:movie:137093:paid": {
 "access": "paid",
 "backdropPath": "/aDgkqsFurAuN5hBQIJZ6bbV5lS7.jpg",
@@ -215475,6 +217172,45 @@
 "titleEn": "Hen",
 "tmdbId": 1382513,
 "trailerKey": "Zd9CGEUsIFA"
+},
+"player:movie:1384216:sub": {
+"access": "sub",
+"backdropPath": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1384216:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+53,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Akcja rozgrywa się w Kolorado po pandemii grypy, która zabiła większość ludzkości, gdzie obserwujemy poczynania garstki ocalałych. Cywilny pilot o imieniu Hig mieszka w hangarze lotniczym ze swoim psem i towarzyszy im były żołnierz Bangley, pełniący rolę ich ochroniarza. Podczas walki o przetrwanie przyjdzie im nagle odebrać tajemniczą wiadomość, a ich życie wkrótce ulegnie zmianie.",
+"overviewEn": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
+"popularity": 29.22,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 48370,
+"tmdb": 7.1
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Gwiazdozbiór Psa",
+"titleEn": "The Dog Stars",
+"tmdbId": 1384216,
+"trailerKey": "-xSxaE1ClEE"
 },
 "player:movie:1392527:paid": {
 "access": "paid",
@@ -217743,7 +219479,7 @@
 },
 "player:movie:1792170:paid": {
 "access": "paid",
-"backdropPath": "/mC5Y5jmodmTp7T7eyQ8tTBnQRg5.jpg",
+"backdropPath": "/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
 "confirmedAt": "2026-12-12T20:41:38Z",
 "date": "2026-12-12",
 "dateConfirmed": true,
@@ -217766,11 +219502,50 @@
 "origin": "diff",
 "overview": "Były policjant Steven Bay zmaga się z amnezją oraz urywkami życia, o których nie potrafi sobie przypomnieć. Szukając pomocy medycznej, trafia do coraz bardziej niepokojącej rzeczywistości – świata nieustannej inwigilacji, narastających podejrzeń i niewytłumaczalnych instynktów, które sugerują, że ktoś kontroluje nie tylko proces jego powrotu do zdrowia, lecz znacznie więcej.",
 "overviewEn": "With his memories gone and his past a blur, ex-cop Steven Bay seeks treatment for his amnesia while working on an isolated farm. Instead, he's met with rising hostility, strange surveillance, and instincts he can’t fully control. When the pressure becomes unbearable, Bay begins a desperate hunt for the truth behind his fractured reality.",
-"popularity": 4.13,
+"popularity": 3.93,
 "ratings": {
 "imdb": 3.6,
 "imdbVotes": 754,
-"tmdb": 5.9
+"tmdb": 5.8
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Obywatel idealny",
+"titleEn": "Model Citizen",
+"tmdbId": 1792170,
+"trailerKey": "VczwWXoMKL0"
+},
+"player:movie:1792170:sub": {
+"access": "sub",
+"backdropPath": "/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1792170:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+878,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Były policjant Steven Bay zmaga się z amnezją oraz urywkami życia, o których nie potrafi sobie przypomnieć. Szukając pomocy medycznej, trafia do coraz bardziej niepokojącej rzeczywistości – świata nieustannej inwigilacji, narastających podejrzeń i niewytłumaczalnych instynktów, które sugerują, że ktoś kontroluje nie tylko proces jego powrotu do zdrowia, lecz znacznie więcej.",
+"overviewEn": "With his memories gone and his past a blur, ex-cop Steven Bay seeks treatment for his amnesia while working on an isolated farm. Instead, he's met with rising hostility, strange surveillance, and instincts he can’t fully control. When the pressure becomes unbearable, Bay begins a desperate hunt for the truth behind his fractured reality.",
+"popularity": 3.93,
+"ratings": {
+"imdb": 3.6,
+"imdbVotes": 754,
+"tmdb": 5.8
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -221063,6 +222838,45 @@
 "titleEn": "Navy Seals",
 "tmdbId": 427910,
 "trailerKey": "iNjuk2vVFyY"
+},
+"player:movie:433498:sub": {
+"access": "sub",
+"backdropPath": "/lfMtVr5hkFeGy4dMaEf3XUQr76d.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:433498:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zanim usłyszał wyrok dożywocia, Henri \"Papillon\" Charrière wiódł pełne przygód i niebezpieczeństw życie drobnego paryskiego złodziejaszka. Teraz, skazany za zbrodnię, której nie popełnił, zrobi wszystko, by odzyskać utraconą wolność. Wraz z osadzonym fałszerzem Louisem Degą planują ucieczkę z Diabelskiej Wyspy - owianej złą sławą kolonii karnej w Gujanie Francuskiej. Nie są pierwszymi, którzy chcą się stamtąd wyrwać. Dotąd jednak nie udało się to nikomu.",
+"overviewEn": "Henri “Papillon” Charrière, a safecracker from the Parisian underworld, is wrongfully convicted and sentenced to life imprisonment in the penal colony of French Guiana, where he forges a strong friendship with Louis Dega, a counterfeiter who needs his protection.",
+"popularity": 4.93,
+"ratings": {
+"imdb": 7.2,
+"imdbVotes": 98334,
+"tmdb": 7.3
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Papillon. Motylek",
+"titleEn": "Papillon",
+"tmdbId": 433498,
+"trailerKey": "xqj7XOv9mC8"
 },
 "player:movie:433683:paid": {
 "access": "paid",
@@ -224881,7 +226695,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68337,
-"tmdb": 6.4
+"tmdb": 6.5
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -229280,6 +231094,45 @@
 "titleEn": "Foodies",
 "tmdbId": 970311,
 "trailerKey": "-23Q1m56K5M"
+},
+"player:movie:972230:sub": {
+"access": "sub",
+"backdropPath": "/h1jF78eKPrqejbXe3OHQ2KxmTJ9.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:972230:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Michelle i Allen, którzy doszli w swoim związku do punktu, w którym zastanawiają się nad dalszymi krokami, postanawiają zaprosić swoich rodziców, aby w końcu się spotkali i wyjaśnili, dlaczego małżeństwo działa. Tyle że rodzice znają się już dość dobrze, co prowadzi do bardzo różnych opinii na temat wartości małżeństwa.",
+"overviewEn": "Michelle and Allen, who have reached the point in their relationship where they are considering next steps, decide to invite  their parents to finally meet and to offer some understanding of why marriage works. Except the parents already know each other quite well, which leads to some very distinct opinions about the value of marriage.",
+"popularity": 3.34,
+"ratings": {
+"imdb": 5.0,
+"imdbVotes": 12224,
+"tmdb": 5.4
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Czym jest miłość?",
+"titleEn": "Maybe I Do",
+"tmdbId": 972230,
+"trailerKey": "Z11QkNvMZpc"
 },
 "player:movie:974635:free": {
 "access": "free",
@@ -238837,6 +240690,84 @@
 "tmdbId": 61591,
 "trailerKey": null
 },
+"player:tv:61833:s19e1:sub": {
+"access": "sub",
+"backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
+"confirmedAt": null,
+"date": "2026-12-30",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:tv:61833:s19e1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 1,
+"episodeTo": 1,
+"genres": [
+99,
+10764,
+10759
+],
+"kind": "doc_series",
+"season": 19,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
+"overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
+"popularity": 25.14,
+"ratings": {
+"imdb": 8.2,
+"imdbVotes": 4810,
+"tmdb": 8.1
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "announced",
+"title": "Wyprawa w nieznane",
+"titleEn": "Expedition Unknown",
+"tmdbId": 61833,
+"trailerKey": "zTb3LwEicng"
+},
+"player:tv:61833:s19e2:sub": {
+"access": "sub",
+"backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
+"confirmedAt": null,
+"date": "2027-01-06",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:tv:61833:s19e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [
+99,
+10764,
+10759
+],
+"kind": "doc_series",
+"season": 19,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
+"overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
+"popularity": 25.14,
+"ratings": {
+"imdb": 8.2,
+"imdbVotes": 4810,
+"tmdb": 8.1
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "announced",
+"title": "Wyprawa w nieznane",
+"titleEn": "Expedition Unknown",
+"tmdbId": 61833,
+"trailerKey": "zTb3LwEicng"
+},
 "player:tv:62505:s7e1:sub": {
 "access": "sub",
 "backdropPath": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
@@ -243346,6 +245277,84 @@
 "titleEn": "The Colors Within",
 "tmdbId": 1056444,
 "trailerKey": "jjfRNOVeuO8"
+},
+"polsatboxgo:movie:1058424:paid": {
+"access": "paid",
+"backdropPath": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1058424:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+9648,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Na obrzeżach odległego miasta portowego dokonuje się tajemniczego odkrycia. Mieszkańcy desperacko walczą o przetrwanie z czymś, z czym nigdy wcześniej się nie zetknęli.",
+"overviewEn": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+"popularity": 48.2,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 41739,
+"tmdb": 7.1
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Witajcie w Hope",
+"titleEn": "Hope",
+"tmdbId": 1058424,
+"trailerKey": "OFaJzL83y0Q"
+},
+"polsatboxgo:movie:1058424:sub": {
+"access": "sub",
+"backdropPath": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1058424:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+9648,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Na obrzeżach odległego miasta portowego dokonuje się tajemniczego odkrycia. Mieszkańcy desperacko walczą o przetrwanie z czymś, z czym nigdy wcześniej się nie zetknęli.",
+"overviewEn": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+"popularity": 48.2,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 41739,
+"tmdb": 7.1
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Witajcie w Hope",
+"titleEn": "Hope",
+"tmdbId": 1058424,
+"trailerKey": "OFaJzL83y0Q"
 },
 "polsatboxgo:movie:10590:paid": {
 "access": "paid",
@@ -251336,6 +253345,45 @@
 "tmdbId": 1780060,
 "trailerKey": "syrk8co1qog"
 },
+"polsatboxgo:movie:1792170:sub": {
+"access": "sub",
+"backdropPath": "/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1792170:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+878,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Były policjant Steven Bay zmaga się z amnezją oraz urywkami życia, o których nie potrafi sobie przypomnieć. Szukając pomocy medycznej, trafia do coraz bardziej niepokojącej rzeczywistości – świata nieustannej inwigilacji, narastających podejrzeń i niewytłumaczalnych instynktów, które sugerują, że ktoś kontroluje nie tylko proces jego powrotu do zdrowia, lecz znacznie więcej.",
+"overviewEn": "With his memories gone and his past a blur, ex-cop Steven Bay seeks treatment for his amnesia while working on an isolated farm. Instead, he's met with rising hostility, strange surveillance, and instincts he can’t fully control. When the pressure becomes unbearable, Bay begins a desperate hunt for the truth behind his fractured reality.",
+"popularity": 3.93,
+"ratings": {
+"imdb": 3.6,
+"imdbVotes": 754,
+"tmdb": 5.8
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Obywatel idealny",
+"titleEn": "Model Citizen",
+"tmdbId": 1792170,
+"trailerKey": "VczwWXoMKL0"
+},
 "polsatboxgo:movie:1802918:paid": {
 "access": "paid",
 "backdropPath": null,
@@ -252141,6 +254189,44 @@
 "tmdbId": 207932,
 "trailerKey": "E1bJ1WAGCys"
 },
+"polsatboxgo:movie:209247:free": {
+"access": "free",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:209247:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
+},
 "polsatboxgo:movie:209247:paid": {
 "access": "paid",
 "backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
@@ -252165,7 +254251,7 @@
 "origin": "diff",
 "overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
 "overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
-"popularity": 2.45,
+"popularity": 2.79,
 "ratings": {
 "imdb": 6.3,
 "imdbVotes": 27519,
@@ -252203,7 +254289,7 @@
 "origin": "diff",
 "overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
 "overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
-"popularity": 2.45,
+"popularity": 2.79,
 "ratings": {
 "imdb": 6.3,
 "imdbVotes": 27519,
@@ -260492,6 +262578,83 @@
 "tmdbId": 129294,
 "trailerKey": "BwuLfYG8qTY"
 },
+"polsatboxgo:tv:1414:sub": {
+"access": "sub",
+"backdropPath": "/AuQGIa3ZarPdS0bhWjQWJR0mhJj.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:1414:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18,
+10759
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Skorumpowany policjant przewodzi grupą uderzeniową do zadań specjalnych.",
+"overviewEn": "The story of an inner-city Los Angeles police precinct where some of the cops aren't above breaking the rules or working against their associates to both keep the streets safe and their self-interests intact.",
+"popularity": 58.41,
+"ratings": {
+"imdb": 8.7,
+"imdbVotes": 99645,
+"tmdb": 8.2
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "The Shield: Świat glin",
+"titleEn": "The Shield",
+"tmdbId": 1414,
+"trailerKey": "klSVH4dJrGU"
+},
+"polsatboxgo:tv:1436:sub": {
+"access": "sub",
+"backdropPath": "/cyieN1P9Xo5SvLasSUT7SaAAzfy.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:1436:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Głównym bohaterem jest agent U.S. Marshal Raylan Givens, który egzekwuje sprawiedliwość według własnych zasad. W rezultacie zostaje przeniesiony do miasta, w którym dorastał, żeby zaprowadzić tam porządek.",
+"overviewEn": "A character drama based on the 2001 Elmore Leonard short story \"Fire in the Hole.\" Leonard's tale centers around U.S. Marshal Raylan Givens of Kentucky, a quiet but strong-willed official of the law. The tale covers his high-stakes job, as well as his strained relationships with his ex-wife and father.",
+"popularity": 48.43,
+"ratings": {
+"imdb": 8.6,
+"imdbVotes": 133972,
+"tmdb": 8.0
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Justified: Bez przebaczenia",
+"titleEn": "Justified",
+"tmdbId": 1436,
+"trailerKey": "86zzu8wz0-U"
+},
 "polsatboxgo:tv:14929:s20e10:sub": {
 "access": "sub",
 "backdropPath": "/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg",
@@ -261302,11 +263465,11 @@
 "origin": "diff",
 "overview": "Gabriel Book, właściciel antykwariatu, opiera sie na swojej ogromnej kolekcji, aby rozwikłać zagadkowe sprawy. Opiekuje się on grupą sympatycznych, ale niespokojnych osób, zapewniając im nieformalną ochronę i wskazówki.",
 "overviewEn": "Gabriel Book, proprietor of an antiquarian bookshop, relies on his vast collection to unravel baffling cases. He nurtures a group of lovable yet troubled individuals, providing informal protection and guidance.",
-"popularity": 11.01,
+"popularity": 13.27,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 5784,
-"tmdb": 6.2
+"tmdb": 6.1
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -262540,6 +264703,44 @@
 "tmdbId": 333109,
 "trailerKey": null
 },
+"polsatboxgo:tv:33852:sub": {
+"access": "sub",
+"backdropPath": "/9jlwGGx9zTkEV5mnuyQXDTUMCw3.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:33852:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10765,
+18
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Wspaniała i charyzmatyczna Bo to nadprzyrodzona istota zwana sukkubem, która żywi się energią ludzi, czasami ze skutkiem śmiertelnym. Odmawiając przyjęcia do swojego nadprzyrodzonego klanu i jego sztywnej hierarchii, Bo jest renegatką, która podejmuje walkę o słabszych, jednocześnie poszukując prawdy o swoim tajemniczym pochodzeniu.",
+"overviewEn": "The gorgeous and charismatic Bo is a supernatural being called a succubus who feeds on the energy of humans, sometimes with fatal results. Refusing to embrace her supernatural clan and its rigid hierarchy, Bo is a renegade who takes up the fight for the underdog while searching for the truth about her own mysterious origins.",
+"popularity": 32.85,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 35147,
+"tmdb": 7.7
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Zagubiona tożsamość",
+"titleEn": "Lost Girl",
+"tmdbId": 33852,
+"trailerKey": "W057R9MNRw4"
+},
 "polsatboxgo:tv:33927:sub": {
 "access": "sub",
 "backdropPath": "/xwqLM6RdXtqeu2TBFNWFQGRGXkA.jpg",
@@ -263021,6 +265222,44 @@
 "titleEn": "Hormones",
 "tmdbId": 53128,
 "trailerKey": "wgane41_ZwQ"
+},
+"polsatboxgo:tv:55866:sub": {
+"access": "sub",
+"backdropPath": "/wPQnV9p00n2gwPgSbxvv3lymoUt.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:55866:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po powrocie z Singapuru Candice Renoir obejmuje dowodzenie grupą policji kryminalnej na południu Francji. Chce podnieść swoje kwalifikacje i ukończyć śledztwo w sprawie zabójstwa kobiety.",
+"overviewEn": "Candice Renoir had put her career on standby for 10 years. When she  returns from Singapore to resume service in a port town in the south of  France, she feels a bit “rusty”. Despite the obvious defiance of her  unit and a cynical superior who doesn’t make her job any easier, she is  determined to turn her so-called weaknesses into strengths, solving the  most complex cases with her common sense, her acute observation and her  practical nature seasoned by a busy daily routine.\n\nOnly Candice can  catch a killer because she knows the chemical composition of a  window-cleaning product or determine the hour of a murder from the  cooking-time of kebabs… Candice is only naive on the outside, and nobody  can resist her!",
+"popularity": 18.92,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 2668,
+"tmdb": 7.2
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Candice Renoir",
+"titleEn": null,
+"tmdbId": 55866,
+"trailerKey": "CKFnp_d8yxo"
 },
 "polsatboxgo:tv:60603:s14e5:sub": {
 "access": "sub",
@@ -263566,6 +265805,45 @@
 "tmdbId": 68913,
 "trailerKey": null
 },
+"polsatboxgo:tv:79357:sub": {
+"access": "sub",
+"backdropPath": "/ymxyzXY3NzgaDekXR4WURetjOYQ.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:79357:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+35,
+9648
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "„Carter” to serial o losach telewizyjnego gwiazdora Harleya Cartera (Jerry O'Connell), który gra detektywa w popularnym amerykańskim serialu. Po publicznym upokorzeniu i załamaniu nerwowym aktor postanawia wrócić do rodzinnego miasteczka w Kanadzie. W Bishop wykorzystuje swoje aktorskie doświadczenie, by zostać prawdziwym detektywem. Nawiązuje współpracę z dawnymi przyjaciółmi: policjantką i weteranką Sam Shaw i właścicielem kawiarni w przyczepie, Dave’em Leigh.",
+"overviewEn": "A Canadian actor on an American police procedural TV series returns home after a public meltdown. Partnering with his police detective friend, he tries to use his acting experience to solve real crimes.",
+"popularity": 10.15,
+"ratings": {
+"imdb": 6.7,
+"imdbVotes": 2380,
+"tmdb": 6.6
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Carter",
+"titleEn": null,
+"tmdbId": 79357,
+"trailerKey": null
+},
 "polsatboxgo:tv:81590:free": {
 "access": "free",
 "backdropPath": "/kkX7h2KXX2KycdHQRKgYmQBrCzx.jpg",
@@ -263826,6 +266104,44 @@
 "titleEn": "The New Nurses",
 "tmdbId": 83524,
 "trailerKey": null
+},
+"polsatboxgo:tv:85385:sub": {
+"access": "sub",
+"backdropPath": "/ojSWom4hbO8RAhMem8jITICrKlD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:85385:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Detektywi Sydney Burnett i Nancy McKenna tworzą duet, z którym trzeba się liczyć. Obie zrobią wszystko, aby dorwać najgorszych przestępców w Los Angeles – nawet jeśli oznacza to naginanie prawa i ograniczeń prędkości.",
+"overviewEn": "Syd Burnett has left her complicated past behind to become an LAPD detective. Paired with a new partner, Nancy McKenna, a working mom with an equally complex past, Syd is pushed to examine whether her unapologetic lifestyle might be masking a greater personal secret. These two women don't agree on much, but they find common ground when it comes to taking on the most dangerous criminals in Los Angeles.",
+"popularity": 17.45,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 9086,
+"tmdb": 6.9
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "L.A.'s Finest",
+"titleEn": null,
+"tmdbId": 85385,
+"trailerKey": "tdnrdefGscM"
 },
 "polsatboxgo:tv:85422:sub": {
 "access": "sub",
@@ -264103,6 +266419,39 @@
 "tmdbId": 88957,
 "trailerKey": null
 },
+"polsatboxgo:tv:88957:s20e255:sub": {
+"access": "sub",
+"backdropPath": "/5Bp2lAplKiaq05QzCl5DPvr9vZz.jpg",
+"confirmedAt": null,
+"date": "2026-12-20",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:88957:s20e255:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 255,
+"episodeTo": 255,
+"genres": [
+99
+],
+"kind": "doc_series",
+"season": 20,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Serial dokumentalny Ireny oraz Jerzego Morawskich, czołowych polskich reportażystów, pokazujący życie bieszczadzkich drwali. Smolarze, drwale - ludzie niepokorni i twardzi. Czasem szukają azylu przed sądami, nieudanymi związkami lub alimentami. W surowych wciąż jeszcze Bieszczadach znajdują schronienie. By nie umrzeć z zimna, żalu czy rozpaczy niekiedy zatracają się w alkoholu, ale przede wszystkim wykonują niebezpieczny i wyczerpujący zawód. Bajeczny świat męskiego życia na łonie natury, z dala od cywilizacji - czy to naiwna wiara w legendę czy odbycie pokuty za dotychczasowe grzechy życia?",
+"overviewEn": null,
+"popularity": 1.98,
+"ratings": null,
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Drwale i inne opowieści Bieszczadu",
+"titleEn": null,
+"tmdbId": 88957,
+"trailerKey": null
+},
 "polsatboxgo:tv:89380:sub": {
 "access": "sub",
 "backdropPath": "/b4O9keOqmQX53dg66IRt40Oxuab.jpg",
@@ -264246,6 +266595,45 @@
 "tmdbId": 96152,
 "trailerKey": null
 },
+"polsatboxgo:tv:96450:free": {
+"access": "free",
+"backdropPath": "/fRkL08tLtjMKaiDjkdniAS2MXw6.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:96450:free",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+9648,
+80
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Akcja filmu toczy się w XIX wieku w Londynie. Główna bohaterka panna Eliza Scarlet (Kate Phillips) prowadzi agencję detektywistyczną po swoim zmarłym ojcu. W rozwiązywaniu zagadek kryminalnych pomaga jej komisarz William Wellington (Martin Stuart) pracujący w Scotland Yardzie.",
+"overviewEn": "When Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner... step forward a detective known as the Duke. Eliza and The Duke strike up a mismatched, fiery relationship as they team up to solve crime in the murkiest depths of 1880’s London.",
+"popularity": 21.62,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 14324,
+"tmdb": 7.4
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Panna Scarlet i Komisarz",
+"titleEn": "Miss Scarlet",
+"tmdbId": 96450,
+"trailerKey": "E8NWS0xVVTw"
+},
 "polsatboxgo:tv:98240:sub": {
 "access": "sub",
 "backdropPath": "/9HdOAnMSfXxzqKT8GyelesuofVf.jpg",
@@ -264283,6 +266671,44 @@
 "titleEn": "It's Pony",
 "tmdbId": 98240,
 "trailerKey": "uQuGgo8Bxiw"
+},
+"polsatboxgo:tv:99799:sub": {
+"access": "sub",
+"backdropPath": "/qAaOTF6zEujZDY5Qn7671Wjtnk4.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:99799:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+10759
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Życie nastoletniego Alexa Ridera zmienia się diametralnie, kiedy dowiaduje się, że jego wuj, Ian, był brytyjskim szpiegiem i zginął na służbie, a nie w wyniku wypadku samochodowego. Dodatkowo wychodzi na jaw, że Alex już od dziecka nieświadomie brał udział w szkoleniu, które miało go przygotować do pracy jako szpieg.",
+"overviewEn": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
+"popularity": 16.86,
+"ratings": {
+"imdb": 7.5,
+"imdbVotes": 20243,
+"tmdb": 7.7
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Alex Rider",
+"titleEn": null,
+"tmdbId": 99799,
+"trailerKey": "wFYq8eqpQw4"
 },
 "prime:movie:10019:sub": {
 "access": "sub",
@@ -265464,6 +267890,45 @@
 "titleEn": "Shark Tale",
 "tmdbId": 10555,
 "trailerKey": "1VX7g_4IVfU"
+},
+"prime:movie:1058424:paid": {
+"access": "paid",
+"backdropPath": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1058424:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+9648,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Na obrzeżach odległego miasta portowego dokonuje się tajemniczego odkrycia. Mieszkańcy desperacko walczą o przetrwanie z czymś, z czym nigdy wcześniej się nie zetknęli.",
+"overviewEn": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+"popularity": 48.2,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 41739,
+"tmdb": 7.1
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Witajcie w Hope",
+"titleEn": "Hope",
+"tmdbId": 1058424,
+"trailerKey": "OFaJzL83y0Q"
 },
 "prime:movie:1061474:paid": {
 "access": "paid",
@@ -269030,6 +271495,44 @@
 "titleEn": "The Land Before Time",
 "tmdbId": 12144,
 "trailerKey": "4BInhb4GkG8"
+},
+"prime:movie:1217505:paid": {
+"access": "paid",
+"backdropPath": "/7ww4Zc6XirdNJnj1nMsWq9ycxuz.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1217505:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "An outspoken psychologist, burnt by love, takes an emergency trip to Los Angeles with her best friend to talk her smitten daughter out of marrying a man she is convinced is a narcissist.",
+"overviewEn": "An outspoken psychologist, burnt by love, takes an emergency trip to Los Angeles with her best friend to talk her smitten daughter out of marrying a man she is convinced is a narcissist.",
+"popularity": 1.54,
+"ratings": {
+"imdb": 5.3,
+"imdbVotes": 859,
+"tmdb": 6.9
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "You're Dating a Narcissist!",
+"titleEn": null,
+"tmdbId": 1217505,
+"trailerKey": "Hw63r4S6kGw"
 },
 "prime:movie:12193:sub": {
 "access": "sub",
@@ -273756,7 +276259,7 @@
 },
 "prime:movie:1368337:paid": {
 "access": "paid",
-"backdropPath": "/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
+"backdropPath": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
 "confirmedAt": "2026-11-18T22:35:03Z",
 "date": "2026-11-18",
 "dateConfirmed": true,
@@ -273779,7 +276282,7 @@
 "origin": "schedule",
 "overview": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
 "overviewEn": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-"popularity": 481.72,
+"popularity": 145.74,
 "ratings": {
 "imdb": 8.3,
 "imdbVotes": 627302,
@@ -273903,6 +276406,43 @@
 "titleEn": null,
 "tmdbId": 1371,
 "trailerKey": "o7vbDPUMWDc"
+},
+"prime:movie:1374:free": {
+"access": "free",
+"backdropPath": "/uiUb4KJ6tadldqlJme49TW1r3jA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1374:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tym razem Rocky Balboa zmierzy się z radzieckim mistrzem świata amatorów Ivanem Drago, zwanym \"Syberyjskim Expresem\".  Do USA przybywa Drago - mistrz Związku Radzieckiego w boksie. Apollo Creed, przeciwnik Rocky'ego z części I i II, pragnie efektownie zakończyć karierę i dlatego decyduje się na pokazową walkę z Drago. Starcie bokserów kończy się tragedią - Apollo w wyniku ran umiera na ringu. Rocky, czując się odpowiedzialnym za śmierć przyjaciela, wyjeżdża do ZSRR, aby stoczyć największą i najniebezpieczniejszą walkę swego życia.",
+"overviewEn": "Rocky Balboa holds the world heavyweight championship, but a new challenger has stepped forward: Drago, a six-foot-four, 261-pound fighter who has the backing of the Soviet Union. This time, Rocky's training regimen takes him to Siberia, where he prepares for a globally televised match in the heart of Moscow. But nothing can truly prepare him for what he's about to face – a fight to the finish, in which he must defend not only himself, but also the honor of his country!",
+"popularity": 9.61,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 252855,
+"tmdb": 7.1
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Rocky IV",
+"titleEn": null,
+"tmdbId": 1374,
+"trailerKey": "kp1e9ReSD0E"
 },
 "prime:movie:1376400:paid": {
 "access": "paid",
@@ -281092,6 +283632,44 @@
 "tmdbId": 205775,
 "trailerKey": "goHv0qmQYy4"
 },
+"prime:movie:209247:free": {
+"access": "free",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:209247:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
+},
 "prime:movie:210947:paid": {
 "access": "paid",
 "backdropPath": "/5df2SlPsS3qy2ingji1Wf1sCMO.jpg",
@@ -285337,6 +287915,45 @@
 "tmdbId": 324852,
 "trailerKey": "oagwBHoh6Rs"
 },
+"prime:movie:329440:sub": {
+"access": "sub",
+"backdropPath": "/c6GGumaw3bvhX15NXK30heuCnaC.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:329440:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53,
+9648
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Japoński las Aokigahara ma swoją smutną, przerażającą historię. To miejsce, do którego zmierzają ludzie z całej Japonii, by odebrać sobie życie. Sara nie chce umierać, a jednak i ona wybiera się do tajemniczego, pełnego grozy lasu. To tam zaginęła jej bliźniacza siostra. Sara chce poznać jej tajemnicę. Ale w lesie czekają głodne nowych ofiar dusze samobójców...",
+"overviewEn": "Set in the Aokigahara Forest, a real-life place in Japan where people go to end their lives. Against this backdrop, a young American woman comes in search of her twin sister, who has mysteriously disappeared.",
+"popularity": 4.42,
+"ratings": {
+"imdb": 4.8,
+"imdbVotes": 48381,
+"tmdb": 5.2
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Las samobójców",
+"titleEn": "The Forest",
+"tmdbId": 329440,
+"trailerKey": "99_ZXddTnR8"
+},
 "prime:movie:332672:free": {
 "access": "free",
 "backdropPath": "/keCR4gDp2eqberCuYlEQ7ZzQ6g8.jpg",
@@ -286661,6 +289278,78 @@
 "title": "Carlos Monzón, el segundo juicio",
 "titleEn": null,
 "tmdbId": 371364,
+"trailerKey": null
+},
+"prime:movie:374794:paid": {
+"access": "paid",
+"backdropPath": "/6AnG2rg9AHKoXrCn2gR7mVorOCp.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:374794:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Akcja filmu toczy się na początku lat sześćdziesiątych w Krakowie. Niespełniony lekarz Aksamitowski, mimo że nie ukończył studiów medycznych, zarabia na życie udzielaniem porad lekarskich. Pewnego dnia poznaje byłą pielęgniarkę, która twierdzi, że słyszy głosy z \"tamtego świata\". Od tej pory oboje postanawiają wspólnie naciągać naiwnych, serwując im usługi z pogranicza medycyny i spirytyzmu. Początkowo wszystko układa się bez zarzutu. Jednak przychodzi moment, gdy praktykami Aksamitowskiego zaczyna się interesować sąd.",
+"overviewEn": "A doctor, though not having finished his studies, earns a living providing medical advice. A former nurse enters the stage, saying she hears voices from \"the other world\". At first, they can exploit gullible victims without problems, but soon the authorities begin showing in these quacks.",
+"popularity": 0.59,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 131
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Głos z tamtego świata",
+"titleEn": "The Voice from Beyond",
+"tmdbId": 374794,
+"trailerKey": null
+},
+"prime:movie:374794:sub": {
+"access": "sub",
+"backdropPath": "/6AnG2rg9AHKoXrCn2gR7mVorOCp.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:374794:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Akcja filmu toczy się na początku lat sześćdziesiątych w Krakowie. Niespełniony lekarz Aksamitowski, mimo że nie ukończył studiów medycznych, zarabia na życie udzielaniem porad lekarskich. Pewnego dnia poznaje byłą pielęgniarkę, która twierdzi, że słyszy głosy z \"tamtego świata\". Od tej pory oboje postanawiają wspólnie naciągać naiwnych, serwując im usługi z pogranicza medycyny i spirytyzmu. Początkowo wszystko układa się bez zarzutu. Jednak przychodzi moment, gdy praktykami Aksamitowskiego zaczyna się interesować sąd.",
+"overviewEn": "A doctor, though not having finished his studies, earns a living providing medical advice. A former nurse enters the stage, saying she hears voices from \"the other world\". At first, they can exploit gullible victims without problems, but soon the authorities begin showing in these quacks.",
+"popularity": 0.59,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 131
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Głos z tamtego świata",
+"titleEn": "The Voice from Beyond",
+"tmdbId": 374794,
 "trailerKey": null
 },
 "prime:movie:374987:sub": {
@@ -288913,7 +291602,7 @@
 "origin": "diff",
 "overview": "Ancient Korea, 17th century. The powerful Khan of the Jurchen tribe of Manchuria, who fights the Ming dinasty to gain China, becomes the first ruler of the Qing dinasty and demands from King In-jo of Joseon to bow before him; but he refuses, being loyal to the Mings. On December 14th, 1636, the Qing horde invades Joseon, so King In-jo and his court shelter in the mountain fortress of Namhan and prepare to defend the kingdom.",
 "overviewEn": "Ancient Korea, 17th century. The powerful Khan of the Jurchen tribe of Manchuria, who fights the Ming dinasty to gain China, becomes the first ruler of the Qing dinasty and demands from King In-jo of Joseon to bow before him; but he refuses, being loyal to the Mings. On December 14th, 1636, the Qing horde invades Joseon, so King In-jo and his court shelter in the mountain fortress of Namhan and prepare to defend the kingdom.",
-"popularity": 2.32,
+"popularity": 2.78,
 "ratings": {
 "imdb": 6.8,
 "imdbVotes": 4328,
@@ -293728,6 +296417,45 @@
 "tmdbId": 587807,
 "trailerKey": "kP9TfCWaQT4"
 },
+"prime:movie:588228:paid": {
+"access": "paid",
+"backdropPath": "/yizL4cEKsVvl17Wc1mGEIrQtM2F.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:588228:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+878,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Podróżnicy w czasie z roku 2051 przybywają z pilną wiadomością: za 30 lat ludzkość będzie przegrywać wojnę ze śmiertelnie niebezpiecznymi obcymi. Jedyną szansą dla świata jest dołączenie do walki żołnierzy i cywili z teraźniejszości. Dan Forester (Chris Pratt), ojciec pragnący uratować Ziemię dla swojej córki, podejmuje współpracę z genialnym naukowcem i ze swoim wyobcowanym ojcem, aby odmienić los planety.",
+"overviewEn": "The world is stunned when a group of time travelers arrive from the year 2051 to deliver an urgent message: Thirty years in the future, mankind is losing a global war against a deadly alien species. The only hope for survival is for soldiers and civilians from the present to be transported to the future and join the fight. Among those recruited is high school teacher and family man Dan Forester. Determined to save the world for his young daughter, Dan teams up with a brilliant scientist and his estranged father in a desperate quest to rewrite the fate of the planet.",
+"popularity": 11.56,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 260321,
+"tmdb": 7.5
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Wojna o jutro",
+"titleEn": "The Tomorrow War",
+"tmdbId": 588228,
+"trailerKey": "RQjEbkV-9ZM"
+},
 "prime:movie:588543:free": {
 "access": "free",
 "backdropPath": null,
@@ -294698,7 +297426,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68337,
-"tmdb": 6.4
+"tmdb": 6.5
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -295993,6 +298721,80 @@
 "tmdbId": 7288,
 "trailerKey": "lcsFE7C80-o"
 },
+"prime:movie:730076:paid": {
+"access": "paid",
+"backdropPath": null,
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:730076:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99,
+10402
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Dokument o festiwalu rockowym w Jarocinie, widzianym oczami jego uczestników, władz miasta i przedstawicieli organizacji społecznych.",
+"overviewEn": "A documentary about the rock festival in Jarocin, seen through the eyes of its participants, city authorities and representatives of social organizations.",
+"popularity": 0.34,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 42
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Fala",
+"titleEn": null,
+"tmdbId": 730076,
+"trailerKey": null
+},
+"prime:movie:730076:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:730076:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99,
+10402
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Dokument o festiwalu rockowym w Jarocinie, widzianym oczami jego uczestników, władz miasta i przedstawicieli organizacji społecznych.",
+"overviewEn": "A documentary about the rock festival in Jarocin, seen through the eyes of its participants, city authorities and representatives of social organizations.",
+"popularity": 0.34,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 42
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Fala",
+"titleEn": null,
+"tmdbId": 730076,
+"trailerKey": null
+},
 "prime:movie:7345:sub": {
 "access": "sub",
 "backdropPath": "/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
@@ -296439,6 +299241,44 @@
 "titleEn": "Retribution",
 "tmdbId": 762430,
 "trailerKey": "tU66oDQFZRA"
+},
+"prime:movie:763165:paid": {
+"access": "paid",
+"backdropPath": "/aOI3o06xhCgLmA6Bcpm4KRDeMXF.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:763165:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Film oparty na faktach. Gdy dżentelmeńska umowa okazuje się oszustwem, właściciel domu pogrzebowego Jeremiah O'Keefe angażuje charyzmatycznego prawnika Williego E. Gary'ego, by ten pomógł mu uratować rodzinny biznes. Pomimo ciągłych starć udaje im się nawiązać przyjaźń i ujawnić korupcję i niesprawiedliwość rasową.",
+"overviewEn": "When a handshake deal goes sour, funeral home owner Jeremiah O'Keefe enlists charismatic, smooth-talking attorney Willie E. Gary to save his family business. Tempers flare and laughter ensues as the unlikely pair bond while exposing corporate corruption and racial injustice.",
+"popularity": 4.43,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 44437,
+"tmdb": 7.1
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Pogrzebani",
+"titleEn": "The Burial",
+"tmdbId": 763165,
+"trailerKey": "ZOhIdaufd3Q"
 },
 "prime:movie:763329:sub": {
 "access": "sub",
@@ -301252,6 +304092,45 @@
 "titleEn": "Spider-Man: Brand New Day",
 "tmdbId": 969681,
 "trailerKey": "P3uI5sLosKU"
+},
+"prime:movie:972230:sub": {
+"access": "sub",
+"backdropPath": "/h1jF78eKPrqejbXe3OHQ2KxmTJ9.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:972230:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Michelle i Allen, którzy doszli w swoim związku do punktu, w którym zastanawiają się nad dalszymi krokami, postanawiają zaprosić swoich rodziców, aby w końcu się spotkali i wyjaśnili, dlaczego małżeństwo działa. Tyle że rodzice znają się już dość dobrze, co prowadzi do bardzo różnych opinii na temat wartości małżeństwa.",
+"overviewEn": "Michelle and Allen, who have reached the point in their relationship where they are considering next steps, decide to invite  their parents to finally meet and to offer some understanding of why marriage works. Except the parents already know each other quite well, which leads to some very distinct opinions about the value of marriage.",
+"popularity": 3.34,
+"ratings": {
+"imdb": 5.0,
+"imdbVotes": 12224,
+"tmdb": 5.4
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Czym jest miłość?",
+"titleEn": "Maybe I Do",
+"tmdbId": 972230,
+"trailerKey": "Z11QkNvMZpc"
 },
 "prime:movie:974250:paid": {
 "access": "paid",
@@ -313357,6 +316236,45 @@
 "tmdbId": 1141163,
 "trailerKey": "J67QAvwqsig"
 },
+"rakuten:movie:114174:sub": {
+"access": "sub",
+"backdropPath": "/s37Wg0kGG4zJM0OpwotcsB8MTHG.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:114174:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37,
+28,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The commander of a Texan fort in the Civil War refuses to surrender to the Northerners, and tries to buy the local Indian tribe chief's daughter. The sage man refuses, and the Southerners massacre the tribe and abduct the young squaw anyway. The noble squaw manages to escape, and hides out with a rough rancher, who dislikes Indians, but hates the Southerners more. The odd couple joins forces, and tactics, to exert ultimate vengeance on the men at the fort.",
+"overviewEn": "The commander of a Texan fort in the Civil War refuses to surrender to the Northerners, and tries to buy the local Indian tribe chief's daughter. The sage man refuses, and the Southerners massacre the tribe and abduct the young squaw anyway. The noble squaw manages to escape, and hides out with a rough rancher, who dislikes Indians, but hates the Southerners more. The odd couple joins forces, and tactics, to exert ultimate vengeance on the men at the fort.",
+"popularity": 0.92,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 641,
+"tmdb": 5.6
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Scalps",
+"titleEn": null,
+"tmdbId": 114174,
+"trailerKey": "5HR7Bs6JrSs"
+},
 "rakuten:movie:1145899:paid": {
 "access": "paid",
 "backdropPath": "/qGPJ9AvOUpbpZjM6R7yqBDs4gsk.jpg",
@@ -317141,7 +320059,7 @@
 },
 "rakuten:movie:1368337:paid": {
 "access": "paid",
-"backdropPath": "/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
+"backdropPath": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
 "confirmedAt": "2026-11-19T14:24:06Z",
 "date": "2026-11-18",
 "dateConfirmed": true,
@@ -317164,7 +320082,7 @@
 "origin": "schedule",
 "overview": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
 "overviewEn": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-"popularity": 481.72,
+"popularity": 145.74,
 "ratings": {
 "imdb": 8.3,
 "imdbVotes": 627302,
@@ -317214,6 +320132,43 @@
 "titleEn": null,
 "tmdbId": 1371,
 "trailerKey": "o7vbDPUMWDc"
+},
+"rakuten:movie:1374:free": {
+"access": "free",
+"backdropPath": "/uiUb4KJ6tadldqlJme49TW1r3jA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:1374:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tym razem Rocky Balboa zmierzy się z radzieckim mistrzem świata amatorów Ivanem Drago, zwanym \"Syberyjskim Expresem\".  Do USA przybywa Drago - mistrz Związku Radzieckiego w boksie. Apollo Creed, przeciwnik Rocky'ego z części I i II, pragnie efektownie zakończyć karierę i dlatego decyduje się na pokazową walkę z Drago. Starcie bokserów kończy się tragedią - Apollo w wyniku ran umiera na ringu. Rocky, czując się odpowiedzialnym za śmierć przyjaciela, wyjeżdża do ZSRR, aby stoczyć największą i najniebezpieczniejszą walkę swego życia.",
+"overviewEn": "Rocky Balboa holds the world heavyweight championship, but a new challenger has stepped forward: Drago, a six-foot-four, 261-pound fighter who has the backing of the Soviet Union. This time, Rocky's training regimen takes him to Siberia, where he prepares for a globally televised match in the heart of Moscow. But nothing can truly prepare him for what he's about to face – a fight to the finish, in which he must defend not only himself, but also the honor of his country!",
+"popularity": 9.61,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 252855,
+"tmdb": 7.1
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Rocky IV",
+"titleEn": null,
+"tmdbId": 1374,
+"trailerKey": "kp1e9ReSD0E"
 },
 "rakuten:movie:1376400:paid": {
 "access": "paid",
@@ -319472,7 +322427,7 @@
 },
 "rakuten:movie:1792170:paid": {
 "access": "paid",
-"backdropPath": "/mC5Y5jmodmTp7T7eyQ8tTBnQRg5.jpg",
+"backdropPath": "/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
 "confirmedAt": "2026-12-12T20:41:38Z",
 "date": "2026-12-12",
 "dateConfirmed": true,
@@ -319495,11 +322450,50 @@
 "origin": "diff",
 "overview": "Były policjant Steven Bay zmaga się z amnezją oraz urywkami życia, o których nie potrafi sobie przypomnieć. Szukając pomocy medycznej, trafia do coraz bardziej niepokojącej rzeczywistości – świata nieustannej inwigilacji, narastających podejrzeń i niewytłumaczalnych instynktów, które sugerują, że ktoś kontroluje nie tylko proces jego powrotu do zdrowia, lecz znacznie więcej.",
 "overviewEn": "With his memories gone and his past a blur, ex-cop Steven Bay seeks treatment for his amnesia while working on an isolated farm. Instead, he's met with rising hostility, strange surveillance, and instincts he can’t fully control. When the pressure becomes unbearable, Bay begins a desperate hunt for the truth behind his fractured reality.",
-"popularity": 4.13,
+"popularity": 3.93,
 "ratings": {
 "imdb": 3.6,
 "imdbVotes": 754,
-"tmdb": 5.9
+"tmdb": 5.8
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Obywatel idealny",
+"titleEn": "Model Citizen",
+"tmdbId": 1792170,
+"trailerKey": "VczwWXoMKL0"
+},
+"rakuten:movie:1792170:sub": {
+"access": "sub",
+"backdropPath": "/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:1792170:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+878,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Były policjant Steven Bay zmaga się z amnezją oraz urywkami życia, o których nie potrafi sobie przypomnieć. Szukając pomocy medycznej, trafia do coraz bardziej niepokojącej rzeczywistości – świata nieustannej inwigilacji, narastających podejrzeń i niewytłumaczalnych instynktów, które sugerują, że ktoś kontroluje nie tylko proces jego powrotu do zdrowia, lecz znacznie więcej.",
+"overviewEn": "With his memories gone and his past a blur, ex-cop Steven Bay seeks treatment for his amnesia while working on an isolated farm. Instead, he's met with rising hostility, strange surveillance, and instincts he can’t fully control. When the pressure becomes unbearable, Bay begins a desperate hunt for the truth behind his fractured reality.",
+"popularity": 3.93,
+"ratings": {
+"imdb": 3.6,
+"imdbVotes": 754,
+"tmdb": 5.8
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -320216,6 +323210,44 @@
 "titleEn": "In the Heart of the Sea",
 "tmdbId": 205775,
 "trailerKey": "goHv0qmQYy4"
+},
+"rakuten:movie:209247:free": {
+"access": "free",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:209247:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
 },
 "rakuten:movie:211672:sub": {
 "access": "sub",
@@ -324735,7 +327767,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68337,
-"tmdb": 6.4
+"tmdb": 6.5
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -331684,7 +334716,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68337,
-"tmdb": 6.4
+"tmdb": 6.5
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -333407,6 +336439,42 @@
 "titleEn": null,
 "tmdbId": 123810,
 "trailerKey": "hQjsB4hdVWE"
+},
+"skyshowtime:tv:126038:sub": {
+"access": "sub",
+"backdropPath": "/tDgRVFmDVNVJssXJuyhwdaTwVvP.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "skyshowtime:tv:126038:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Australię nawiedza plaga pożarów. Busz płonie, a niebo przysłaniają kłęby dymu. Strażacy próbują opanować niosący grozę i zniszczenie żywioł.",
+"overviewEn": "Inspired by true events, the story of everyday Australians at the front line of the devastating fires of the 2019-2020 Australian summer.",
+"popularity": 6.87,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 877
+},
+"serviceKey": "skyshowtime",
+"source": "tmdb",
+"status": "live",
+"title": "Busz w ogniu",
+"titleEn": "Fires",
+"tmdbId": 126038,
+"trailerKey": "ANTU9woj4HA"
 },
 "skyshowtime:tv:126824:s6e3:sub": {
 "access": "sub",
@@ -339730,7 +342798,7 @@
 "origin": "diff",
 "overview": "Kiedy grupa radykalnych aktywistów przejmuje doroczną galę firmy energetycznej i bierze 300 zakładników, była żołnierka, a obecnie czyścicielka okien, zawieszona 50 pięter nad budynkiem, musi uratować uwięzionych w środku, w tym swojego młodszego brata.",
 "overviewEn": "When a group of radical activists take over an energy company's annual gala, seizing 300 hostages, an ex-soldier turned window cleaner suspended 50 storeys up on the outside of the building must save those trapped inside, including her older brother.",
-"popularity": 3.88,
+"popularity": 4.76,
 "ratings": {
 "imdb": 5.2,
 "imdbVotes": 18189,
@@ -339768,7 +342836,7 @@
 "origin": "diff",
 "overview": "Kiedy grupa radykalnych aktywistów przejmuje doroczną galę firmy energetycznej i bierze 300 zakładników, była żołnierka, a obecnie czyścicielka okien, zawieszona 50 pięter nad budynkiem, musi uratować uwięzionych w środku, w tym swojego młodszego brata.",
 "overviewEn": "When a group of radical activists take over an energy company's annual gala, seizing 300 hostages, an ex-soldier turned window cleaner suspended 50 storeys up on the outside of the building must save those trapped inside, including her older brother.",
-"popularity": 3.88,
+"popularity": 4.76,
 "ratings": {
 "imdb": 5.2,
 "imdbVotes": 18189,
@@ -342472,6 +345540,82 @@
 "tmdbId": 1255778,
 "trailerKey": null
 },
+"tvpvod:movie:1259983:paid": {
+"access": "paid",
+"backdropPath": "/t77v17Y74eIQDSITsBHtiySOGPr.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1259983:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Mathieu Vasseur, pseudonim Matt, jest najpopularniejszym trenerem rozwoju osobistego we Francji. W czasach, gdy ludzie przestają wierzyć w politykę i odwracają się od religii, oferuje swoim zwolennikom dobrze wyćwiczone katharsis, które elektryzuje tłumy i niepokoi władze. Pod ostrzałem krytyków Matt wyrusza w szaleńczy lot, który zaprowadzi go na granice szaleństwa i sławy.",
+"overviewEn": "Matt, a charismatic coach, captivates crowds until he spirals into a disturbing downward spiral.",
+"popularity": 2.42,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 3177,
+"tmdb": 6.0
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Guru",
+"titleEn": null,
+"tmdbId": 1259983,
+"trailerKey": "18dcAAAQoZ4"
+},
+"tvpvod:movie:1259983:sub": {
+"access": "sub",
+"backdropPath": "/t77v17Y74eIQDSITsBHtiySOGPr.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1259983:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Mathieu Vasseur, pseudonim Matt, jest najpopularniejszym trenerem rozwoju osobistego we Francji. W czasach, gdy ludzie przestają wierzyć w politykę i odwracają się od religii, oferuje swoim zwolennikom dobrze wyćwiczone katharsis, które elektryzuje tłumy i niepokoi władze. Pod ostrzałem krytyków Matt wyrusza w szaleńczy lot, który zaprowadzi go na granice szaleństwa i sławy.",
+"overviewEn": "Matt, a charismatic coach, captivates crowds until he spirals into a disturbing downward spiral.",
+"popularity": 2.42,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 3177,
+"tmdb": 6.0
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Guru",
+"titleEn": null,
+"tmdbId": 1259983,
+"trailerKey": "18dcAAAQoZ4"
+},
 "tvpvod:movie:126079:free": {
 "access": "free",
 "backdropPath": "/zDjcnGa8hzS9lVAo5TNosSEkoEO.jpg",
@@ -342607,7 +345751,7 @@
 "origin": "diff",
 "overview": "W Colt Lake w stanie Tennessee Sam Evans stawia czoła epidemii metamfetaminy. Jego działania zostają jednak zepchnięte na dalszy plan po przybyciu Bobby’ego Gainesa – agenta działającego pod przykrywką. Mimo że Evans ma lokalne powiązania, to Gaines zostaje okrzyknięty bohaterem. Z czasem pojawiają się podejrzenia wobec Gainesa, co prowadzi do odkrycia złożonej intrygi.",
 "overviewEn": "In Colt Lake, Tennessee, Sam Evans tackles a meth epidemic. He is side-lined on arrival of Bobby Gaines, an undercover agent. Despite Evans' local ties, Gaines is hailed as hero. Suspicions arise on Gaines which unravels a complex narrative.",
-"popularity": 1.9,
+"popularity": 2.13,
 "ratings": {
 "imdb": 4.8,
 "imdbVotes": 2215,
@@ -342646,7 +345790,7 @@
 "origin": "diff",
 "overview": "W Colt Lake w stanie Tennessee Sam Evans stawia czoła epidemii metamfetaminy. Jego działania zostają jednak zepchnięte na dalszy plan po przybyciu Bobby’ego Gainesa – agenta działającego pod przykrywką. Mimo że Evans ma lokalne powiązania, to Gaines zostaje okrzyknięty bohaterem. Z czasem pojawiają się podejrzenia wobec Gainesa, co prowadzi do odkrycia złożonej intrygi.",
 "overviewEn": "In Colt Lake, Tennessee, Sam Evans tackles a meth epidemic. He is side-lined on arrival of Bobby Gaines, an undercover agent. Despite Evans' local ties, Gaines is hailed as hero. Suspicions arise on Gaines which unravels a complex narrative.",
-"popularity": 1.9,
+"popularity": 2.13,
 "ratings": {
 "imdb": 4.8,
 "imdbVotes": 2215,
@@ -344466,6 +347610,117 @@
 "titleEn": null,
 "tmdbId": 1371,
 "trailerKey": "o7vbDPUMWDc"
+},
+"tvpvod:movie:1374:free": {
+"access": "free",
+"backdropPath": "/uiUb4KJ6tadldqlJme49TW1r3jA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1374:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tym razem Rocky Balboa zmierzy się z radzieckim mistrzem świata amatorów Ivanem Drago, zwanym \"Syberyjskim Expresem\".  Do USA przybywa Drago - mistrz Związku Radzieckiego w boksie. Apollo Creed, przeciwnik Rocky'ego z części I i II, pragnie efektownie zakończyć karierę i dlatego decyduje się na pokazową walkę z Drago. Starcie bokserów kończy się tragedią - Apollo w wyniku ran umiera na ringu. Rocky, czując się odpowiedzialnym za śmierć przyjaciela, wyjeżdża do ZSRR, aby stoczyć największą i najniebezpieczniejszą walkę swego życia.",
+"overviewEn": "Rocky Balboa holds the world heavyweight championship, but a new challenger has stepped forward: Drago, a six-foot-four, 261-pound fighter who has the backing of the Soviet Union. This time, Rocky's training regimen takes him to Siberia, where he prepares for a globally televised match in the heart of Moscow. But nothing can truly prepare him for what he's about to face – a fight to the finish, in which he must defend not only himself, but also the honor of his country!",
+"popularity": 9.61,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 252855,
+"tmdb": 7.1
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Rocky IV",
+"titleEn": null,
+"tmdbId": 1374,
+"trailerKey": "kp1e9ReSD0E"
+},
+"tvpvod:movie:1374:paid": {
+"access": "paid",
+"backdropPath": "/uiUb4KJ6tadldqlJme49TW1r3jA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1374:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tym razem Rocky Balboa zmierzy się z radzieckim mistrzem świata amatorów Ivanem Drago, zwanym \"Syberyjskim Expresem\".  Do USA przybywa Drago - mistrz Związku Radzieckiego w boksie. Apollo Creed, przeciwnik Rocky'ego z części I i II, pragnie efektownie zakończyć karierę i dlatego decyduje się na pokazową walkę z Drago. Starcie bokserów kończy się tragedią - Apollo w wyniku ran umiera na ringu. Rocky, czując się odpowiedzialnym za śmierć przyjaciela, wyjeżdża do ZSRR, aby stoczyć największą i najniebezpieczniejszą walkę swego życia.",
+"overviewEn": "Rocky Balboa holds the world heavyweight championship, but a new challenger has stepped forward: Drago, a six-foot-four, 261-pound fighter who has the backing of the Soviet Union. This time, Rocky's training regimen takes him to Siberia, where he prepares for a globally televised match in the heart of Moscow. But nothing can truly prepare him for what he's about to face – a fight to the finish, in which he must defend not only himself, but also the honor of his country!",
+"popularity": 9.61,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 252855,
+"tmdb": 7.1
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Rocky IV",
+"titleEn": null,
+"tmdbId": 1374,
+"trailerKey": "kp1e9ReSD0E"
+},
+"tvpvod:movie:1374:sub": {
+"access": "sub",
+"backdropPath": "/uiUb4KJ6tadldqlJme49TW1r3jA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1374:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tym razem Rocky Balboa zmierzy się z radzieckim mistrzem świata amatorów Ivanem Drago, zwanym \"Syberyjskim Expresem\".  Do USA przybywa Drago - mistrz Związku Radzieckiego w boksie. Apollo Creed, przeciwnik Rocky'ego z części I i II, pragnie efektownie zakończyć karierę i dlatego decyduje się na pokazową walkę z Drago. Starcie bokserów kończy się tragedią - Apollo w wyniku ran umiera na ringu. Rocky, czując się odpowiedzialnym za śmierć przyjaciela, wyjeżdża do ZSRR, aby stoczyć największą i najniebezpieczniejszą walkę swego życia.",
+"overviewEn": "Rocky Balboa holds the world heavyweight championship, but a new challenger has stepped forward: Drago, a six-foot-four, 261-pound fighter who has the backing of the Soviet Union. This time, Rocky's training regimen takes him to Siberia, where he prepares for a globally televised match in the heart of Moscow. But nothing can truly prepare him for what he's about to face – a fight to the finish, in which he must defend not only himself, but also the honor of his country!",
+"popularity": 9.61,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 252855,
+"tmdb": 7.1
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Rocky IV",
+"titleEn": null,
+"tmdbId": 1374,
+"trailerKey": "kp1e9ReSD0E"
 },
 "tvpvod:movie:1376173:sub": {
 "access": "sub",
@@ -346555,6 +349810,78 @@
 "tmdbId": 1587027,
 "trailerKey": "ixy1GRPWdS8"
 },
+"tvpvod:movie:1596302:free": {
+"access": "free",
+"backdropPath": "/39K96SvSupTsnjileodYguriBDC.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1596302:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "A decade-long global journey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a meditation on the passage of time, the randomness of fate, and the joy and profound human experience of being alive.",
+"overviewEn": "A decade-long global journey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a meditation on the passage of time, the randomness of fate, and the joy and profound human experience of being alive.",
+"popularity": 0.92,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 106
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "The Oldest Person in the World",
+"titleEn": null,
+"tmdbId": 1596302,
+"trailerKey": "Ju0dtWT8GQ0"
+},
+"tvpvod:movie:1596302:sub": {
+"access": "sub",
+"backdropPath": "/39K96SvSupTsnjileodYguriBDC.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1596302:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "A decade-long global journey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a meditation on the passage of time, the randomness of fate, and the joy and profound human experience of being alive.",
+"overviewEn": "A decade-long global journey chronicles the ever-changing record holders of the title of oldest person alive. What begins as a portrait of longevity becomes a meditation on the passage of time, the randomness of fate, and the joy and profound human experience of being alive.",
+"popularity": 0.92,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 106
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "The Oldest Person in the World",
+"titleEn": null,
+"tmdbId": 1596302,
+"trailerKey": "Ju0dtWT8GQ0"
+},
 "tvpvod:movie:1602206:free": {
 "access": "free",
 "backdropPath": null,
@@ -347673,7 +351000,7 @@
 },
 "tvpvod:movie:1792170:paid": {
 "access": "paid",
-"backdropPath": "/mC5Y5jmodmTp7T7eyQ8tTBnQRg5.jpg",
+"backdropPath": "/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
 "confirmedAt": "2026-12-09T18:55:04Z",
 "date": "2026-12-09",
 "dateConfirmed": true,
@@ -347696,11 +351023,50 @@
 "origin": "diff",
 "overview": "Były policjant Steven Bay zmaga się z amnezją oraz urywkami życia, o których nie potrafi sobie przypomnieć. Szukając pomocy medycznej, trafia do coraz bardziej niepokojącej rzeczywistości – świata nieustannej inwigilacji, narastających podejrzeń i niewytłumaczalnych instynktów, które sugerują, że ktoś kontroluje nie tylko proces jego powrotu do zdrowia, lecz znacznie więcej.",
 "overviewEn": "With his memories gone and his past a blur, ex-cop Steven Bay seeks treatment for his amnesia while working on an isolated farm. Instead, he's met with rising hostility, strange surveillance, and instincts he can’t fully control. When the pressure becomes unbearable, Bay begins a desperate hunt for the truth behind his fractured reality.",
-"popularity": 4.13,
+"popularity": 3.93,
 "ratings": {
 "imdb": 3.6,
 "imdbVotes": 754,
-"tmdb": 5.9
+"tmdb": 5.8
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Obywatel idealny",
+"titleEn": "Model Citizen",
+"tmdbId": 1792170,
+"trailerKey": "VczwWXoMKL0"
+},
+"tvpvod:movie:1792170:sub": {
+"access": "sub",
+"backdropPath": "/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1792170:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+878,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Były policjant Steven Bay zmaga się z amnezją oraz urywkami życia, o których nie potrafi sobie przypomnieć. Szukając pomocy medycznej, trafia do coraz bardziej niepokojącej rzeczywistości – świata nieustannej inwigilacji, narastających podejrzeń i niewytłumaczalnych instynktów, które sugerują, że ktoś kontroluje nie tylko proces jego powrotu do zdrowia, lecz znacznie więcej.",
+"overviewEn": "With his memories gone and his past a blur, ex-cop Steven Bay seeks treatment for his amnesia while working on an isolated farm. Instead, he's met with rising hostility, strange surveillance, and instincts he can’t fully control. When the pressure becomes unbearable, Bay begins a desperate hunt for the truth behind his fractured reality.",
+"popularity": 3.93,
+"ratings": {
+"imdb": 3.6,
+"imdbVotes": 754,
+"tmdb": 5.8
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -348251,6 +351617,120 @@
 "titleEn": "Belle and Sebastian",
 "tmdbId": 204668,
 "trailerKey": "uNZhRWUx5sY"
+},
+"tvpvod:movie:209247:free": {
+"access": "free",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:209247:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
+},
+"tvpvod:movie:209247:paid": {
+"access": "paid",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:209247:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
+},
+"tvpvod:movie:209247:sub": {
+"access": "sub",
+"backdropPath": "/vzAOHT5z3J6xL5UebQPEnjqLpxD.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:209247:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli.",
+"overviewEn": "Crunch Calhoun, a third-rate motorcycle daredevil and part-time art thief, teams up with his snaky brother to steal one of the most valuable books in the world. But it's not just about the book for Crunch — he's keen to rewrite some chapters of his own past as well.",
+"popularity": 2.79,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 27519,
+"tmdb": 6.2
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Sztuka kradzieży",
+"titleEn": "The Art of the Steal",
+"tmdbId": 209247,
+"trailerKey": "qe0OU2ZibFI"
 },
 "tvpvod:movie:209350:paid": {
 "access": "paid",
@@ -361296,6 +364776,45 @@
 "titleEn": null,
 "tmdbId": 970348,
 "trailerKey": "cscYotEX54w"
+},
+"tvpvod:movie:972230:sub": {
+"access": "sub",
+"backdropPath": "/h1jF78eKPrqejbXe3OHQ2KxmTJ9.jpg",
+"confirmedAt": "2026-12-17T19:42:57Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:972230:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Michelle i Allen, którzy doszli w swoim związku do punktu, w którym zastanawiają się nad dalszymi krokami, postanawiają zaprosić swoich rodziców, aby w końcu się spotkali i wyjaśnili, dlaczego małżeństwo działa. Tyle że rodzice znają się już dość dobrze, co prowadzi do bardzo różnych opinii na temat wartości małżeństwa.",
+"overviewEn": "Michelle and Allen, who have reached the point in their relationship where they are considering next steps, decide to invite  their parents to finally meet and to offer some understanding of why marriage works. Except the parents already know each other quite well, which leads to some very distinct opinions about the value of marriage.",
+"popularity": 3.34,
+"ratings": {
+"imdb": 5.0,
+"imdbVotes": 12224,
+"tmdb": 5.4
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Czym jest miłość?",
+"titleEn": "Maybe I Do",
+"tmdbId": 972230,
+"trailerKey": "Z11QkNvMZpc"
 },
 "tvpvod:movie:97305:paid": {
 "access": "paid",
