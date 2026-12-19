@@ -5673,7 +5673,7 @@
 "origin": "diff",
 "overview": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
 "overviewEn": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
-"popularity": 0.11,
+"popularity": 0.1,
 "ratings": null,
 "serviceKey": "appletv",
 "source": "tmdb",
@@ -5971,7 +5971,7 @@
 "ratings": {
 "imdb": 7.0,
 "imdbVotes": 1978,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "appletv",
 "source": "tmdb",
@@ -11059,6 +11059,43 @@
 "titleEn": null,
 "tmdbId": 1801245,
 "trailerKey": "l4criw1uAL4"
+},
+"appletv:movie:1801256:paid": {
+"access": "paid",
+"backdropPath": "/2bPWOuka2ur4jHRcyhUsufkX6Yp.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1801256:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "A seductive fortune teller presents three terrifying stories about a team of detectives that encounter an S&M serial killer that creates snuff tapes of his victims, a secret hunting club that kills humans for sport, and a possessed totem.",
+"overviewEn": "A seductive fortune teller presents three terrifying stories about a team of detectives that encounter an S&M serial killer that creates snuff tapes of his victims, a secret hunting club that kills humans for sport, and a possessed totem.",
+"popularity": 0.12,
+"ratings": {
+"imdb": 3.4,
+"imdbVotes": 21
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Carnival Tales",
+"titleEn": null,
+"tmdbId": 1801256,
+"trailerKey": null
 },
 "appletv:movie:1801852:sub": {
 "access": "sub",
@@ -17896,6 +17933,44 @@
 "tmdbId": 587807,
 "trailerKey": "kP9TfCWaQT4"
 },
+"appletv:movie:5915:sub": {
+"access": "sub",
+"backdropPath": "/87tmTU1NSR5EUGTKsF5rhLwZtZc.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:5915:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1992 roku po ukończeniu Uniwersytetu Emory wybitny uczeń i sportowiec Christopher McCandless decyduje się zerwać z dotychczasowym, nudnym życiem. Rozdaje swoje rzeczy, przekazuje swoje oszczędności (24000$) na cele charytatywne i rusza autostopem na Alaskę, aby żyć w dzikiej głuszy. Spotyka go wiele przygód, które na zawsze ukształtują jego życie.",
+"overviewEn": "After graduating from Emory University in 1992, top student and athlete Christopher McCandless abandons his possessions, gives his entire $24,000 savings account to charity, and hitchhikes to Alaska to live in the wilderness.",
+"popularity": 9.4,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 702816,
+"tmdb": 7.8
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Wszystko za życie",
+"titleEn": "Into the Wild",
+"tmdbId": 5915,
+"trailerKey": "XZG1FzyB8DI"
+},
 "appletv:movie:592863:sub": {
 "access": "sub",
 "backdropPath": "/gTtr2ovxRwHyOI3XrX6h6cgG7MD.jpg",
@@ -18406,7 +18481,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68383,
-"tmdb": 6.5
+"tmdb": 6.4
 },
 "serviceKey": "appletv",
 "source": "tmdb",
@@ -27971,6 +28046,84 @@
 "tmdbId": 1056444,
 "trailerKey": "jjfRNOVeuO8"
 },
+"canalplus:movie:1058424:paid": {
+"access": "paid",
+"backdropPath": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1058424:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+9648,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Na obrzeżach odległego miasta portowego dokonuje się tajemniczego odkrycia. Mieszkańcy desperacko walczą o przetrwanie z czymś, z czym nigdy wcześniej się nie zetknęli.",
+"overviewEn": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+"popularity": 48.2,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 42034,
+"tmdb": 7.1
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Witajcie w Hope",
+"titleEn": "Hope",
+"tmdbId": 1058424,
+"trailerKey": "OFaJzL83y0Q"
+},
+"canalplus:movie:1058424:sub": {
+"access": "sub",
+"backdropPath": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1058424:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+9648,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Na obrzeżach odległego miasta portowego dokonuje się tajemniczego odkrycia. Mieszkańcy desperacko walczą o przetrwanie z czymś, z czym nigdy wcześniej się nie zetknęli.",
+"overviewEn": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+"popularity": 48.2,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 42034,
+"tmdb": 7.1
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Witajcie w Hope",
+"titleEn": "Hope",
+"tmdbId": 1058424,
+"trailerKey": "OFaJzL83y0Q"
+},
 "canalplus:movie:1058620:paid": {
 "access": "paid",
 "backdropPath": "/lsfdEPDdBFNSPk4xKk3AG5tqfCc.jpg",
@@ -33827,6 +33980,82 @@
 "tmdbId": 1148046,
 "trailerKey": null
 },
+"canalplus:movie:1151265:paid": {
+"access": "paid",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1151265:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
+},
+"canalplus:movie:1151265:sub": {
+"access": "sub",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1151265:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
+},
 "canalplus:movie:115241:paid": {
 "access": "paid",
 "backdropPath": null,
@@ -37564,6 +37793,82 @@
 "titleEn": "The Matrix: Generation",
 "tmdbId": 1217455,
 "trailerKey": null
+},
+"canalplus:movie:1217505:paid": {
+"access": "paid",
+"backdropPath": "/7ww4Zc6XirdNJnj1nMsWq9ycxuz.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1217505:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "An outspoken psychologist, burnt by love, takes an emergency trip to Los Angeles with her best friend to talk her smitten daughter out of marrying a man she is convinced is a narcissist.",
+"overviewEn": "An outspoken psychologist, burnt by love, takes an emergency trip to Los Angeles with her best friend to talk her smitten daughter out of marrying a man she is convinced is a narcissist.",
+"popularity": 1.54,
+"ratings": {
+"imdb": 5.3,
+"imdbVotes": 864,
+"tmdb": 6.9
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "You're Dating a Narcissist!",
+"titleEn": null,
+"tmdbId": 1217505,
+"trailerKey": "Hw63r4S6kGw"
+},
+"canalplus:movie:1217505:sub": {
+"access": "sub",
+"backdropPath": "/7ww4Zc6XirdNJnj1nMsWq9ycxuz.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1217505:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "An outspoken psychologist, burnt by love, takes an emergency trip to Los Angeles with her best friend to talk her smitten daughter out of marrying a man she is convinced is a narcissist.",
+"overviewEn": "An outspoken psychologist, burnt by love, takes an emergency trip to Los Angeles with her best friend to talk her smitten daughter out of marrying a man she is convinced is a narcissist.",
+"popularity": 1.54,
+"ratings": {
+"imdb": 5.3,
+"imdbVotes": 864,
+"tmdb": 6.9
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "You're Dating a Narcissist!",
+"titleEn": null,
+"tmdbId": 1217505,
+"trailerKey": "Hw63r4S6kGw"
 },
 "canalplus:movie:121830:paid": {
 "access": "paid",
@@ -50127,7 +50432,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -50165,7 +50470,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -50730,6 +51035,80 @@
 "tmdbId": 1451117,
 "trailerKey": null
 },
+"canalplus:movie:1452110:paid": {
+"access": "paid",
+"backdropPath": "/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1452110:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Oparta na prawdziwych wydarzeniach historia policjanta z wydziału narkotykowego, który musi stoczyć najtrudniejszą walkę swojego życia, gdy jego nastoletnia córka uzależnia się od heroiny.",
+"overviewEn": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+"popularity": 1.8,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 1012
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Czysta gra",
+"titleEn": "Clean Hands",
+"tmdbId": 1452110,
+"trailerKey": "p0izMCPGdGE"
+},
+"canalplus:movie:1452110:sub": {
+"access": "sub",
+"backdropPath": "/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1452110:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Oparta na prawdziwych wydarzeniach historia policjanta z wydziału narkotykowego, który musi stoczyć najtrudniejszą walkę swojego życia, gdy jego nastoletnia córka uzależnia się od heroiny.",
+"overviewEn": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+"popularity": 1.8,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 1012
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Czysta gra",
+"titleEn": "Clean Hands",
+"tmdbId": 1452110,
+"trailerKey": "p0izMCPGdGE"
+},
 "canalplus:movie:14527:paid": {
 "access": "paid",
 "backdropPath": "/uookmLyx9dKDBrjXJDDp175meg4.jpg",
@@ -51068,9 +51447,9 @@
 },
 "canalplus:movie:1464639:paid": {
 "access": "paid",
-"backdropPath": "/rGVqKFmtElzJm2JWlNjAxhwDsrD.jpg",
+"backdropPath": "/bvrMGXihZ7w2nYKwV58Wl8lhDKK.jpg",
 "confirmedAt": "2026-12-19T10:44:09Z",
-"date": "2026-12-19",
+"date": "2026-12-18",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "canalplus:movie:1464639:paid",
@@ -51088,7 +51467,7 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Po stracie przyjaciela Poupelle'a młody Lubicchi przenosi się do tajemniczej krainy, gdzie czas jakby stanął w miejscu, a wieżowy zegar od dawna pokazuje 11:59. Chłopiec szybko odkrywa, że bez ponownego uruchomienia mechanizmu nie zdoła wrócić do domu. Wyrusza więc na poszukiwanie sposobu, by poruszyć zastygłe wskazówki i przywrócić bieg czasu. Ta podróż staje się dla niego próbą odwagi, a także walką o odzyskanie nadziei.",
 "overviewEn": "After losing his friend Poupelle, young Lubicchi wanders into a mysterious realm where a clock in a tower is frozen at 11:59. To return home, he must restart it – and find the courage to believe again.",
 "popularity": 1.48,
@@ -51106,7 +51485,7 @@
 },
 "canalplus:movie:1464639:sub": {
 "access": "sub",
-"backdropPath": "/rGVqKFmtElzJm2JWlNjAxhwDsrD.jpg",
+"backdropPath": "/bvrMGXihZ7w2nYKwV58Wl8lhDKK.jpg",
 "confirmedAt": "2026-12-19T10:44:09Z",
 "date": "2026-12-19",
 "dateConfirmed": true,
@@ -55786,6 +56165,68 @@
 "titleEn": "Hotel Transylvania 2",
 "tmdbId": 159824,
 "trailerKey": "65YG3cGGj5A"
+},
+"canalplus:movie:1599083:paid": {
+"access": "paid",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1599083:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.01,
+"ratings": null,
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Ze mną się nie bój",
+"titleEn": null,
+"tmdbId": 1599083,
+"trailerKey": null
+},
+"canalplus:movie:1599083:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1599083:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.01,
+"ratings": null,
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Ze mną się nie bój",
+"titleEn": null,
+"tmdbId": 1599083,
+"trailerKey": null
 },
 "canalplus:movie:1599746:sub": {
 "access": "sub",
@@ -70138,6 +70579,82 @@
 "tmdbId": 296360,
 "trailerKey": "wrKRrnNif90"
 },
+"canalplus:movie:297725:paid": {
+"access": "paid",
+"backdropPath": "/osf2ja2t7gWKXKzYJlA5N9fzV2v.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:297725:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Znudzony reżyser reklam (Adam Driver) zostaje wysłany na plan filmowy do Hiszpanii. Na skutek zaskakującego zbiegu wydarzeń trafia do małej wioski, gdzie jeden z mieszkańców (Jonathan Pryce) żyje w przekonaniu, że jest… Don Kichotem. Obu bohaterów połączy wkrótce seria zwariowanych przygód, które jednemu z nich pozwolą przewartościować swoje życie, a drugiemu zrealizować pozornie nierealne marzenia.",
+"overviewEn": "Toby, a cynical film director finds himself trapped in the outrageous delusions of an old Spanish shoe-maker who believes himself to be Don Quixote. In the course of their comic and increasingly surreal adventures, Toby is forced to confront the tragic repercussions of a film he made in his idealistic youth.",
+"popularity": 3.23,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 24265,
+"tmdb": 6.7
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Człowiek, który zabił Don Kichota",
+"titleEn": "The Man Who Killed Don Quixote",
+"tmdbId": 297725,
+"trailerKey": "v_pQ47SSTPk"
+},
+"canalplus:movie:297725:sub": {
+"access": "sub",
+"backdropPath": "/osf2ja2t7gWKXKzYJlA5N9fzV2v.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:297725:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Znudzony reżyser reklam (Adam Driver) zostaje wysłany na plan filmowy do Hiszpanii. Na skutek zaskakującego zbiegu wydarzeń trafia do małej wioski, gdzie jeden z mieszkańców (Jonathan Pryce) żyje w przekonaniu, że jest… Don Kichotem. Obu bohaterów połączy wkrótce seria zwariowanych przygód, które jednemu z nich pozwolą przewartościować swoje życie, a drugiemu zrealizować pozornie nierealne marzenia.",
+"overviewEn": "Toby, a cynical film director finds himself trapped in the outrageous delusions of an old Spanish shoe-maker who believes himself to be Don Quixote. In the course of their comic and increasingly surreal adventures, Toby is forced to confront the tragic repercussions of a film he made in his idealistic youth.",
+"popularity": 3.23,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 24265,
+"tmdb": 6.7
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Człowiek, który zabił Don Kichota",
+"titleEn": "The Man Who Killed Don Quixote",
+"tmdbId": 297725,
+"trailerKey": "v_pQ47SSTPk"
+},
 "canalplus:movie:298382:paid": {
 "access": "paid",
 "backdropPath": "/1sNgT3UZ98ObJdLgIKaIOecwzeP.jpg",
@@ -71393,6 +71910,43 @@
 "title": "Zwolnieni z życia",
 "titleEn": "Dismissed From Life",
 "tmdbId": 312803,
+"trailerKey": null
+},
+"canalplus:movie:313750:paid": {
+"access": "paid",
+"backdropPath": "/q3tgm23xAB5RDujTHvZAlzc0ndF.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:313750:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+14,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Prince Victor looks in vain for a swan which was wounded by one of his servants. Instead he discovers a beautiful girl with golden hair who has an arrow in her shoulder. She is dumb and can't explain her origin. He falls immediately for her. The girl quickly recovers, but disappears mysteriously.",
+"overviewEn": "Prince Victor looks in vain for a swan which was wounded by one of his servants. Instead he discovers a beautiful girl with golden hair who has an arrow in her shoulder. She is dumb and can't explain her origin. He falls immediately for her. The girl quickly recovers, but disappears mysteriously.",
+"popularity": 0.45,
+"ratings": {
+"imdb": 5.7,
+"imdbVotes": 247
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Jezerní královna",
+"titleEn": "Queen of the Lake",
+"tmdbId": 313750,
 "trailerKey": null
 },
 "canalplus:movie:315057:sub": {
@@ -75726,6 +76280,44 @@
 "tmdbId": 379393,
 "trailerKey": "CvVIdeG29Wc"
 },
+"canalplus:movie:381288:sub": {
+"access": "sub",
+"backdropPath": "/9pkZesKMnblFfKxEhQx45YQ2kIe.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:381288:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Chociaż Kevin (James McAvoy) ujawnił swemu psychiatrze 23 różne tkwiące w nim osobowości, ciągle nie wiadomo, która z nich będzie zdolna ujawnić się i zdominować pozostałe. Zmuszony do uprowadzenia trzech nastolatek, Kevin toczy wojnę o przetrwanie z siłami naciskającymi go od wewnątrz - i wszystkim czynnikami zewnętrznymi - zanim ściany oddzielające wszystkie jego osobowości nie rozsypią się w proch.",
+"overviewEn": "Though Kevin has evidenced 23 personalities to his trusted psychiatrist, Dr. Fletcher, there remains one still submerged who is set to materialize and dominate all the others. Compelled to abduct three teenage girls led by the willful, observant Casey, Kevin reaches a war for survival among all of those contained within him — as well as everyone around him — as the walls between his compartments shatter apart.",
+"popularity": 12.49,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 637547,
+"tmdb": 7.3
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Split",
+"titleEn": null,
+"tmdbId": 381288,
+"trailerKey": "6bfooooTKyM"
+},
 "canalplus:movie:381508:sub": {
 "access": "sub",
 "backdropPath": "/n0nQrvV9GeiYYmmoXOS7A6OjSKc.jpg",
@@ -75916,6 +76508,84 @@
 "titleEn": "Open Season: Scared Silly",
 "tmdbId": 382517,
 "trailerKey": "Z3nGcP8fews"
+},
+"canalplus:movie:38317:paid": {
+"access": "paid",
+"backdropPath": "/rzTw6K1TbmF8qCUHWFrGhgXkBp5.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:38317:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Wszystkie zwierzęta w Franklin Park ZOO kochają swojego życzliwego opiekuna Griffina Keyesa (Kevin James). Kiedy ten odkrywa, że łatwiej mu przebywać w towarzystwie lwa, niż płci przeciwnej, postanawia opuścić ZOO i znaleźć bardziej odpowiednie zajęcie, które pozwoli mu zdobyć serce kobiety swoich marzeń. Spanikowane zwierzęta łamią honorowy kod milczenia i wyjawiają swój największy sekret: potrafią mówić! By uniemożliwić Griffinowi odejście postanawiają po swojemu wyszkolić go w dziedzinie zalotów!",
+"overviewEn": "Kindhearted Griffin Keyes is one of the best-loved caretakers at the Franklin Park Zoo, but he's more comfortable with the animals than with females of his own species as proven by his failed marriage proposal to the self-absorbed Stephanie several years ago. The animals have listened to Griffin pine over her for years and, after she reappears in his life, they decide to help Griffin rekindle the relationship and become the alpha male she wants him to be. They inadvertently reveal their secret ability to talk and, after Griffin's initial shock, teach him the rules of courtship, animal-style. Surprisingly, the animals' advice really works and Griffin is about to get everything he's ever dreamed of--or is he?",
+"popularity": 5.03,
+"ratings": {
+"imdb": 5.2,
+"imdbVotes": 71279,
+"tmdb": 5.5
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Heca w Zoo",
+"titleEn": "Zookeeper",
+"tmdbId": 38317,
+"trailerKey": "pNJxxRi7AeE"
+},
+"canalplus:movie:38317:sub": {
+"access": "sub",
+"backdropPath": "/rzTw6K1TbmF8qCUHWFrGhgXkBp5.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:38317:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Wszystkie zwierzęta w Franklin Park ZOO kochają swojego życzliwego opiekuna Griffina Keyesa (Kevin James). Kiedy ten odkrywa, że łatwiej mu przebywać w towarzystwie lwa, niż płci przeciwnej, postanawia opuścić ZOO i znaleźć bardziej odpowiednie zajęcie, które pozwoli mu zdobyć serce kobiety swoich marzeń. Spanikowane zwierzęta łamią honorowy kod milczenia i wyjawiają swój największy sekret: potrafią mówić! By uniemożliwić Griffinowi odejście postanawiają po swojemu wyszkolić go w dziedzinie zalotów!",
+"overviewEn": "Kindhearted Griffin Keyes is one of the best-loved caretakers at the Franklin Park Zoo, but he's more comfortable with the animals than with females of his own species as proven by his failed marriage proposal to the self-absorbed Stephanie several years ago. The animals have listened to Griffin pine over her for years and, after she reappears in his life, they decide to help Griffin rekindle the relationship and become the alpha male she wants him to be. They inadvertently reveal their secret ability to talk and, after Griffin's initial shock, teach him the rules of courtship, animal-style. Surprisingly, the animals' advice really works and Griffin is about to get everything he's ever dreamed of--or is he?",
+"popularity": 5.03,
+"ratings": {
+"imdb": 5.2,
+"imdbVotes": 71279,
+"tmdb": 5.5
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Heca w Zoo",
+"titleEn": "Zookeeper",
+"tmdbId": 38317,
+"trailerKey": "pNJxxRi7AeE"
 },
 "canalplus:movie:38371:paid": {
 "access": "paid",
@@ -89285,6 +89955,84 @@
 "tmdbId": 5528,
 "trailerKey": "QVtJgU6WTj8"
 },
+"canalplus:movie:553002:paid": {
+"access": "paid",
+"backdropPath": "/bG7B1pFU1B0nzmgubE40PFvbU6O.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:553002:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Młody Atti zostaje zmuszony do wstąpienia do rzymskiej armii, gdy jeden z jego sprytnych planów pada ofiarą cesarza Nerona. Zostaje wysłany do „nędznej, zimnej, mokrej Wielkiej Brytanii”, gdzie „tubylcy buntują się – całkiem dosłownie”. Sprawy przybierają zły obrót, gdy Atti zostaje schwytany przez Orlę, zadziorną nastoletnią Celtkę, która desperacko chce udowodnić, że jest wojownikiem.",
+"overviewEn": "Brainy Roman teenager Atti is always coming up with schemes, but one ultimately goes too far, angering Emperor Nero. As punishment, the lad is exiled to the cold wet province of Roman Britain on the fringe of the Roman Empire. Whilst there, Atti is captured by—and eventually befriends—Orla, a feisty Celt. When he's returned to his regiment, he's horrified to find himself pitted against Orla and her tribe at the Boudican revolt's Battle of Watling Street.",
+"popularity": 1.71,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 3989,
+"tmdb": 5.2
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Starożytne histerie - przygody frywolnych Rzymian",
+"titleEn": "Horrible Histories: The Movie — Rotten Romans",
+"tmdbId": 553002,
+"trailerKey": "JTAwMf8yyMs"
+},
+"canalplus:movie:553002:sub": {
+"access": "sub",
+"backdropPath": "/bG7B1pFU1B0nzmgubE40PFvbU6O.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:553002:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Młody Atti zostaje zmuszony do wstąpienia do rzymskiej armii, gdy jeden z jego sprytnych planów pada ofiarą cesarza Nerona. Zostaje wysłany do „nędznej, zimnej, mokrej Wielkiej Brytanii”, gdzie „tubylcy buntują się – całkiem dosłownie”. Sprawy przybierają zły obrót, gdy Atti zostaje schwytany przez Orlę, zadziorną nastoletnią Celtkę, która desperacko chce udowodnić, że jest wojownikiem.",
+"overviewEn": "Brainy Roman teenager Atti is always coming up with schemes, but one ultimately goes too far, angering Emperor Nero. As punishment, the lad is exiled to the cold wet province of Roman Britain on the fringe of the Roman Empire. Whilst there, Atti is captured by—and eventually befriends—Orla, a feisty Celt. When he's returned to his regiment, he's horrified to find himself pitted against Orla and her tribe at the Boudican revolt's Battle of Watling Street.",
+"popularity": 1.71,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 3989,
+"tmdb": 5.2
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Starożytne histerie - przygody frywolnych Rzymian",
+"titleEn": "Horrible Histories: The Movie — Rotten Romans",
+"tmdbId": 553002,
+"trailerKey": "JTAwMf8yyMs"
+},
 "canalplus:movie:5548:paid": {
 "access": "paid",
 "backdropPath": "/xcaX6BZ1JUPSVMH2gBkWIckLLaA.jpg",
@@ -91040,6 +91788,44 @@
 "titleEn": "The Hater",
 "tmdbId": 590854,
 "trailerKey": "1J-90nGlzBE"
+},
+"canalplus:movie:5915:sub": {
+"access": "sub",
+"backdropPath": "/87tmTU1NSR5EUGTKsF5rhLwZtZc.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:5915:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1992 roku po ukończeniu Uniwersytetu Emory wybitny uczeń i sportowiec Christopher McCandless decyduje się zerwać z dotychczasowym, nudnym życiem. Rozdaje swoje rzeczy, przekazuje swoje oszczędności (24000$) na cele charytatywne i rusza autostopem na Alaskę, aby żyć w dzikiej głuszy. Spotyka go wiele przygód, które na zawsze ukształtują jego życie.",
+"overviewEn": "After graduating from Emory University in 1992, top student and athlete Christopher McCandless abandons his possessions, gives his entire $24,000 savings account to charity, and hitchhikes to Alaska to live in the wilderness.",
+"popularity": 9.4,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 702816,
+"tmdb": 7.8
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Wszystko za życie",
+"titleEn": "Into the Wild",
+"tmdbId": 5915,
+"trailerKey": "XZG1FzyB8DI"
 },
 "canalplus:movie:592371:paid": {
 "access": "paid",
@@ -93863,6 +94649,82 @@
 "titleEn": "No Other Choice",
 "tmdbId": 639988,
 "trailerKey": "qlAusp5epFA"
+},
+"canalplus:movie:642208:paid": {
+"access": "paid",
+"backdropPath": "/BjLgTDAcZc94KomcQAxMVye0yI.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:642208:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Sam i Tusker są razem od ponad 20 lat i kochają się bezgranicznie. Kiedy okazuje się, że niedługo mogą zostać rozdzieleni przez chorobę Tuskera, wyruszają w długą podróż i cieszą się z każdej spędzonej wspólnie chwili. Z każdym kolejnym dniem odkrywają jednak, że podchodzą zupełnie inaczej do tego, co jeszcze przed nimi, a ich związek zostaje wystawiony na najtrudniejszą próbę.",
+"overviewEn": "Sam and Tusker, partners of 20 years, are traveling across England in their old RV visiting friends, family and places from their past. Since Tusker was diagnosed with early-onset dementia two years ago, their time together is the most important thing they have.  As the trip progresses, however, their ideas for the future clash, secrets come out, and their love for each other is tested as never before. Ultimately, they must confront the question of what it means to love one another in the face of Tusker’s illness.",
+"popularity": 2.64,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 16413,
+"tmdb": 6.9
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Supernova",
+"titleEn": null,
+"tmdbId": 642208,
+"trailerKey": "I4Vk0CVcDts"
+},
+"canalplus:movie:642208:sub": {
+"access": "sub",
+"backdropPath": "/BjLgTDAcZc94KomcQAxMVye0yI.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:642208:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Sam i Tusker są razem od ponad 20 lat i kochają się bezgranicznie. Kiedy okazuje się, że niedługo mogą zostać rozdzieleni przez chorobę Tuskera, wyruszają w długą podróż i cieszą się z każdej spędzonej wspólnie chwili. Z każdym kolejnym dniem odkrywają jednak, że podchodzą zupełnie inaczej do tego, co jeszcze przed nimi, a ich związek zostaje wystawiony na najtrudniejszą próbę.",
+"overviewEn": "Sam and Tusker, partners of 20 years, are traveling across England in their old RV visiting friends, family and places from their past. Since Tusker was diagnosed with early-onset dementia two years ago, their time together is the most important thing they have.  As the trip progresses, however, their ideas for the future clash, secrets come out, and their love for each other is tested as never before. Ultimately, they must confront the question of what it means to love one another in the face of Tusker’s illness.",
+"popularity": 2.64,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 16413,
+"tmdb": 6.9
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Supernova",
+"titleEn": null,
+"tmdbId": 642208,
+"trailerKey": "I4Vk0CVcDts"
 },
 "canalplus:movie:644:sub": {
 "access": "sub",
@@ -112715,6 +113577,84 @@
 "tmdbId": 997162,
 "trailerKey": "AaaAJCJ3Kno"
 },
+"canalplus:movie:9972:paid": {
+"access": "paid",
+"backdropPath": "/ktjvcmg2L2PvKjb6z96rkQg3wTv.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:9972:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Frank Leone (Sylvester Stallone), mechanik samochodowy, kończy odsiadywanie wyroku w zakładzie karnym Norwood Jail. Do wyjścia na wolność zostało mu zaledwie pół roku. Nieoczekiwanie, w środku nocy, Frank zostaje wywleczony z celi i przewieziony do więzienia o zaostrzonym rygorze Gateway. Zakładem tym kieruje Warden Drumgoole (Donald Sutherland) i to on załatwił nagłe przeniesienie Franka. Drumgoole nienawidzi go od czasu, gdy Leone kilka lat wcześniej uciekł z jego pilnie strzeżonego więzienia. Teraz naczelnik chce go ukarać - złamać go psychicznie i zmusić do podjęcia kolejnej próby ucieczki, co oznaczałoby już dożywotnie więzienie. Frank świadom tego, postanawia wytrwać za wszelką cenę. Szybko przekonuje się, że to będą najgorsze miesiące w jego życiu.  [opis dystrybutora dvd]",
+"overviewEn": "Frank Leone is nearing the end of his prison term for a relatively minor crime. Just before he is paroled, however, Warden Drumgoole takes charge. Drumgoole was assigned to a hell-hole prison after his administration was publicly humiliated by Leone, and has now arrived on the scene to ensure that Leone never sees the light of day.",
+"popularity": 4.48,
+"ratings": {
+"imdb": 6.4,
+"imdbVotes": 49368,
+"tmdb": 6.8
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Osadzony",
+"titleEn": "Lock Up",
+"tmdbId": 9972,
+"trailerKey": "QQgALsoqXSk"
+},
+"canalplus:movie:9972:sub": {
+"access": "sub",
+"backdropPath": "/ktjvcmg2L2PvKjb6z96rkQg3wTv.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:9972:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Frank Leone (Sylvester Stallone), mechanik samochodowy, kończy odsiadywanie wyroku w zakładzie karnym Norwood Jail. Do wyjścia na wolność zostało mu zaledwie pół roku. Nieoczekiwanie, w środku nocy, Frank zostaje wywleczony z celi i przewieziony do więzienia o zaostrzonym rygorze Gateway. Zakładem tym kieruje Warden Drumgoole (Donald Sutherland) i to on załatwił nagłe przeniesienie Franka. Drumgoole nienawidzi go od czasu, gdy Leone kilka lat wcześniej uciekł z jego pilnie strzeżonego więzienia. Teraz naczelnik chce go ukarać - złamać go psychicznie i zmusić do podjęcia kolejnej próby ucieczki, co oznaczałoby już dożywotnie więzienie. Frank świadom tego, postanawia wytrwać za wszelką cenę. Szybko przekonuje się, że to będą najgorsze miesiące w jego życiu.  [opis dystrybutora dvd]",
+"overviewEn": "Frank Leone is nearing the end of his prison term for a relatively minor crime. Just before he is paroled, however, Warden Drumgoole takes charge. Drumgoole was assigned to a hell-hole prison after his administration was publicly humiliated by Leone, and has now arrived on the scene to ensure that Leone never sees the light of day.",
+"popularity": 4.48,
+"ratings": {
+"imdb": 6.4,
+"imdbVotes": 49368,
+"tmdb": 6.8
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Osadzony",
+"titleEn": "Lock Up",
+"tmdbId": 9972,
+"trailerKey": "QQgALsoqXSk"
+},
 "canalplus:movie:99770:paid": {
 "access": "paid",
 "backdropPath": "/wVyHzMadmXs5FsQWnRjg3oGTIjY.jpg",
@@ -115308,6 +116248,45 @@
 "tmdbId": 1032425,
 "trailerKey": "bFAQ5jcN6sw"
 },
+"cda:movie:1034411:sub": {
+"access": "sub",
+"backdropPath": "/8Bc13rrJAylHgc0cDEUBsww1LJ2.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1034411:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy Isabella zdobywa wymarzoną rolę farmerki, wytwórnia wysyła ją na prawdziwe ranczo, aby podszkoliła się w fachu i nabrała autentyczności. Na miejscu szybko jednak odkrywa, że właściciel gospodarstwa, przystojny kowboj Hunter, jest zbyt pochłonięty walką o uratowanie swojego dobytku przed finansową ruiną, by mieć czas na spełnianie jej aktorskich zachcianek.",
+"overviewEn": "When city girl and actress, Isabella, lands a dream role as a rancher, the studio sends her to live on a ranch to learn the ropes but she soon discovers the rancher, Hunter, is too busy trying to save his ranch from ruin to help make her dreams come true. Can Isabella find a way to help save the ranch and her starring role?",
+"popularity": 1.33,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 362,
+"tmdb": 6.6
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Miłość poza scenariuszem",
+"titleEn": "The Movie Star and the Cowboy",
+"tmdbId": 1034411,
+"trailerKey": "g3df3kZWts4"
+},
 "cda:movie:1035803:paid": {
 "access": "paid",
 "backdropPath": "/7W2z7wASYrXVX0EKt3hXwBmNzCL.jpg",
@@ -117531,7 +118510,7 @@
 "origin": "diff",
 "overview": "Po śmierci babci influencerka namawia swoją matkę i siostrę na wspólną podróż na Bali, aby odkryć historię swojej rodziny.",
 "overviewEn": "Three women, three generations, one island... an island to fall in love with! After the death of her Indian grandmother, influencer Jenny convinces her mother and sister to go to Bali with her. They are completely different and each of the women come to the island with their own motivation and questions. While Jenny tries to save her career, Dewi mainly wants to look for her roots and Cornelie hopes that the journey will bring her and her daughters closer together. Through the search for a family legend, not only an old love story unfolds amid the colorful Indonesian culture, but new loves unexpectedly arise.",
-"popularity": 0.8,
+"popularity": 0.73,
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 2446
@@ -120980,6 +121959,72 @@
 "tmdbId": 1383750,
 "trailerKey": "1E2Dmm8fyWc"
 },
+"cda:movie:1390564:paid": {
+"access": "paid",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1390564:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
+"overviewEn": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
+"popularity": 0.1,
+"ratings": null,
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Classified: The War on Backpage.com",
+"titleEn": null,
+"tmdbId": 1390564,
+"trailerKey": null
+},
+"cda:movie:1390564:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1390564:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
+"overviewEn": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
+"popularity": 0.1,
+"ratings": null,
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Classified: The War on Backpage.com",
+"titleEn": null,
+"tmdbId": 1390564,
+"trailerKey": null
+},
 "cda:movie:1392259:sub": {
 "access": "sub",
 "backdropPath": "/b14pVcrlNBT9c44PMYfSF54zcBL.jpg",
@@ -121016,6 +122061,43 @@
 "titleEn": "Wages of Sin",
 "tmdbId": 1392259,
 "trailerKey": "Xm4wUpWvBMo"
+},
+"cda:movie:1393056:sub": {
+"access": "sub",
+"backdropPath": "/wFpNYYrdUsx4h5HzjBCWqr9yL6K.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1393056:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Nastolatkowie bezceremonialnie wchodzą na teren opuszczonego parku rozrywki Mickey's Playhouse, gdzie muszą zmierzyć się z mroczną historią i osobistymi lękami. Ich przygoda z dreszczykiem emocji przybiera przerażający obrót, a nastroje mieszkańców ulegają pogorszeniu.",
+"overviewEn": "Teens trespass deserted Mickey's Playhouse amusement park, confronting dark history and personal fears as thrill-seeking turns harrowing amid lingering spirits.",
+"popularity": 0.91,
+"ratings": {
+"imdb": 3.6,
+"imdbVotes": 68,
+"tmdb": 5.9
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Mordercza mysz",
+"titleEn": "Mickey's Slayhouse",
+"tmdbId": 1393056,
+"trailerKey": null
 },
 "cda:movie:13944:paid": {
 "access": "paid",
@@ -123505,44 +124587,6 @@
 "tmdbId": 15810,
 "trailerKey": "HQghKKedn6U"
 },
-"cda:movie:1586941:sub": {
-"access": "sub",
-"backdropPath": "/vwBNzECb3gA4TyCZJdR5151WpzW.jpg",
-"confirmedAt": "2026-12-18T11:15:58Z",
-"date": "2026-12-17",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "cda:movie:1586941:sub",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-27,
-53,
-14
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Haunted by a dark force, a grizzled recluse is faced with late-night visitors seeking shelter at his cabin. As jealousy and demonic influence ignite, he is pulled into another dimension to confront his inner demons.",
-"overviewEn": "Haunted by a dark force, a grizzled recluse is faced with late-night visitors seeking shelter at his cabin. As jealousy and demonic influence ignite, he is pulled into another dimension to confront his inner demons.",
-"popularity": 0.89,
-"ratings": {
-"imdb": 3.6,
-"imdbVotes": 165
-},
-"serviceKey": "cda",
-"source": "tmdb",
-"status": "live",
-"title": "Herman",
-"titleEn": null,
-"tmdbId": 1586941,
-"trailerKey": "NUMtMgE4-aY"
-},
 "cda:movie:1587027:free": {
 "access": "free",
 "backdropPath": "/7coqkk4fWYItlGL58u8nGebq4P0.jpg",
@@ -123837,6 +124881,45 @@
 "titleEn": "Carnival of Souls",
 "tmdbId": 16093,
 "trailerKey": "uDMkgcKas3U"
+},
+"cda:movie:161491:sub": {
+"access": "sub",
+"backdropPath": "/xBrgF29v1pYLEtN2b8NYxVmwuCK.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:161491:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Nordvest is a gangsterfilm set in the suburbs of Copenhagen. Casper (18), the oldest of 3 siblings, survives life on the streets by committing burglaries for the neighbourhood boss, Jamal. When Casper gets an offer to work for Jamal’s rival Björn, he jumps at the chance for a better life, making his way into a world of drugs and prostitution. As things escalate between Björn and Jamal, Casper finds himself and his family dead center of a conflict, that threatens to destroy them.",
+"overviewEn": "Nordvest is a gangsterfilm set in the suburbs of Copenhagen. Casper (18), the oldest of 3 siblings, survives life on the streets by committing burglaries for the neighbourhood boss, Jamal. When Casper gets an offer to work for Jamal’s rival Björn, he jumps at the chance for a better life, making his way into a world of drugs and prostitution. As things escalate between Björn and Jamal, Casper finds himself and his family dead center of a conflict, that threatens to destroy them.",
+"popularity": 0.96,
+"ratings": {
+"imdb": 6.8,
+"imdbVotes": 4544,
+"tmdb": 6.4
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Nordvest",
+"titleEn": "Northwest",
+"tmdbId": 161491,
+"trailerKey": "jqgyztUTZlU"
 },
 "cda:movie:1625673:sub": {
 "access": "sub",
@@ -125247,6 +126330,74 @@
 "tmdbId": 1878539,
 "trailerKey": null
 },
+"cda:movie:1884217:paid": {
+"access": "paid",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1884217:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.12,
+"ratings": null,
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "超凡战队",
+"titleEn": null,
+"tmdbId": 1884217,
+"trailerKey": null
+},
+"cda:movie:1884217:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1884217:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.12,
+"ratings": null,
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "超凡战队",
+"titleEn": null,
+"tmdbId": 1884217,
+"trailerKey": null
+},
 "cda:movie:18898:paid": {
 "access": "paid",
 "backdropPath": "/zVr1ftXM5SsDex3S7LJSH7zVQBC.jpg",
@@ -126542,6 +127693,43 @@
 "tmdbId": 228165,
 "trailerKey": "TGjbpO1toTc"
 },
+"cda:movie:228:paid": {
+"access": "paid",
+"backdropPath": "/jLvlD6ABDESFfYl3F1TqCoiBaig.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:228:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Prim professor Immanuel Rath finds some of his students ogling racy photos of cabaret performer Lola Lola and visits a local club, The Blue Angel, in an attempt to catch them there. Seeing Lola perform, the teacher is filled with lust, eventually resigning his position at the school to marry the young woman. However, his marriage to a coquette -- whose job is to entice men -- proves to be more difficult than Rath imagined.",
+"overviewEn": "Prim professor Immanuel Rath finds some of his students ogling racy photos of cabaret performer Lola Lola and visits a local club, The Blue Angel, in an attempt to catch them there. Seeing Lola perform, the teacher is filled with lust, eventually resigning his position at the school to marry the young woman. However, his marriage to a coquette -- whose job is to entice men -- proves to be more difficult than Rath imagined.",
+"popularity": 2.02,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 18018,
+"tmdb": 7.3
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Błękitny anioł",
+"titleEn": "The Blue Angel",
+"tmdbId": 228,
+"trailerKey": "Lw6GJiGNO74"
+},
 "cda:movie:229202:paid": {
 "access": "paid",
 "backdropPath": "/4Z0M1lYSKl5DyCtoiGe1Fp7UBGc.jpg",
@@ -126727,6 +127915,45 @@
 "titleEn": null,
 "tmdbId": 232659,
 "trailerKey": null
+},
+"cda:movie:234:paid": {
+"access": "paid",
+"backdropPath": "/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:234:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+27,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Do prowincjonalnego miasteczka przybywa wędrowny hipnotyzer. Jego medium, somnambulik Cezar, jest główną atrakcją jarmarcznego show. Wkrótce w miasteczku zaczynają ginąć ludzie. Przyjaciel jednego z zamordowanych, Francis, odkrywa ponury sekret - hipnotyzer jest reinkarnacją morderczego doktora Caligari, który zabijał, posługując się medium. Sytuacja nie jest prosta, gdyż Francis trafia za Caligarim do zakładu psychiatrycznego.",
+"overviewEn": "Francis, a young man, recalls in his memory the horrible experiences he and his fiancée Jane recently went through. Francis and his friend Alan visit The Cabinet of Dr. Caligari, an exhibit where the mysterious doctor shows the somnambulist Cesare, and awakens him for some moments from his death-like sleep.",
+"popularity": 4.56,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 77761,
+"tmdb": 7.9
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Gabinet doktora Caligari",
+"titleEn": "The Cabinet of Dr. Caligari",
+"tmdbId": 234,
+"trailerKey": "6_uvMK0dbMY"
 },
 "cda:movie:238751:paid": {
 "access": "paid",
@@ -128515,6 +129742,44 @@
 "titleEn": "The Levenger Tapes",
 "tmdbId": 294047,
 "trailerKey": "rlNv2bnc1EU"
+},
+"cda:movie:297725:paid": {
+"access": "paid",
+"backdropPath": "/osf2ja2t7gWKXKzYJlA5N9fzV2v.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:297725:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Znudzony reżyser reklam (Adam Driver) zostaje wysłany na plan filmowy do Hiszpanii. Na skutek zaskakującego zbiegu wydarzeń trafia do małej wioski, gdzie jeden z mieszkańców (Jonathan Pryce) żyje w przekonaniu, że jest… Don Kichotem. Obu bohaterów połączy wkrótce seria zwariowanych przygód, które jednemu z nich pozwolą przewartościować swoje życie, a drugiemu zrealizować pozornie nierealne marzenia.",
+"overviewEn": "Toby, a cynical film director finds himself trapped in the outrageous delusions of an old Spanish shoe-maker who believes himself to be Don Quixote. In the course of their comic and increasingly surreal adventures, Toby is forced to confront the tragic repercussions of a film he made in his idealistic youth.",
+"popularity": 3.23,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 24265,
+"tmdb": 6.7
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Człowiek, który zabił Don Kichota",
+"titleEn": "The Man Who Killed Don Quixote",
+"tmdbId": 297725,
+"trailerKey": "v_pQ47SSTPk"
 },
 "cda:movie:298382:paid": {
 "access": "paid",
@@ -131289,6 +132554,44 @@
 "tmdbId": 394759,
 "trailerKey": "vX5tltuCJMk"
 },
+"cda:movie:395608:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:395608:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+35,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kornel Kiwajło i jego przyjaciel Max myśleli, że to będą najnudniejsze wakacje ich życia. Wszystko zmieniła jednak nieoczekiwana wizyta wuja Dionizego, który dowiedział się o wielkim rodzinnym skarbie. Pod przewodnictwem chłopców Klub włóczykijów wyrusza w podróż pełną ekscytujących wydarzeń i niezwykłych postaci. Sprawy komplikują się, gdy na drogocenny trop wpadają również przebiegli przestępcy - Dr Kadryll i jego niezdarny pomocnik Wieńczysław Nieszczególny. Rozpoczyna się szalony wyścig z czasem. Taka przygoda zdarza się raz w życiu!",
+"overviewEn": "Kornel is a twelve year old boy who is looking for treasure buried by his grandfather during WWII.",
+"popularity": 0.57,
+"ratings": {
+"imdb": 5.3,
+"imdbVotes": 177
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Klub Włóczykijów i tajemnica dziadka Hieronima",
+"titleEn": "Adventurers' Club",
+"tmdbId": 395608,
+"trailerKey": null
+},
 "cda:movie:39875:paid": {
 "access": "paid",
 "backdropPath": "/pw83xdkoZdJoKWaNzRn2HQc8mNC.jpg",
@@ -131900,6 +133203,44 @@
 "titleEn": null,
 "tmdbId": 41342,
 "trailerKey": "yZpbOVrUyTM"
+},
+"cda:movie:413992:sub": {
+"access": "sub",
+"backdropPath": "/2gGug6mhhYn6sRrym91n3GAq88A.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:413992:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W obliczu potrójnego morderstwa społeczność niewielkiego miasteczka na Alasce prowadzi życie pełne dyskomfortu. Gdy Elwood zajeżdża do motelu prowadzonego przez byłego mistrza rodeo, Sama, połączeni losem społecznych odludków nawiązują krępującą przyjaźń, która będzie nie tylko powodować spięcia między dwójką mężczyzn, ale wyzwoli w Samie jego najmroczniejsze demony.",
+"overviewEn": "A former rodeo star, now a motel manager, meets a young man who is responsible for the violence that suddenly has seized his small town.",
+"popularity": 1.76,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 12813,
+"tmdb": 5.9
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Sweet Virginia",
+"titleEn": null,
+"tmdbId": 413992,
+"trailerKey": "Jz3E_CCaAXo"
 },
 "cda:movie:416079:free": {
 "access": "free",
@@ -136161,6 +137502,44 @@
 "tmdbId": 585642,
 "trailerKey": null
 },
+"cda:movie:5915:paid": {
+"access": "paid",
+"backdropPath": "/87tmTU1NSR5EUGTKsF5rhLwZtZc.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:5915:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1992 roku po ukończeniu Uniwersytetu Emory wybitny uczeń i sportowiec Christopher McCandless decyduje się zerwać z dotychczasowym, nudnym życiem. Rozdaje swoje rzeczy, przekazuje swoje oszczędności (24000$) na cele charytatywne i rusza autostopem na Alaskę, aby żyć w dzikiej głuszy. Spotyka go wiele przygód, które na zawsze ukształtują jego życie.",
+"overviewEn": "After graduating from Emory University in 1992, top student and athlete Christopher McCandless abandons his possessions, gives his entire $24,000 savings account to charity, and hitchhikes to Alaska to live in the wilderness.",
+"popularity": 9.4,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 702816,
+"tmdb": 7.8
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Wszystko za życie",
+"titleEn": "Into the Wild",
+"tmdbId": 5915,
+"trailerKey": "XZG1FzyB8DI"
+},
 "cda:movie:592662:sub": {
 "access": "sub",
 "backdropPath": "/lE4l5v5lT4ZaNmVmAEZSSqHzXkX.jpg",
@@ -138932,6 +140311,44 @@
 "titleEn": "The Santa Squad",
 "tmdbId": 744949,
 "trailerKey": "AzhwkKzbK4Q"
+},
+"cda:movie:746817:sub": {
+"access": "sub",
+"backdropPath": "/hfFMw0JatEetHFWe2nSSv0vHWto.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:746817:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Jesienią 1987 roku grupa przyjaciół z małego miasteczka musi przetrwać noc w domu złowrogiej pary po tragicznym wypadku. Potrzebując tylko jednego telefonu, prośba wydaje się okropnie zwyczajna, dopóki nie zdają sobie sprawy, że ten telefon może zmienić ich życie… lub je zakończyć.",
+"overviewEn": "In the fall of 1987, a group of small-town friends must survive the night in the home of a sinister couple after a tragic accident occurs. Needing only to make a single phone call, the request seems horribly ordinary until they realize that this call could change their life…or end it.",
+"popularity": 1.96,
+"ratings": {
+"imdb": 4.3,
+"imdbVotes": 6010,
+"tmdb": 5.4
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "The Call",
+"titleEn": null,
+"tmdbId": 746817,
+"trailerKey": "dWvBCmPKrv0"
 },
 "cda:movie:751423:sub": {
 "access": "sub",
@@ -149656,6 +151073,39 @@
 "tmdbId": 1845462,
 "trailerKey": null
 },
+"disney:movie:1882756:sub": {
+"access": "sub",
+"backdropPath": "/A3rvzpG92k4HZmLjaM6X58q2tSg.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-16",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "disney:movie:1882756:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "The Avengers: Doomsday cast plays Around the Room, sharing stories and memories.",
+"overviewEn": "The Avengers: Doomsday cast plays Around the Room, sharing stories and memories.",
+"popularity": 1.77,
+"ratings": null,
+"serviceKey": "disney",
+"source": "tmdb",
+"status": "live",
+"title": "'Around the Room' with the cast of Avengers: Doomsday",
+"titleEn": null,
+"tmdbId": 1882756,
+"trailerKey": null
+},
 "disney:movie:188473:sub": {
 "access": "sub",
 "backdropPath": "/cPMaZeuOiRFQo8AOQ508ZttwGmw.jpg",
@@ -154243,43 +155693,6 @@
 "tmdbId": 258742,
 "trailerKey": null
 },
-"disney:tv:260471:s3e1:sub": {
-"access": "sub",
-"backdropPath": "/mDJgsLw4ZNkIRhXySfHr7hDyMXK.jpg",
-"confirmedAt": null,
-"date": "2027-01-07",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "disney:tv:260471:s3e1:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 1,
-"episodeTo": 1,
-"genres": [
-35
-],
-"kind": "series",
-"season": 3,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "W „Shifting Gears\" Tim Allen wciela się w rolę Matta, upartego, owdowiałego właściciela warsztatu renowacji klasycznych samochodów. Kiedy córka Matta (Kat Dennings) i jej dzieci wprowadzają się do jego domu, zaczyna się prawdziwa renowacja.",
-"overviewEn": "Matt is a stubborn, widowed owner of a classic car restoration shop. When Matt's estranged daughter Riley and her teenage kids move into his house, the real restoration begins.",
-"popularity": 12.46,
-"ratings": {
-"imdb": 6.4,
-"imdbVotes": 8508,
-"tmdb": 6.4
-},
-"serviceKey": "disney",
-"source": "tmdb",
-"status": "announced",
-"title": "Na wysokich obrotach",
-"titleEn": "Shifting Gears",
-"tmdbId": 260471,
-"trailerKey": "jig01vfQ7gw"
-},
 "disney:tv:261647:s1e26:sub": {
 "access": "sub",
 "backdropPath": "/wGeYd7lVxOzZsbJV7iipK8298hT.jpg",
@@ -154807,6 +156220,40 @@
 "title": "The Essex Millionaire Murders",
 "titleEn": null,
 "tmdbId": 289315,
+"trailerKey": null
+},
+"disney:tv:304633:sub": {
+"access": "sub",
+"backdropPath": "/6AixRcC62mR40CAdNqdo9Yg4Oeb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "disney:tv:304633:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10762,
+10751
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Australian families in their kitchens, creating delicious memories with kid-safe knives, family recipes, and giggles. These cooking adventures celebrate the joy of making, sharing, and failing together.",
+"overviewEn": "Australian families in their kitchens, creating delicious memories with kid-safe knives, family recipes, and giggles. These cooking adventures celebrate the joy of making, sharing, and failing together.",
+"popularity": 0.49,
+"ratings": null,
+"serviceKey": "disney",
+"source": "tmdb",
+"status": "live",
+"title": "Bluey Cookalongs",
+"titleEn": null,
+"tmdbId": 304633,
 "trailerKey": null
 },
 "disney:tv:305551:s1e10:sub": {
@@ -159027,6 +160474,84 @@
 "tmdbId": 1233655,
 "trailerKey": "M2OTVoxpetU"
 },
+"hbomax:movie:1236419:paid": {
+"access": "paid",
+"backdropPath": "/oqWTbBixgF8XwqzGeFWMzkNwqAw.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:1236419:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+10402,
+99
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pharrell Williams dzieli się swoją osobistą historią i podróżą zawodową, napędzaną pasją i talentem muzycznym przez pryzmat animacji LEGO. O swoich doświadczeniach z tym uznanym artystą składają także świadectwa jego bliscy i współpracownicy.",
+"overviewEn": "A unique cinematic experience that invites audiences on a vibrant journey through the life of cultural icon Pharrell Williams. Told through the lens of LEGO® animation, turn up the volume on your imagination and witness the evolution of one of music's most innovative minds.",
+"popularity": 2.65,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 8372,
+"tmdb": 7.2
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Kawałek po kawałku",
+"titleEn": "Piece by Piece",
+"tmdbId": 1236419,
+"trailerKey": "tD6YXZfC6QI"
+},
+"hbomax:movie:1236419:sub": {
+"access": "sub",
+"backdropPath": "/oqWTbBixgF8XwqzGeFWMzkNwqAw.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:1236419:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+10402,
+99
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pharrell Williams dzieli się swoją osobistą historią i podróżą zawodową, napędzaną pasją i talentem muzycznym przez pryzmat animacji LEGO. O swoich doświadczeniach z tym uznanym artystą składają także świadectwa jego bliscy i współpracownicy.",
+"overviewEn": "A unique cinematic experience that invites audiences on a vibrant journey through the life of cultural icon Pharrell Williams. Told through the lens of LEGO® animation, turn up the volume on your imagination and witness the evolution of one of music's most innovative minds.",
+"popularity": 2.65,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 8372,
+"tmdb": 7.2
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Kawałek po kawałku",
+"titleEn": "Piece by Piece",
+"tmdbId": 1236419,
+"trailerKey": "tD6YXZfC6QI"
+},
 "hbomax:movie:1238670:paid": {
 "access": "paid",
 "backdropPath": "/5iHueTG7xoDC14zgw3X8oJNian6.jpg",
@@ -162182,7 +163707,7 @@
 },
 "hbomax:movie:1464639:paid": {
 "access": "paid",
-"backdropPath": "/rGVqKFmtElzJm2JWlNjAxhwDsrD.jpg",
+"backdropPath": "/bvrMGXihZ7w2nYKwV58Wl8lhDKK.jpg",
 "confirmedAt": "2026-12-19T10:44:09Z",
 "date": "2026-12-19",
 "dateConfirmed": true,
@@ -162220,7 +163745,7 @@
 },
 "hbomax:movie:1464639:sub": {
 "access": "sub",
-"backdropPath": "/rGVqKFmtElzJm2JWlNjAxhwDsrD.jpg",
+"backdropPath": "/bvrMGXihZ7w2nYKwV58Wl8lhDKK.jpg",
 "confirmedAt": "2026-12-19T10:44:09Z",
 "date": "2026-12-18",
 "dateConfirmed": true,
@@ -163709,7 +165234,7 @@
 },
 "hbomax:movie:1772673:sub": {
 "access": "sub",
-"backdropPath": "/wCflOMmkSd8MKJbga8ZpfoEOAWw.jpg",
+"backdropPath": "/soxC46x24yO16VOY4iegDMIzsAY.jpg",
 "confirmedAt": "2026-12-19T10:44:09Z",
 "date": "2026-12-18",
 "dateConfirmed": true,
@@ -165214,6 +166739,82 @@
 "tmdbId": 359790,
 "trailerKey": "wA09LSnRZcI"
 },
+"hbomax:movie:361743:paid": {
+"access": "paid",
+"backdropPath": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:361743:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po ponad dwudziestu latach służby w lotnictwie marynarki wojennej, Pete \"Maverick\" Mitchell zostaje wezwany do legendarnej szkoły Top Gun. Ma wyszkolić nowe pokolenie pilotów do niezwykle trudnej misji.",
+"overviewEn": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+"popularity": 26.3,
+"ratings": {
+"imdb": 8.2,
+"imdbVotes": 917231,
+"tmdb": 8.2
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Top Gun: Maverick",
+"titleEn": null,
+"tmdbId": 361743,
+"trailerKey": "Klc__shdj88"
+},
+"hbomax:movie:361743:sub": {
+"access": "sub",
+"backdropPath": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:361743:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po ponad dwudziestu latach służby w lotnictwie marynarki wojennej, Pete \"Maverick\" Mitchell zostaje wezwany do legendarnej szkoły Top Gun. Ma wyszkolić nowe pokolenie pilotów do niezwykle trudnej misji.",
+"overviewEn": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+"popularity": 26.3,
+"ratings": {
+"imdb": 8.2,
+"imdbVotes": 917231,
+"tmdb": 8.2
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Top Gun: Maverick",
+"titleEn": null,
+"tmdbId": 361743,
+"trailerKey": "Klc__shdj88"
+},
 "hbomax:movie:363992:paid": {
 "access": "paid",
 "backdropPath": "/ims0V4WEUYt6JgfvPIyH9G79q40.jpg",
@@ -165442,6 +167043,84 @@
 "titleEn": "Winter's Bone",
 "tmdbId": 39013,
 "trailerKey": "bE_X2pDRXyY"
+},
+"hbomax:movie:3933:paid": {
+"access": "paid",
+"backdropPath": "/v23fWgJUEt8EMmvn19btIacxP8E.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:3933:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+14,
+16
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Scenariusz filmu powstał na podstawie XIX-wiecznej legendy, pochodzącej z jednego z krajów Europy Wschodniej. Akcja filmu skupia się na losach młodzieńca o imieniu Viktor, który razem ze swoim przyjacielem wraca z podróży, aby poślubić swoją narzeczoną Victorię. Gdy zatrzymują się w lesie, Victor znajduje patyk (który tak naprawdę jest skostniałym palcem) na który dla zabawy nakłada obrączkę, po czym wypowiada słowa przysięgi małżeńskiej. Okazuje się jednak, że to palec i na dodatek należący do zamordowanej dziewczyny... Victor decyduje się zawędrować do świata zmarłych, aby ją odnaleźć i poślubić (gdyż dziewczyna uważa się za jego prawowitą małżonkę). W tym czasie jego przyszła żona, Victoria, zastanawia się gdzie jest jej ukochany...",
+"overviewEn": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
+"popularity": 13.61,
+"ratings": {
+"imdb": 7.4,
+"imdbVotes": 337429,
+"tmdb": 7.6
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Gnijąca panna młoda",
+"titleEn": "Corpse Bride",
+"tmdbId": 3933,
+"trailerKey": "BgwJEpmPKk8"
+},
+"hbomax:movie:3933:sub": {
+"access": "sub",
+"backdropPath": "/v23fWgJUEt8EMmvn19btIacxP8E.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:3933:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+14,
+16
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Scenariusz filmu powstał na podstawie XIX-wiecznej legendy, pochodzącej z jednego z krajów Europy Wschodniej. Akcja filmu skupia się na losach młodzieńca o imieniu Viktor, który razem ze swoim przyjacielem wraca z podróży, aby poślubić swoją narzeczoną Victorię. Gdy zatrzymują się w lesie, Victor znajduje patyk (który tak naprawdę jest skostniałym palcem) na który dla zabawy nakłada obrączkę, po czym wypowiada słowa przysięgi małżeńskiej. Okazuje się jednak, że to palec i na dodatek należący do zamordowanej dziewczyny... Victor decyduje się zawędrować do świata zmarłych, aby ją odnaleźć i poślubić (gdyż dziewczyna uważa się za jego prawowitą małżonkę). W tym czasie jego przyszła żona, Victoria, zastanawia się gdzie jest jej ukochany...",
+"overviewEn": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
+"popularity": 13.61,
+"ratings": {
+"imdb": 7.4,
+"imdbVotes": 337429,
+"tmdb": 7.6
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Gnijąca panna młoda",
+"titleEn": "Corpse Bride",
+"tmdbId": 3933,
+"trailerKey": "BgwJEpmPKk8"
 },
 "hbomax:movie:395990:free": {
 "access": "free",
@@ -167138,6 +168817,37 @@
 "tmdbId": 625331,
 "trailerKey": "iSHb1ePzH4Y"
 },
+"hbomax:movie:635036:sub": {
+"access": "sub",
+"backdropPath": "/sECG2nAcAu9WOJ0a1SlTwdqXDf8.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:635036:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Dermatologist Sandra Lee, aka Dr. Pimple Popper, helps patients with unique skin conditions reclaim a life free of disguise and embarrassment.",
+"overviewEn": "Dermatologist Sandra Lee, aka Dr. Pimple Popper, helps patients with unique skin conditions reclaim a life free of disguise and embarrassment.",
+"popularity": 0.28,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Dr. Pimple Popper: The 12 Pops of Christmas",
+"titleEn": null,
+"tmdbId": 635036,
+"trailerKey": null
+},
 "hbomax:movie:639988:sub": {
 "access": "sub",
 "backdropPath": "/1ktHy4yBupG3JzYoFsQ8DFoqZh4.jpg",
@@ -168045,6 +169755,45 @@
 "titleEn": "Master Moley by Royal Invitation",
 "tmdbId": 743960,
 "trailerKey": "A0MwhBUsfrQ"
+},
+"hbomax:movie:744:paid": {
+"access": "paid",
+"backdropPath": "/dBgxEkWe17R0AJDAvAhpeVELQx2.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:744:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kasowy szlagier filmowy, brawurowo łączący dynamiczną akcję, romans, przebojową muzykę oraz imponujące, zapierające dech w piersiach zdjęcia powietrznych akrobacji. Miarą sukcesu filmu były nie tylko pełne kina, ale i rekordowa liczba chętnych do służby w marynarce. Szkoła lotnictwa marynarki to wylęgarnia młodych orłów. Jeden z nich to „Maverick\" Michaell (Tom Cruise), szalony i ambitny pilot, gotowy na wszystko, by być najlepszym. Pomaga mu w tym piękna instruktorka (Kelly McGillis), a lekcje z nią wkrótce przenoszą się poza klasę.",
+"overviewEn": "For Lieutenant Pete 'Maverick' Mitchell and his friend and co-pilot Nick 'Goose' Bradshaw, being accepted into an elite training school for fighter pilots is a dream come true. But a tragedy, as well as personal demons, will threaten Pete's dreams of becoming an ace pilot.",
+"popularity": 14.94,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 565900,
+"tmdb": 7.1
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Top Gun",
+"titleEn": null,
+"tmdbId": 744,
+"trailerKey": "Klc__shdj88"
 },
 "hbomax:movie:748230:paid": {
 "access": "paid",
@@ -169036,6 +170785,84 @@
 "titleEn": null,
 "tmdbId": 913829,
 "trailerKey": "pRbquE2BAkQ"
+},
+"hbomax:movie:917496:paid": {
+"access": "paid",
+"backdropPath": "/A1dZ6faTjg0e6HYftBmEKujuXGQ.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:917496:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+14,
+27
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po rodzinnej tragedii trzy pokolenia rodziny Deetzów wracają do domu w Winter River. Życie Lydii, wciąż nawiedzanej przez Beetlejuice'a, zostaje wywrócone do góry nogami, gdy jej nastoletnia córka, Astrid, przypadkowo otwiera portal do zaświatów.",
+"overviewEn": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Betelgeuse, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Afterlife.",
+"popularity": 12.62,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 184170,
+"tmdb": 6.9
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Beetlejuice Beetlejuice",
+"titleEn": null,
+"tmdbId": 917496,
+"trailerKey": "CcddpWHDjSI"
+},
+"hbomax:movie:917496:sub": {
+"access": "sub",
+"backdropPath": "/A1dZ6faTjg0e6HYftBmEKujuXGQ.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:917496:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+14,
+27
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po rodzinnej tragedii trzy pokolenia rodziny Deetzów wracają do domu w Winter River. Życie Lydii, wciąż nawiedzanej przez Beetlejuice'a, zostaje wywrócone do góry nogami, gdy jej nastoletnia córka, Astrid, przypadkowo otwiera portal do zaświatów.",
+"overviewEn": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Betelgeuse, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Afterlife.",
+"popularity": 12.62,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 184170,
+"tmdb": 6.9
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Beetlejuice Beetlejuice",
+"titleEn": null,
+"tmdbId": 917496,
+"trailerKey": "CcddpWHDjSI"
 },
 "hbomax:movie:927569:paid": {
 "access": "paid",
@@ -176181,6 +178008,130 @@
 "tmdbId": 342122,
 "trailerKey": null
 },
+"hbomax:tv:342304:s1e2:sub": {
+"access": "sub",
+"backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
+"confirmedAt": null,
+"date": "2026-12-22",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342304:s1e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"overviewEn": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"popularity": 1.58,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "90 Day: Florida",
+"titleEn": null,
+"tmdbId": 342304,
+"trailerKey": "-rBGVeWUM1M"
+},
+"hbomax:tv:342304:s1e3:sub": {
+"access": "sub",
+"backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
+"confirmedAt": null,
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342304:s1e3:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 3,
+"episodeTo": 3,
+"genres": [],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"overviewEn": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"popularity": 1.58,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "90 Day: Florida",
+"titleEn": null,
+"tmdbId": 342304,
+"trailerKey": "-rBGVeWUM1M"
+},
+"hbomax:tv:342304:s1e4:sub": {
+"access": "sub",
+"backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
+"confirmedAt": null,
+"date": "2027-01-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342304:s1e4:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 4,
+"episodeTo": 4,
+"genres": [],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"overviewEn": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"popularity": 1.58,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "90 Day: Florida",
+"titleEn": null,
+"tmdbId": 342304,
+"trailerKey": "-rBGVeWUM1M"
+},
+"hbomax:tv:342304:sub": {
+"access": "sub",
+"backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342304:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"overviewEn": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"popularity": 1.58,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "90 Day: Florida",
+"titleEn": null,
+"tmdbId": 342304,
+"trailerKey": "-rBGVeWUM1M"
+},
 "hbomax:tv:342644:s1e3:sub": {
 "access": "sub",
 "backdropPath": "/rc7ggGGGQe51K31d7Z4BvAzpxgK.jpg",
@@ -179897,6 +181848,43 @@
 "tmdbId": 1270339,
 "trailerKey": null
 },
+"netflix:movie:1272405:sub": {
+"access": "sub",
+"backdropPath": "/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:1272405:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Two loser high school students meet a wandering old man with unparalleled martial arts skills. Together, they not only strive to restore justice to their city but also unravel the mystery of the old man's identity.",
+"overviewEn": "Two loser high school students meet a wandering old man with unparalleled martial arts skills. Together, they not only strive to restore justice to their city but also unravel the mystery of the old man's identity.",
+"popularity": 16.69,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 287
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "功夫",
+"titleEn": "KungFu (International Cut)",
+"tmdbId": 1272405,
+"trailerKey": null
+},
 "netflix:movie:1274214:sub": {
 "access": "sub",
 "backdropPath": "/AkNQCE7FijTFmneDVLCYpN9aMJ0.jpg",
@@ -180465,6 +182453,84 @@
 "tmdbId": 1402181,
 "trailerKey": "1Zydh3CSMYA"
 },
+"netflix:movie:140300:paid": {
+"access": "paid",
+"backdropPath": "/s3FiHTdpQVpqIqdBxLLiy40wGut.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:140300:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+28,
+12
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po wyrusza z ojcem do ukrytej przed światem wioski pand. Gdy jednak Chinom zaczyna zagrażać zły duch, Po musi naprędce stworzyć armię zdolną stawić mu czoła.",
+"overviewEn": "While Po and his father are visiting a secret panda village, an evil spirit threatens all of China, forcing Po to form a ragtag army to fight back.",
+"popularity": 10.13,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 226279,
+"tmdb": 6.9
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Kung Fu Panda 3",
+"titleEn": null,
+"tmdbId": 140300,
+"trailerKey": "yqN7nHM1YTA"
+},
+"netflix:movie:140300:sub": {
+"access": "sub",
+"backdropPath": "/s3FiHTdpQVpqIqdBxLLiy40wGut.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:140300:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+28,
+12
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po wyrusza z ojcem do ukrytej przed światem wioski pand. Gdy jednak Chinom zaczyna zagrażać zły duch, Po musi naprędce stworzyć armię zdolną stawić mu czoła.",
+"overviewEn": "While Po and his father are visiting a secret panda village, an evil spirit threatens all of China, forcing Po to form a ragtag army to fight back.",
+"popularity": 10.13,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 226279,
+"tmdb": 6.9
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Kung Fu Panda 3",
+"titleEn": null,
+"tmdbId": 140300,
+"trailerKey": "yqN7nHM1YTA"
+},
 "netflix:movie:141052:paid": {
 "access": "paid",
 "backdropPath": "/2nyaeISu2xIxIgZYNpX4UayY8PN.jpg",
@@ -180578,7 +182644,7 @@
 "title": "Złodzieje na pokładzie 2",
 "titleEn": "Chor Nikal Ke Bhaga 2",
 "tmdbId": 1417487,
-"trailerKey": null
+"trailerKey": "-ETeqJjZlKs"
 },
 "netflix:movie:1418709:sub": {
 "access": "sub",
@@ -181227,6 +183293,43 @@
 "tmdbId": 1496785,
 "trailerKey": "Eih78UP3dag"
 },
+"netflix:movie:1505644:sub": {
+"access": "sub",
+"backdropPath": "/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:1505644:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "After their first film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams.",
+"overviewEn": "After their first film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams.",
+"popularity": 12.44,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 2263
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "ఈNఈ Repeat",
+"titleEn": "ENE Repeat",
+"tmdbId": 1505644,
+"trailerKey": null
+},
 "netflix:movie:1506401:sub": {
 "access": "sub",
 "backdropPath": "/kkierrbus8z4QpsexmSg8QSKqak.jpg",
@@ -181300,6 +183403,45 @@
 "titleEn": null,
 "tmdbId": 1512493,
 "trailerKey": "0rT0C92Z2ks"
+},
+"netflix:movie:15137:sub": {
+"access": "sub",
+"backdropPath": "/ktzhr2m6y98PtwOdfOtTA0X232m.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:15137:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+878,
+28
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Młodzi bohaterowie zasiadają za sterami biomechanicznych robotów, aby bronić Ziemi przed atakami obcych istot.",
+"overviewEn": "After the Second Impact, Tokyo-3 is being attacked by giant monsters called Angels that seek to eradicate humankind. The child Shinji’s objective is to fight the Angels by piloting one of the mysterious Evangelion mecha units. A remake of the first six episodes of GAINAX’s famous 1996 anime series. The film was retitled “Evangelion: 1.01” for its DVD release and “Evangelion: 1.11” for a release with additional scenes.",
+"popularity": 7.85,
+"ratings": {
+"imdb": 7.5,
+"imdbVotes": 32795,
+"tmdb": 7.6
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Evangelion: 1.11 (Nie) jesteś sam.",
+"titleEn": "Evangelion: 1.0 You Are (Not) Alone",
+"tmdbId": 15137,
+"trailerKey": "q9tcjD5GrBQ"
 },
 "netflix:movie:1515392:sub": {
 "access": "sub",
@@ -181480,6 +183622,43 @@
 "titleEn": null,
 "tmdbId": 1532787,
 "trailerKey": "1_CTqtFfrm0"
+},
+"netflix:movie:1536008:sub": {
+"access": "sub",
+"backdropPath": "/pj9hWVWT7nZATGx6vomZRJIaI5E.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-17",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:1536008:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "A man who decides to inherit the art of shamanism to exact personal revenge, leading to a series of terrifying events that change his life forever.",
+"overviewEn": "A man who decides to inherit the art of shamanism to exact personal revenge, leading to a series of terrifying events that change his life forever.",
+"popularity": 9.15,
+"ratings": {
+"imdb": 5.6,
+"imdbVotes": 133
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "คำสารภาพของหมอผี",
+"titleEn": "Confessions of a Shaman",
+"tmdbId": 1536008,
+"trailerKey": "MSn1lXb0pYw"
 },
 "netflix:movie:1543469:sub": {
 "access": "sub",
@@ -182237,7 +184416,7 @@
 "netflix:movie:1619544:sub": {
 "access": "sub",
 "backdropPath": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-"confirmedAt": "2026-12-19T10:44:09Z",
+"confirmedAt": "2026-12-19T19:05:51Z",
 "date": "2026-12-18",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -183274,42 +185453,6 @@
 "tmdbId": 1760311,
 "trailerKey": null
 },
-"netflix:movie:1760714:sub": {
-"access": "sub",
-"backdropPath": "/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
-"confirmedAt": "2026-12-17T19:42:57Z",
-"date": "2026-12-16",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "netflix:movie:1760714:sub",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-35
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Młoda para zaprasza do domu małą grupę, co prowadzi do zamieszania i wizyty niespodziewanych gości. Komedia łącząca stand-up z fikcją.",
-"overviewEn": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
-"popularity": 7.33,
-"ratings": {
-"imdb": 4.6,
-"imdbVotes": 55
-},
-"serviceKey": "netflix",
-"source": "tmdb",
-"status": "live",
-"title": "Zgromadzenie wiernych",
-"titleEn": "The Faithful Gathering",
-"tmdbId": 1760714,
-"trailerKey": null
-},
 "netflix:movie:1764166:paid": {
 "access": "paid",
 "backdropPath": "/kTH0lBNzU8Jnhusr019VIUwL3KL.jpg",
@@ -184007,7 +186150,7 @@
 "access": "sub",
 "backdropPath": "/1QCc2KhQqv3VVUNC6HYCTN0LwG3.jpg",
 "confirmedAt": "2026-12-19T10:44:09Z",
-"date": "2026-12-19",
+"date": "2026-12-18",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:movie:1822888:sub",
@@ -184023,7 +186166,7 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
 "overviewEn": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
 "popularity": 13.14,
@@ -185439,6 +187582,45 @@
 "tmdbId": 22832,
 "trailerKey": "H6tg0YwLJQQ"
 },
+"netflix:movie:22843:sub": {
+"access": "sub",
+"backdropPath": "/pzsVGcufDdBLmvagKyLFKaeA4O5.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:22843:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+878,
+28
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Jako odpowiedź na nieustające ataki Aniołów do walki przystępuje dwóch nowych pilotów. Jednocześnie Rei i Shinji angażują się w ściśle tajny projekt nadzorowany przez organizację SEELE.",
+"overviewEn": "Under constant attack by monstrous creatures called Angels that seek to eradicate humankind, U.N. Special Agency NERV introduces two new EVA pilots to help defend the city of Tokyo-3: the mysterious Makinami Mari Illustrous and the intense Asuka Langley Shikinami. Meanwhile, Gendo Ikari and SEELE proceed with a secret project that involves both Rei and Shinji.",
+"popularity": 5.62,
+"ratings": {
+"imdb": 7.9,
+"imdbVotes": 29880,
+"tmdb": 7.8
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Evangelion: 2.22 (Nie) możesz iść naprzód.",
+"titleEn": "Evangelion: 2.0 You Can (Not) Advance",
+"tmdbId": 22843,
+"trailerKey": "e2K-l0t3hvY"
+},
 "netflix:movie:253065:sub": {
 "access": "sub",
 "backdropPath": "/6ReF04jaES8pYNf1OnG9rMDnros.jpg",
@@ -185817,6 +187999,45 @@
 "titleEn": null,
 "tmdbId": 278184,
 "trailerKey": null
+},
+"netflix:movie:283566:sub": {
+"access": "sub",
+"backdropPath": "/1EAxNqdkVnp48a7NUuNBHGflowM.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:283566:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+28,
+878
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Czwarty i ostatni film tetralogii. Misato i WILLIE – grupa sprzeciwiająca się działaniom NERV-u – docierają do obecnie czerwonego Paryża. Załoga statku Wunder ląduje na wieży bezpieczeństwa i ma zaledwie 720 sekund na uratowanie miasta. Gdy pojawia się rój Evangelionów NERV-u, Mari musi stawić im czoła w Ulepszonej Jednostce 08. Tymczasem Shinji, Asuka i Rei (imię robocze) wędrują po Japonii.",
+"overviewEn": "In the aftermath of the Fourth Impact, stranded without their Evangelions, Shinji, Asuka and Rei find refuge in one of the rare pockets of humanity that still exist on the ruined planet Earth. There, each lives a life far different from their days as an Evangelion pilot. However, the danger to the world is far from over. A new impact is looming on the horizon—one that will prove to be the true end of Evangelion.",
+"popularity": 7.43,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 19357,
+"tmdb": 8.2
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Evangelion: 3.0+1.01 Od–nowa",
+"titleEn": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+"tmdbId": 283566,
+"trailerKey": "Vjl9ApttZE8"
 },
 "netflix:movie:287903:paid": {
 "access": "paid",
@@ -188124,6 +190345,82 @@
 "tmdbId": 437081,
 "trailerKey": "EYsv-rSW3n0"
 },
+"netflix:movie:438631:paid": {
+"access": "paid",
+"backdropPath": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:438631:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpierw jednak Paul musi się udać na najbardziej niebezpieczną planetę we wszechświecie, żeby ratować rodzinę i rodaków. Na planecie wybucha zażarty konflikt o dostęp do niewystępującej nigdzie indziej, najcenniejszej ze znanych substancji. Wyzwala ona w ludziach ich największy potencjał. Ale wojnę przetrwają tylko ci, którzy pokonają swój strach.",
+"overviewEn": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+"popularity": 102.52,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 1118285,
+"tmdb": 7.8
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Diuna",
+"titleEn": "Dune",
+"tmdbId": 438631,
+"trailerKey": "oUvOkFPjmoY"
+},
+"netflix:movie:438631:sub": {
+"access": "sub",
+"backdropPath": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:438631:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpierw jednak Paul musi się udać na najbardziej niebezpieczną planetę we wszechświecie, żeby ratować rodzinę i rodaków. Na planecie wybucha zażarty konflikt o dostęp do niewystępującej nigdzie indziej, najcenniejszej ze znanych substancji. Wyzwala ona w ludziach ich największy potencjał. Ale wojnę przetrwają tylko ci, którzy pokonają swój strach.",
+"overviewEn": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+"popularity": 102.52,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 1118285,
+"tmdb": 7.8
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Diuna",
+"titleEn": "Dune",
+"tmdbId": 438631,
+"trailerKey": "oUvOkFPjmoY"
+},
 "netflix:movie:44037:paid": {
 "access": "paid",
 "backdropPath": "/zCJqzdXCKBnkIL5S618bDq4dMbT.jpg",
@@ -189046,6 +191343,84 @@
 "titleEn": "Gravity",
 "tmdbId": 49047,
 "trailerKey": "PksyDq9rc_M"
+},
+"netflix:movie:49444:paid": {
+"access": "paid",
+"backdropPath": "/iBUIS2duNa9aDfLgRr8thsUPRs0.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:49444:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+10751,
+35
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kontynuacja przygód Po i jego przyjaciół. Tym razem grupa sympatycznych adeptów kung-fu będzie musiała stawić czoła nikczemnemu lordowi Shenowi, który za cel postawił sobie podbicie Chin. Po i jego towarzysze wkrótce odkrywają, że ich wróg dysponuje potężną bronią.",
+"overviewEn": "Po is finally living the dream as the Dragon Warrior—until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins—and find inner peace before his past tears him apart.",
+"popularity": 10.97,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 367423,
+"tmdb": 7.1
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Kung Fu Panda 2",
+"titleEn": null,
+"tmdbId": 49444,
+"trailerKey": "FQ63rqSRrEI"
+},
+"netflix:movie:49444:sub": {
+"access": "sub",
+"backdropPath": "/iBUIS2duNa9aDfLgRr8thsUPRs0.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:49444:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+10751,
+35
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kontynuacja przygód Po i jego przyjaciół. Tym razem grupa sympatycznych adeptów kung-fu będzie musiała stawić czoła nikczemnemu lordowi Shenowi, który za cel postawił sobie podbicie Chin. Po i jego towarzysze wkrótce odkrywają, że ich wróg dysponuje potężną bronią.",
+"overviewEn": "Po is finally living the dream as the Dragon Warrior—until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins—and find inner peace before his past tears him apart.",
+"popularity": 10.97,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 367423,
+"tmdb": 7.1
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Kung Fu Panda 2",
+"titleEn": null,
+"tmdbId": 49444,
+"trailerKey": "FQ63rqSRrEI"
 },
 "netflix:movie:49521:paid": {
 "access": "paid",
@@ -191500,6 +193875,45 @@
 "tmdbId": 755433,
 "trailerKey": "5s9K5D6-JtI"
 },
+"netflix:movie:75629:sub": {
+"access": "sub",
+"backdropPath": "/q0PBB2RCrOAZrZjqJKhL3ibTV8b.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:75629:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+878,
+28
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po 14 latach Shinji budzi się na pokładzie AAA Wunder należącego do wrogiej NERV-owi organizacji założonej przez byłych członków NERV-u. Shinji słyszy głos Rei dochodzący z przesłanej mu na ratunek EVY-09 i udaje się do NERV-u. Kaworu Nagisa pokazuje Shinjiemu zmienioną ziemię. Shinji dowiaduje się, że ratunek Rei wywołał Prawie Trzecie Uderzenie, które spowodowało katastrofalne szkody.",
+"overviewEn": "Fourteen years after Third Impact, Shinji Ikari awakens to a world he does not remember. He hasn't aged, much of Earth is laid in ruins, NERV has been dismantled, and people who he once protected have turned against him. Befriending the enigmatic Kaworu Nagisa, Shinji continues the fight against the angels and realizes the fighting is far from over, even when it could be against his former allies.",
+"popularity": 3.91,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 22915,
+"tmdb": 7.2
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Evangelion: 3.33 (Nie) możesz powtórzyć.",
+"titleEn": "Evangelion: 3.0 You Can (Not) Redo",
+"tmdbId": 75629,
+"trailerKey": "pwLw2hNNz2M"
+},
 "netflix:movie:75780:paid": {
 "access": "paid",
 "backdropPath": "/iwvP8XVpYVmJ3xfF9xdBi5uAOWl.jpg",
@@ -193387,7 +195801,7 @@
 "access": "sub",
 "backdropPath": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
 "confirmedAt": "2026-12-19T10:44:09Z",
-"date": "2026-12-19",
+"date": "2026-12-18",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:movie:940009:sub",
@@ -193405,14 +195819,14 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "W Metropii — gigantycznym mieście w alternatywnej przyszłości widzianej z perspektywy roku 1939 — prywatny detektyw Raymond Gunn zostaje wciągnięty w sprawę, w której pojawiają się kosmici, zagadka morderstwa oraz gwiazda multimediów Venus Nova.",
 "overviewEn": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
 "popularity": 89.34,
 "ratings": {
 "imdb": 7.6,
 "imdbVotes": 1862,
-"tmdb": 7.9
+"tmdb": 8.0
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -193498,6 +195912,45 @@
 "titleEn": "Namo Venkatesa",
 "tmdbId": 94898,
 "trailerKey": null
+},
+"netflix:movie:9502:sub": {
+"access": "sub",
+"backdropPath": "/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:9502:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+16,
+35
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Osadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
+"overviewEn": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach.",
+"popularity": 18.39,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 595569,
+"tmdb": 7.3
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Kung Fu Panda",
+"titleEn": null,
+"tmdbId": 9502,
+"trailerKey": "TD0YUZw_oHY"
 },
 "netflix:movie:950:paid": {
 "access": "paid",
@@ -195067,6 +197520,80 @@
 "tmdbId": 1549,
 "trailerKey": null
 },
+"netflix:tv:157732:paid": {
+"access": "paid",
+"backdropPath": "/KwKRSJ1bSES8hORdQQn34QwH3V.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:157732:paid",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Serial o legendarnym stróżu prawa Bassie Reevesie, jednym z największych bohaterów pogranicza i jednym z pierwszych w historii Ameryki czarnoskórym zastępcy U.S. marshals na zachód od Mississippi. W trakcie swojej kariery aresztował ponad 3000 przestępców.",
+"overviewEn": "The story of Bass Reeves, the legendary lawman of the wild West, is brought to life. Reeves worked in the post-Reconstruction era as a federal peace officer in the Indian Territory, capturing over 3,000 of the most dangerous criminals without ever being wounded—and is believed to be the inspiration for The Lone Ranger.",
+"popularity": 8.6,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 16965,
+"tmdb": 7.0
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Stróżowie prawa: Bass Reeves",
+"titleEn": "Lawmen: Bass Reeves",
+"tmdbId": 157732,
+"trailerKey": "x3XFsQEoJZI"
+},
+"netflix:tv:157732:sub": {
+"access": "sub",
+"backdropPath": "/KwKRSJ1bSES8hORdQQn34QwH3V.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:157732:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Serial o legendarnym stróżu prawa Bassie Reevesie, jednym z największych bohaterów pogranicza i jednym z pierwszych w historii Ameryki czarnoskórym zastępcy U.S. marshals na zachód od Mississippi. W trakcie swojej kariery aresztował ponad 3000 przestępców.",
+"overviewEn": "The story of Bass Reeves, the legendary lawman of the wild West, is brought to life. Reeves worked in the post-Reconstruction era as a federal peace officer in the Indian Territory, capturing over 3,000 of the most dangerous criminals without ever being wounded—and is believed to be the inspiration for The Lone Ranger.",
+"popularity": 8.6,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 16965,
+"tmdb": 7.0
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Stróżowie prawa: Bass Reeves",
+"titleEn": "Lawmen: Bass Reeves",
+"tmdbId": 157732,
+"trailerKey": "x3XFsQEoJZI"
+},
 "netflix:tv:157926:s4:sub": {
 "access": "sub",
 "backdropPath": "/crA00CIs9jFpn2BkhrBTtjF1afG.jpg",
@@ -195852,7 +198379,7 @@
 "ratings": {
 "imdb": 6.7,
 "imdbVotes": 16220,
-"tmdb": 6.6
+"tmdb": 6.7
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -196235,6 +198762,37 @@
 "titleEn": "Jo Bachay Hain Sang Samait Lo",
 "tmdbId": 233732,
 "trailerKey": "HGY8x0qy0aI"
+},
+"netflix:tv:235148:sub": {
+"access": "sub",
+"backdropPath": "/n2ZvvFSRW9mEVKNscWY6UehJE4Q.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:235148:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Film-makers Bedi Brothers follow the lives of elusive snow leopards in the stunning terrain of Spiti Valley, focusing especially on the dominant male, Karma.",
+"overviewEn": "Film-makers Bedi Brothers follow the lives of elusive snow leopards in the stunning terrain of Spiti Valley, focusing especially on the dominant male, Karma.",
+"popularity": 0.31,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Chasing Shadows",
+"titleEn": null,
+"tmdbId": 235148,
+"trailerKey": null
 },
 "netflix:tv:243200:s2e1:sub": {
 "access": "sub",
@@ -199666,41 +202224,6 @@
 "tmdbId": 286277,
 "trailerKey": null
 },
-"netflix:tv:286277:s3e26:sub": {
-"access": "sub",
-"backdropPath": "/bU61zseAE4I4S9uu4cUHFa1kP1H.jpg",
-"confirmedAt": "2026-12-18T11:15:58Z",
-"date": "2026-12-18",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "netflix:tv:286277:s3e26:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 26,
-"episodeTo": 26,
-"genres": [
-16,
-10762,
-10751
-],
-"kind": "series",
-"season": 3,
-"withAds": false
-},
-"origin": "schedule",
-"overview": null,
-"overviewEn": null,
-"popularity": 12.15,
-"ratings": null,
-"serviceKey": "netflix",
-"source": "tmdb",
-"status": "live",
-"title": "Rubble & Crew",
-"titleEn": null,
-"tmdbId": 286277,
-"trailerKey": null
-},
 "netflix:tv:286867:s2e1:sub": {
 "access": "sub",
 "backdropPath": "/5M3WnHcPHYN3BrLO9ay9VMeKWT2.jpg",
@@ -202051,6 +204574,40 @@
 "tmdbId": 303182,
 "trailerKey": null
 },
+"netflix:tv:305520:sub": {
+"access": "sub",
+"backdropPath": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:305520:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+35
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now. Instead they’re stuck at a we’re-gonna-save-the-planet type company called Ecofood, working on its social media team for hardly any money. Now they must navigate awkward workplace romance, HR blunders, directives from the Los Angeles office and Ray’s dad’s disapproval.",
+"overviewEn": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now. Instead they’re stuck at a we’re-gonna-save-the-planet type company called Ecofood, working on its social media team for hardly any money. Now they must navigate awkward workplace romance, HR blunders, directives from the Los Angeles office and Ray’s dad’s disapproval.",
+"popularity": 9.03,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Jak w bajce",
+"titleEn": "Living the Dream",
+"tmdbId": 305520,
+"trailerKey": null
+},
 "netflix:tv:307478:s1e10:sub": {
 "access": "sub",
 "backdropPath": "/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
@@ -203846,7 +206403,7 @@
 "withAds": false
 },
 "origin": "schedule",
-"overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+"overview": "Gdy nieustraszona dziennikarka zaczyna badać sprawę zabójstwa, mroczne sekrety i zawiłe relacje mieszkańców sennego miasteczka pękają pod ciężarem druzgocącej prawdy.",
 "overviewEn": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
 "popularity": 29.4,
 "ratings": {
@@ -203856,7 +206413,7 @@
 "serviceKey": "netflix",
 "source": "tmdb",
 "status": "live",
-"title": "Sonra Gözler Görür",
+"title": "Wszystko wyjdzie na jaw",
 "titleEn": "Hide and See!",
 "tmdbId": 320759,
 "trailerKey": null
@@ -203884,7 +206441,7 @@
 "withAds": false
 },
 "origin": "diff",
-"overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+"overview": "Gdy nieustraszona dziennikarka zaczyna badać sprawę zabójstwa, mroczne sekrety i zawiłe relacje mieszkańców sennego miasteczka pękają pod ciężarem druzgocącej prawdy.",
 "overviewEn": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
 "popularity": 29.4,
 "ratings": {
@@ -203894,7 +206451,7 @@
 "serviceKey": "netflix",
 "source": "tmdb",
 "status": "live",
-"title": "Sonra Gözler Görür",
+"title": "Wszystko wyjdzie na jaw",
 "titleEn": "Hide and See!",
 "tmdbId": 320759,
 "trailerKey": null
@@ -206563,6 +209120,78 @@
 "title": "LOST10",
 "titleEn": null,
 "tmdbId": 329490,
+"trailerKey": null
+},
+"netflix:tv:330808:s1:sub": {
+"access": "sub",
+"backdropPath": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-18",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:330808:s1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "doc_series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
+"overviewEn": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
+"popularity": 7.2,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 35
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Más allá de la sociedad",
+"titleEn": "Beyond Society",
+"tmdbId": 330808,
+"trailerKey": null
+},
+"netflix:tv:330808:sub": {
+"access": "sub",
+"backdropPath": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:330808:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "doc_series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
+"overviewEn": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
+"popularity": 7.2,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 35
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Más allá de la sociedad",
+"titleEn": "Beyond Society",
+"tmdbId": 330808,
 "trailerKey": null
 },
 "netflix:tv:331822:s1:sub": {
@@ -210050,6 +212679,72 @@
 "title": "Literally! With Rob Lowe",
 "titleEn": null,
 "tmdbId": 342322,
+"trailerKey": null
+},
+"netflix:tv:342511:s1:sub": {
+"access": "sub",
+"backdropPath": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-18",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:342511:s1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Nick Cannon has spent decades entertaining the world. Now he’s letting cameras into the one role that matters most to him: fatherhood.",
+"overviewEn": "Nick Cannon has spent decades entertaining the world. Now he’s letting cameras into the one role that matters most to him: fatherhood.",
+"popularity": 4.82,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Raising the Cannons",
+"titleEn": null,
+"tmdbId": 342511,
+"trailerKey": null
+},
+"netflix:tv:342511:sub": {
+"access": "sub",
+"backdropPath": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:342511:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10764
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Nick Cannon has spent decades entertaining the world. Now he’s letting cameras into the one role that matters most to him: fatherhood.",
+"overviewEn": "Nick Cannon has spent decades entertaining the world. Now he’s letting cameras into the one role that matters most to him: fatherhood.",
+"popularity": 4.82,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Raising the Cannons",
+"titleEn": null,
+"tmdbId": 342511,
 "trailerKey": null
 },
 "netflix:tv:342640:sub": {
@@ -216266,6 +218961,117 @@
 "tmdbId": 1141163,
 "trailerKey": "J67QAvwqsig"
 },
+"player:movie:1142611:free": {
+"access": "free",
+"backdropPath": "/fD6a5x95GMNmU04NsUqe0RlNvl8.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1142611:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po śmierci babci influencerka namawia swoją matkę i siostrę na wspólną podróż na Bali, aby odkryć historię swojej rodziny.",
+"overviewEn": "Three women, three generations, one island... an island to fall in love with! After the death of her Indian grandmother, influencer Jenny convinces her mother and sister to go to Bali with her. They are completely different and each of the women come to the island with their own motivation and questions. While Jenny tries to save her career, Dewi mainly wants to look for her roots and Cornelie hopes that the journey will bring her and her daughters closer together. Through the search for a family legend, not only an old love story unfolds amid the colorful Indonesian culture, but new loves unexpectedly arise.",
+"popularity": 0.73,
+"ratings": {
+"imdb": 6.0,
+"imdbVotes": 2446
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Miłość na Bali",
+"titleEn": "Hearts of Bali",
+"tmdbId": 1142611,
+"trailerKey": null
+},
+"player:movie:1142611:paid": {
+"access": "paid",
+"backdropPath": "/fD6a5x95GMNmU04NsUqe0RlNvl8.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1142611:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po śmierci babci influencerka namawia swoją matkę i siostrę na wspólną podróż na Bali, aby odkryć historię swojej rodziny.",
+"overviewEn": "Three women, three generations, one island... an island to fall in love with! After the death of her Indian grandmother, influencer Jenny convinces her mother and sister to go to Bali with her. They are completely different and each of the women come to the island with their own motivation and questions. While Jenny tries to save her career, Dewi mainly wants to look for her roots and Cornelie hopes that the journey will bring her and her daughters closer together. Through the search for a family legend, not only an old love story unfolds amid the colorful Indonesian culture, but new loves unexpectedly arise.",
+"popularity": 0.73,
+"ratings": {
+"imdb": 6.0,
+"imdbVotes": 2446
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Miłość na Bali",
+"titleEn": "Hearts of Bali",
+"tmdbId": 1142611,
+"trailerKey": null
+},
+"player:movie:1142611:sub": {
+"access": "sub",
+"backdropPath": "/fD6a5x95GMNmU04NsUqe0RlNvl8.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1142611:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po śmierci babci influencerka namawia swoją matkę i siostrę na wspólną podróż na Bali, aby odkryć historię swojej rodziny.",
+"overviewEn": "Three women, three generations, one island... an island to fall in love with! After the death of her Indian grandmother, influencer Jenny convinces her mother and sister to go to Bali with her. They are completely different and each of the women come to the island with their own motivation and questions. While Jenny tries to save her career, Dewi mainly wants to look for her roots and Cornelie hopes that the journey will bring her and her daughters closer together. Through the search for a family legend, not only an old love story unfolds amid the colorful Indonesian culture, but new loves unexpectedly arise.",
+"popularity": 0.73,
+"ratings": {
+"imdb": 6.0,
+"imdbVotes": 2446
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Miłość na Bali",
+"titleEn": "Hearts of Bali",
+"tmdbId": 1142611,
+"trailerKey": null
+},
 "player:movie:1144911:paid": {
 "access": "paid",
 "backdropPath": "/cxDae3pWJf2D8LMeRRaaE9zoYK7.jpg",
@@ -216343,6 +219149,82 @@
 "titleEn": null,
 "tmdbId": 1144911,
 "trailerKey": "eF2QyBqyleQ"
+},
+"player:movie:1151265:paid": {
+"access": "paid",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1151265:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
+},
+"player:movie:1151265:sub": {
+"access": "sub",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1151265:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
 },
 "player:movie:1152794:free": {
 "access": "free",
@@ -220319,6 +223201,44 @@
 "tmdbId": 1318413,
 "trailerKey": "jjdOSchcobk"
 },
+"player:movie:1321666:paid": {
+"access": "paid",
+"backdropPath": "/cT0Beeme1WVc4udpfg9t0stX05s.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1321666:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Warszawa końca XIX wieku. Serce Stanisława Wokulskiego owładnięte jest szaloną miłością do Izabeli Łęckiej. Dzięki fortunie zdobytej na wojnie, powraca do kraju i postanawia wejść do świata wyższych sfer, aby zdobyć rękę ukochanej. Wkracza w labirynt arystokratycznych salonów, gdzie każdy gest może być początkiem intrygi, a każde słowo – zapowiedzią zdrady. Stający na jego drodze rywale, niespodziewane sojusze i dramatyczne wybory wystawią na próbę jego marzenia i wiarę w ludzi.",
+"overviewEn": "Wealthy merchant Stanislaw Wokulski falls tragically in love with beautiful yet vain Izabela Lecka. His unfulfilled love leads to many foolish decisions sealing his fate.",
+"popularity": 2.21,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 1871,
+"tmdb": 8.0
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Lalka",
+"titleEn": "The Doll",
+"tmdbId": 1321666,
+"trailerKey": "_yWMFUlhWCc"
+},
 "player:movie:1323244:paid": {
 "access": "paid",
 "backdropPath": "/z7lZgL5tzefTfhyRtouThFhsuUS.jpg",
@@ -221973,7 +224893,7 @@
 "ratings": {
 "imdb": 7.0,
 "imdbVotes": 1978,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -222354,7 +225274,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -222392,7 +225312,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -225101,6 +228021,84 @@
 "titleEn": "Minions",
 "tmdbId": 211672,
 "trailerKey": "Wfql_DoHRKc"
+},
+"player:movie:22257:paid": {
+"access": "paid",
+"backdropPath": "/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:22257:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+35,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+"overviewEn": "October 1934. Poland. Famous bank robber Kwinto decided to quit his dangerous criminal job, but after his friend's death, he changed his mind and organized a burglary of famous and well protected bank which belonged to his former partner in crime, backstabbing and double-crossing Kramer. Kwinto designs a clever plan not to only rob the Kramer's bank but to make it look like Kramer himself did it.",
+"popularity": 0.93,
+"ratings": {
+"imdb": 7.8,
+"imdbVotes": 5767,
+"tmdb": 7.7
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Vabank",
+"titleEn": null,
+"tmdbId": 22257,
+"trailerKey": null
+},
+"player:movie:22257:sub": {
+"access": "sub",
+"backdropPath": "/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:22257:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+35,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+"overviewEn": "October 1934. Poland. Famous bank robber Kwinto decided to quit his dangerous criminal job, but after his friend's death, he changed his mind and organized a burglary of famous and well protected bank which belonged to his former partner in crime, backstabbing and double-crossing Kramer. Kwinto designs a clever plan not to only rob the Kramer's bank but to make it look like Kramer himself did it.",
+"popularity": 0.93,
+"ratings": {
+"imdb": 7.8,
+"imdbVotes": 5767,
+"tmdb": 7.7
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Vabank",
+"titleEn": null,
+"tmdbId": 22257,
+"trailerKey": null
 },
 "player:movie:2270:paid": {
 "access": "paid",
@@ -230505,6 +233503,44 @@
 "tmdbId": 587807,
 "trailerKey": "kP9TfCWaQT4"
 },
+"player:movie:5915:sub": {
+"access": "sub",
+"backdropPath": "/87tmTU1NSR5EUGTKsF5rhLwZtZc.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:5915:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1992 roku po ukończeniu Uniwersytetu Emory wybitny uczeń i sportowiec Christopher McCandless decyduje się zerwać z dotychczasowym, nudnym życiem. Rozdaje swoje rzeczy, przekazuje swoje oszczędności (24000$) na cele charytatywne i rusza autostopem na Alaskę, aby żyć w dzikiej głuszy. Spotyka go wiele przygód, które na zawsze ukształtują jego życie.",
+"overviewEn": "After graduating from Emory University in 1992, top student and athlete Christopher McCandless abandons his possessions, gives his entire $24,000 savings account to charity, and hitchhikes to Alaska to live in the wilderness.",
+"popularity": 9.4,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 702816,
+"tmdb": 7.8
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Wszystko za życie",
+"titleEn": "Into the Wild",
+"tmdbId": 5915,
+"trailerKey": "XZG1FzyB8DI"
+},
 "player:movie:592863:sub": {
 "access": "sub",
 "backdropPath": "/gTtr2ovxRwHyOI3XrX6h6cgG7MD.jpg",
@@ -231608,7 +234644,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68383,
-"tmdb": 6.5
+"tmdb": 6.4
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -251601,6 +254637,82 @@
 "tmdbId": 1141163,
 "trailerKey": "J67QAvwqsig"
 },
+"polsatboxgo:movie:1151265:paid": {
+"access": "paid",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1151265:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
+},
+"polsatboxgo:movie:1151265:sub": {
+"access": "sub",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1151265:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
+},
 "polsatboxgo:movie:1152794:free": {
 "access": "free",
 "backdropPath": "/gGPqVhU1Vdu6OyAIvaWIJI1r8wi.jpg",
@@ -257036,7 +260148,7 @@
 "ratings": {
 "imdb": 7.0,
 "imdbVotes": 1978,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -257299,7 +260411,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -257337,7 +260449,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -257530,6 +260642,80 @@
 "tmdbId": 1451117,
 "trailerKey": null
 },
+"polsatboxgo:movie:1452110:paid": {
+"access": "paid",
+"backdropPath": "/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1452110:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Oparta na prawdziwych wydarzeniach historia policjanta z wydziału narkotykowego, który musi stoczyć najtrudniejszą walkę swojego życia, gdy jego nastoletnia córka uzależnia się od heroiny.",
+"overviewEn": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+"popularity": 1.8,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 1012
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Czysta gra",
+"titleEn": "Clean Hands",
+"tmdbId": 1452110,
+"trailerKey": "p0izMCPGdGE"
+},
+"polsatboxgo:movie:1452110:sub": {
+"access": "sub",
+"backdropPath": "/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1452110:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Oparta na prawdziwych wydarzeniach historia policjanta z wydziału narkotykowego, który musi stoczyć najtrudniejszą walkę swojego życia, gdy jego nastoletnia córka uzależnia się od heroiny.",
+"overviewEn": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+"popularity": 1.8,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 1012
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Czysta gra",
+"titleEn": "Clean Hands",
+"tmdbId": 1452110,
+"trailerKey": "p0izMCPGdGE"
+},
 "polsatboxgo:movie:1453538:sub": {
 "access": "sub",
 "backdropPath": null,
@@ -257606,7 +260792,7 @@
 },
 "polsatboxgo:movie:1464639:paid": {
 "access": "paid",
-"backdropPath": "/rGVqKFmtElzJm2JWlNjAxhwDsrD.jpg",
+"backdropPath": "/bvrMGXihZ7w2nYKwV58Wl8lhDKK.jpg",
 "confirmedAt": "2026-12-19T10:44:09Z",
 "date": "2026-12-19",
 "dateConfirmed": true,
@@ -257644,7 +260830,7 @@
 },
 "polsatboxgo:movie:1464639:sub": {
 "access": "sub",
-"backdropPath": "/rGVqKFmtElzJm2JWlNjAxhwDsrD.jpg",
+"backdropPath": "/bvrMGXihZ7w2nYKwV58Wl8lhDKK.jpg",
 "confirmedAt": "2026-12-18T19:44:27Z",
 "date": "2026-12-18",
 "dateConfirmed": true,
@@ -260635,6 +263821,44 @@
 "tmdbId": 296360,
 "trailerKey": "wrKRrnNif90"
 },
+"polsatboxgo:movie:297725:paid": {
+"access": "paid",
+"backdropPath": "/osf2ja2t7gWKXKzYJlA5N9fzV2v.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:297725:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Znudzony reżyser reklam (Adam Driver) zostaje wysłany na plan filmowy do Hiszpanii. Na skutek zaskakującego zbiegu wydarzeń trafia do małej wioski, gdzie jeden z mieszkańców (Jonathan Pryce) żyje w przekonaniu, że jest… Don Kichotem. Obu bohaterów połączy wkrótce seria zwariowanych przygód, które jednemu z nich pozwolą przewartościować swoje życie, a drugiemu zrealizować pozornie nierealne marzenia.",
+"overviewEn": "Toby, a cynical film director finds himself trapped in the outrageous delusions of an old Spanish shoe-maker who believes himself to be Don Quixote. In the course of their comic and increasingly surreal adventures, Toby is forced to confront the tragic repercussions of a film he made in his idealistic youth.",
+"popularity": 3.23,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 24265,
+"tmdb": 6.7
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Człowiek, który zabił Don Kichota",
+"titleEn": "The Man Who Killed Don Quixote",
+"tmdbId": 297725,
+"trailerKey": "v_pQ47SSTPk"
+},
 "polsatboxgo:movie:299583:sub": {
 "access": "sub",
 "backdropPath": "/cRgm6oLSXSnCR2J9BSkYapoUxdf.jpg",
@@ -261018,6 +264242,82 @@
 "titleEn": "The Book of Love",
 "tmdbId": 352885,
 "trailerKey": "C270AmHANmw"
+},
+"polsatboxgo:movie:361743:paid": {
+"access": "paid",
+"backdropPath": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:361743:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po ponad dwudziestu latach służby w lotnictwie marynarki wojennej, Pete \"Maverick\" Mitchell zostaje wezwany do legendarnej szkoły Top Gun. Ma wyszkolić nowe pokolenie pilotów do niezwykle trudnej misji.",
+"overviewEn": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+"popularity": 26.3,
+"ratings": {
+"imdb": 8.2,
+"imdbVotes": 917231,
+"tmdb": 8.2
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Top Gun: Maverick",
+"titleEn": null,
+"tmdbId": 361743,
+"trailerKey": "Klc__shdj88"
+},
+"polsatboxgo:movie:361743:sub": {
+"access": "sub",
+"backdropPath": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:361743:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po ponad dwudziestu latach służby w lotnictwie marynarki wojennej, Pete \"Maverick\" Mitchell zostaje wezwany do legendarnej szkoły Top Gun. Ma wyszkolić nowe pokolenie pilotów do niezwykle trudnej misji.",
+"overviewEn": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+"popularity": 26.3,
+"ratings": {
+"imdb": 8.2,
+"imdbVotes": 917231,
+"tmdb": 8.2
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Top Gun: Maverick",
+"titleEn": null,
+"tmdbId": 361743,
+"trailerKey": "Klc__shdj88"
 },
 "polsatboxgo:movie:36400:paid": {
 "access": "paid",
@@ -265319,6 +268619,84 @@
 "tmdbId": 744941,
 "trailerKey": "I89wdfitRbA"
 },
+"polsatboxgo:movie:744:paid": {
+"access": "paid",
+"backdropPath": "/dBgxEkWe17R0AJDAvAhpeVELQx2.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:744:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kasowy szlagier filmowy, brawurowo łączący dynamiczną akcję, romans, przebojową muzykę oraz imponujące, zapierające dech w piersiach zdjęcia powietrznych akrobacji. Miarą sukcesu filmu były nie tylko pełne kina, ale i rekordowa liczba chętnych do służby w marynarce. Szkoła lotnictwa marynarki to wylęgarnia młodych orłów. Jeden z nich to „Maverick\" Michaell (Tom Cruise), szalony i ambitny pilot, gotowy na wszystko, by być najlepszym. Pomaga mu w tym piękna instruktorka (Kelly McGillis), a lekcje z nią wkrótce przenoszą się poza klasę.",
+"overviewEn": "For Lieutenant Pete 'Maverick' Mitchell and his friend and co-pilot Nick 'Goose' Bradshaw, being accepted into an elite training school for fighter pilots is a dream come true. But a tragedy, as well as personal demons, will threaten Pete's dreams of becoming an ace pilot.",
+"popularity": 14.94,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 565900,
+"tmdb": 7.1
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Top Gun",
+"titleEn": null,
+"tmdbId": 744,
+"trailerKey": "Klc__shdj88"
+},
+"polsatboxgo:movie:744:sub": {
+"access": "sub",
+"backdropPath": "/dBgxEkWe17R0AJDAvAhpeVELQx2.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:744:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kasowy szlagier filmowy, brawurowo łączący dynamiczną akcję, romans, przebojową muzykę oraz imponujące, zapierające dech w piersiach zdjęcia powietrznych akrobacji. Miarą sukcesu filmu były nie tylko pełne kina, ale i rekordowa liczba chętnych do służby w marynarce. Szkoła lotnictwa marynarki to wylęgarnia młodych orłów. Jeden z nich to „Maverick\" Michaell (Tom Cruise), szalony i ambitny pilot, gotowy na wszystko, by być najlepszym. Pomaga mu w tym piękna instruktorka (Kelly McGillis), a lekcje z nią wkrótce przenoszą się poza klasę.",
+"overviewEn": "For Lieutenant Pete 'Maverick' Mitchell and his friend and co-pilot Nick 'Goose' Bradshaw, being accepted into an elite training school for fighter pilots is a dream come true. But a tragedy, as well as personal demons, will threaten Pete's dreams of becoming an ace pilot.",
+"popularity": 14.94,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 565900,
+"tmdb": 7.1
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Top Gun",
+"titleEn": null,
+"tmdbId": 744,
+"trailerKey": "Klc__shdj88"
+},
 "polsatboxgo:movie:74:paid": {
 "access": "paid",
 "backdropPath": "/bInicBgSHfQiWLbnRT5jxw9Grvm.jpg",
@@ -267109,6 +270487,44 @@
 "titleEn": null,
 "tmdbId": 964980,
 "trailerKey": "zySkt53-USU"
+},
+"polsatboxgo:movie:967022:free": {
+"access": "free",
+"backdropPath": "/wczgAuhmw26OwfhsmD0cMw9Oufo.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:967022:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Akcja przenosi nas do 1976 roku. Nastolatka Abigail ma swoje problemy, ale gdy zaprzyjaźnia się z sąsiadem prześladowanym przez kolegów, postanawia zemścić się na jego oprawcach. Jej obsesja staje się śmiertelnie niebezpieczna.",
+"overviewEn": "In 1976, a troubled teen befriends her bullied neighbor, seeking revenge on his tormentors, but her obsession turns deadly.",
+"popularity": 0.59,
+"ratings": {
+"imdb": 5.1,
+"imdbVotes": 439,
+"tmdb": 7.7
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Abigail",
+"titleEn": null,
+"tmdbId": 967022,
+"trailerKey": null
 },
 "polsatboxgo:movie:967847:paid": {
 "access": "paid",
@@ -272832,6 +276248,43 @@
 "tmdbId": 1017066,
 "trailerKey": null
 },
+"prime:movie:1019836:sub": {
+"access": "sub",
+"backdropPath": "/evxXVJtomJJbAXcDxF6wsCJzVDe.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1019836:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tori Tooms ma prosty plan na święta: zamknąć sklep z winylami i wyskoczyć na randkę z nowo poznanym gościem. Jednak gdy w sąsiednim lokalu budzi się do życia mechaniczny Św. Mikołaj, który zamiast prezentów rozdaje ciosy siekierą, Tori i jej znajomi będą musieli zrobić wszystko, żeby przeżyć. To będzie cicha noc... ścięta noc...",
+"overviewEn": "It's Christmas Eve and Tori just wants to get drunk and party, but when a robotic Santa Claus at a nearby toy store goes haywire and begins a rampant killing spree through her small town, she's forced into a battle for survival.",
+"popularity": 1.69,
+"ratings": {
+"imdb": 5.1,
+"imdbVotes": 7600,
+"tmdb": 5.3
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Ścięta noc",
+"titleEn": "Christmas Bloody Christmas",
+"tmdbId": 1019836,
+"trailerKey": "XTacwYIYPJQ"
+},
 "prime:movie:1024546:sub": {
 "access": "sub",
 "backdropPath": "/6YRQ8l93ZEs6x4rZojWoHIWdguK.jpg",
@@ -275579,7 +279032,7 @@
 "origin": "diff",
 "overview": "Po śmierci babci influencerka namawia swoją matkę i siostrę na wspólną podróż na Bali, aby odkryć historię swojej rodziny.",
 "overviewEn": "Three women, three generations, one island... an island to fall in love with! After the death of her Indian grandmother, influencer Jenny convinces her mother and sister to go to Bali with her. They are completely different and each of the women come to the island with their own motivation and questions. While Jenny tries to save her career, Dewi mainly wants to look for her roots and Cornelie hopes that the journey will bring her and her daughters closer together. Through the search for a family legend, not only an old love story unfolds amid the colorful Indonesian culture, but new loves unexpectedly arise.",
-"popularity": 0.8,
+"popularity": 0.73,
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 2446
@@ -275791,6 +279244,44 @@
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "prime:movie:1151265:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
+},
+"prime:movie:1151265:sub": {
+"access": "sub",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1151265:sub",
 "mediaType": "movie",
 "meta": {
 "allEpisodes": false,
@@ -282958,7 +286449,7 @@
 "origin": "diff",
 "overview": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
 "overviewEn": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
-"popularity": 0.11,
+"popularity": 0.1,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -283041,6 +286532,44 @@
 "titleEn": "Tell Me What You Feel",
 "tmdbId": 1396045,
 "trailerKey": "-gi8nuA6FRY"
+},
+"prime:movie:1397485:paid": {
+"access": "paid",
+"backdropPath": "/f1L2n701wbcjlJ80vx9acAWLRdY.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1397485:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Nastoletnia Coley jest zagubiona po śmierci matki. Spotkanie z Sonyą wzbudza w niej nowe uczucia.",
+"overviewEn": "After her mother's passing, 17-year-old Coley navigates new feelings of intimacy with Sonya in rural Oregon, where both girls must overcome their mutual uncertainties and self-doubt to embrace their connection.",
+"popularity": 8.88,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 4240,
+"tmdb": 7.5
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Girls Like Girls",
+"titleEn": null,
+"tmdbId": 1397485,
+"trailerKey": "ZC1kEknG2ro"
 },
 "prime:movie:1399750:sub": {
 "access": "sub",
@@ -283332,7 +286861,7 @@
 "ratings": {
 "imdb": 7.0,
 "imdbVotes": 1978,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -283669,7 +287198,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -283707,7 +287236,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -289353,6 +292882,74 @@
 "title": "Harry Potter and the Philosopher's Stone Yule Log",
 "titleEn": null,
 "tmdbId": 1883281,
+"trailerKey": null
+},
+"prime:movie:1884217:paid": {
+"access": "paid",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1884217:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.12,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "超凡战队",
+"titleEn": null,
+"tmdbId": 1884217,
+"trailerKey": null
+},
+"prime:movie:1884217:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1884217:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.12,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "超凡战队",
+"titleEn": null,
+"tmdbId": 1884217,
 "trailerKey": null
 },
 "prime:movie:18898:paid": {
@@ -296328,6 +299925,45 @@
 "tmdbId": 38,
 "trailerKey": "c2e-bj6qy8Y"
 },
+"prime:movie:3933:sub": {
+"access": "sub",
+"backdropPath": "/v23fWgJUEt8EMmvn19btIacxP8E.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:3933:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+14,
+16
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Scenariusz filmu powstał na podstawie XIX-wiecznej legendy, pochodzącej z jednego z krajów Europy Wschodniej. Akcja filmu skupia się na losach młodzieńca o imieniu Viktor, który razem ze swoim przyjacielem wraca z podróży, aby poślubić swoją narzeczoną Victorię. Gdy zatrzymują się w lesie, Victor znajduje patyk (który tak naprawdę jest skostniałym palcem) na który dla zabawy nakłada obrączkę, po czym wypowiada słowa przysięgi małżeńskiej. Okazuje się jednak, że to palec i na dodatek należący do zamordowanej dziewczyny... Victor decyduje się zawędrować do świata zmarłych, aby ją odnaleźć i poślubić (gdyż dziewczyna uważa się za jego prawowitą małżonkę). W tym czasie jego przyszła żona, Victoria, zastanawia się gdzie jest jej ukochany...",
+"overviewEn": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
+"popularity": 13.61,
+"ratings": {
+"imdb": 7.4,
+"imdbVotes": 337429,
+"tmdb": 7.6
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Gnijąca panna młoda",
+"titleEn": "Corpse Bride",
+"tmdbId": 3933,
+"trailerKey": "BgwJEpmPKk8"
+},
 "prime:movie:394830:paid": {
 "access": "paid",
 "backdropPath": "/d2gkyhPQjqDy8lxTbW8AYq75UOM.jpg",
@@ -301386,6 +305022,82 @@
 "tmdbId": 5375,
 "trailerKey": "dv9ce8cJVfg"
 },
+"prime:movie:548762:paid": {
+"access": "paid",
+"backdropPath": "/56EPAmrflwjPA3LnoSlmeVs9Eff.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:548762:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Neurotyczny nauczyciel, który nie potrafi być szczęśliwy, cofa się do czasów dzieciństwa, aby skonfrontować się z bolesną przeszłością i uwolnić swoje emocje.",
+"overviewEn": "Fear, anger, sadness, joy, disgust, envy, shame. Adaś Miauczyński goes back to his childhood days when, like most of us, he used to find it problematic to name the emotions that accompanied him. To improve the quality of his adult life, he decides to return to that time – which proves not so carefree after all – to learn how to experience the seven basic emotions. This extremely unpredictable journey into the past features an abundance of hilarious, even comical, situations but is also filled with lots of touching moments and food for thought.",
+"popularity": 0.69,
+"ratings": {
+"imdb": 6.4,
+"imdbVotes": 1762,
+"tmdb": 6.5
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "7 uczuć",
+"titleEn": "7 Emotions",
+"tmdbId": 548762,
+"trailerKey": "z0G7UHnIQXA"
+},
+"prime:movie:548762:sub": {
+"access": "sub",
+"backdropPath": "/56EPAmrflwjPA3LnoSlmeVs9Eff.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:548762:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Neurotyczny nauczyciel, który nie potrafi być szczęśliwy, cofa się do czasów dzieciństwa, aby skonfrontować się z bolesną przeszłością i uwolnić swoje emocje.",
+"overviewEn": "Fear, anger, sadness, joy, disgust, envy, shame. Adaś Miauczyński goes back to his childhood days when, like most of us, he used to find it problematic to name the emotions that accompanied him. To improve the quality of his adult life, he decides to return to that time – which proves not so carefree after all – to learn how to experience the seven basic emotions. This extremely unpredictable journey into the past features an abundance of hilarious, even comical, situations but is also filled with lots of touching moments and food for thought.",
+"popularity": 0.69,
+"ratings": {
+"imdb": 6.4,
+"imdbVotes": 1762,
+"tmdb": 6.5
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "7 uczuć",
+"titleEn": "7 Emotions",
+"tmdbId": 548762,
+"trailerKey": "z0G7UHnIQXA"
+},
 "prime:movie:550017:sub": {
 "access": "sub",
 "backdropPath": "/ni4ejIhMkBvdUNA5i1Eo2qYOuMO.jpg",
@@ -302935,6 +306647,44 @@
 "tmdbId": 588816,
 "trailerKey": null
 },
+"prime:movie:5915:sub": {
+"access": "sub",
+"backdropPath": "/87tmTU1NSR5EUGTKsF5rhLwZtZc.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:5915:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1992 roku po ukończeniu Uniwersytetu Emory wybitny uczeń i sportowiec Christopher McCandless decyduje się zerwać z dotychczasowym, nudnym życiem. Rozdaje swoje rzeczy, przekazuje swoje oszczędności (24000$) na cele charytatywne i rusza autostopem na Alaskę, aby żyć w dzikiej głuszy. Spotyka go wiele przygód, które na zawsze ukształtują jego życie.",
+"overviewEn": "After graduating from Emory University in 1992, top student and athlete Christopher McCandless abandons his possessions, gives his entire $24,000 savings account to charity, and hitchhikes to Alaska to live in the wilderness.",
+"popularity": 9.4,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 702816,
+"tmdb": 7.8
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Wszystko za życie",
+"titleEn": "Into the Wild",
+"tmdbId": 5915,
+"trailerKey": "XZG1FzyB8DI"
+},
 "prime:movie:592863:sub": {
 "access": "sub",
 "backdropPath": "/gTtr2ovxRwHyOI3XrX6h6cgG7MD.jpg",
@@ -303800,7 +307550,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68383,
-"tmdb": 6.5
+"tmdb": 6.4
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -307359,6 +311109,45 @@
 "titleEn": "MacGyver: Lost Treasure of Atlantis",
 "tmdbId": 81895,
 "trailerKey": null
+},
+"prime:movie:8204:paid": {
+"access": "paid",
+"backdropPath": "/cVfaHnjOOS5qX8z10qnBsslq2Oi.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:8204:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12,
+14
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Gdy rodzina Grace'ów wprowadza się do starego domu na prowincji, natychmiast zaczynają się dziać dziwne rzeczy. Trójka rodzeństwa postanawia wyjaśnić wszystkie tajemnicze wypadki i podejrzane zniknięcia.",
+"overviewEn": "Upon moving into the run-down Spiderwick Estate with their mother, twin brothers Jared and Simon Grace, along with their sister Mallory, find themselves pulled into an alternate world full of faeries and other creatures.",
+"popularity": 6.31,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 111073,
+"tmdb": 6.7
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Kroniki Spiderwick",
+"titleEn": "The Spiderwick Chronicles",
+"tmdbId": 8204,
+"trailerKey": "_yTZ8E3vbsE"
 },
 "prime:movie:825309:sub": {
 "access": "sub",
@@ -327693,7 +331482,7 @@
 "origin": "diff",
 "overview": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
 "overviewEn": "The tragic story of a newspaper man driven to his end, a prosecutorial witch-hunt, a brutal FBI raid, and a miscarriage of justice that could be a dark omen of things to come.",
-"popularity": 0.11,
+"popularity": 0.1,
 "ratings": null,
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -327996,7 +331785,7 @@
 "ratings": {
 "imdb": 7.0,
 "imdbVotes": 1978,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -328266,7 +332055,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -328304,7 +332093,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -332349,6 +336138,45 @@
 "tmdbId": 38,
 "trailerKey": "c2e-bj6qy8Y"
 },
+"rakuten:movie:3933:sub": {
+"access": "sub",
+"backdropPath": "/v23fWgJUEt8EMmvn19btIacxP8E.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:3933:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+14,
+16
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Scenariusz filmu powstał na podstawie XIX-wiecznej legendy, pochodzącej z jednego z krajów Europy Wschodniej. Akcja filmu skupia się na losach młodzieńca o imieniu Viktor, który razem ze swoim przyjacielem wraca z podróży, aby poślubić swoją narzeczoną Victorię. Gdy zatrzymują się w lesie, Victor znajduje patyk (który tak naprawdę jest skostniałym palcem) na który dla zabawy nakłada obrączkę, po czym wypowiada słowa przysięgi małżeńskiej. Okazuje się jednak, że to palec i na dodatek należący do zamordowanej dziewczyny... Victor decyduje się zawędrować do świata zmarłych, aby ją odnaleźć i poślubić (gdyż dziewczyna uważa się za jego prawowitą małżonkę). W tym czasie jego przyszła żona, Victoria, zastanawia się gdzie jest jej ukochany...",
+"overviewEn": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
+"popularity": 13.61,
+"ratings": {
+"imdb": 7.4,
+"imdbVotes": 337429,
+"tmdb": 7.6
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Gnijąca panna młoda",
+"titleEn": "Corpse Bride",
+"tmdbId": 3933,
+"trailerKey": "BgwJEpmPKk8"
+},
 "rakuten:movie:399019:sub": {
 "access": "sub",
 "backdropPath": "/hYmLuWTvNf6RypCYgz1qOvLLAGg.jpg",
@@ -334541,6 +338369,44 @@
 "tmdbId": 587807,
 "trailerKey": "kP9TfCWaQT4"
 },
+"rakuten:movie:5915:sub": {
+"access": "sub",
+"backdropPath": "/87tmTU1NSR5EUGTKsF5rhLwZtZc.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:5915:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1992 roku po ukończeniu Uniwersytetu Emory wybitny uczeń i sportowiec Christopher McCandless decyduje się zerwać z dotychczasowym, nudnym życiem. Rozdaje swoje rzeczy, przekazuje swoje oszczędności (24000$) na cele charytatywne i rusza autostopem na Alaskę, aby żyć w dzikiej głuszy. Spotyka go wiele przygód, które na zawsze ukształtują jego życie.",
+"overviewEn": "After graduating from Emory University in 1992, top student and athlete Christopher McCandless abandons his possessions, gives his entire $24,000 savings account to charity, and hitchhikes to Alaska to live in the wilderness.",
+"popularity": 9.4,
+"ratings": {
+"imdb": 8.0,
+"imdbVotes": 702816,
+"tmdb": 7.8
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Wszystko za życie",
+"titleEn": "Into the Wild",
+"tmdbId": 5915,
+"trailerKey": "XZG1FzyB8DI"
+},
 "rakuten:movie:592695:paid": {
 "access": "paid",
 "backdropPath": "/y0LhmaMYpFkIfrUlOpJYTVMH2eA.jpg",
@@ -335145,7 +339011,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68383,
-"tmdb": 6.5
+"tmdb": 6.4
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -337686,6 +341552,43 @@
 "tmdbId": 986843,
 "trailerKey": "OP0hloUyhEg"
 },
+"rakuten:movie:995:paid": {
+"access": "paid",
+"backdropPath": "/7SYNEG50fKODsTP6h9phYM3BueV.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:995:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Akcja westernu rozgrywa się w 1885 roku. W dyliżansie zdążającym do Nowego Meksyku jedzie kilku podróżnych. Dołącza do nich ścigany przez prawo Ringo Kid, szukający na bandytach odwetu za śmierć rodziny. Droga staje się coraz bardziej niebezpieczna. Pewnego dnia atakują ich Indianie. W obliczu niebezpieczeństwa każdy z pasażerów odkrywa swą prawdziwą twarz.",
+"overviewEn": "A group of people traveling on a stagecoach find their journey complicated by the threat of Geronimo, and learn something about each other in the process.",
+"popularity": 3.91,
+"ratings": {
+"imdb": 7.8,
+"imdbVotes": 60233,
+"tmdb": 7.6
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Dyliżans",
+"titleEn": "Stagecoach",
+"tmdbId": 995,
+"trailerKey": "OE-VWDsdkwM"
+},
 "rakuten:movie:995:sub": {
 "access": "sub",
 "backdropPath": "/7SYNEG50fKODsTP6h9phYM3BueV.jpg",
@@ -337709,7 +341612,7 @@
 "origin": "diff",
 "overview": "Akcja westernu rozgrywa się w 1885 roku. W dyliżansie zdążającym do Nowego Meksyku jedzie kilku podróżnych. Dołącza do nich ścigany przez prawo Ringo Kid, szukający na bandytach odwetu za śmierć rodziny. Droga staje się coraz bardziej niebezpieczna. Pewnego dnia atakują ich Indianie. W obliczu niebezpieczeństwa każdy z pasażerów odkrywa swą prawdziwą twarz.",
 "overviewEn": "A group of people traveling on a stagecoach find their journey complicated by the threat of Geronimo, and learn something about each other in the process.",
-"popularity": 4.65,
+"popularity": 3.91,
 "ratings": {
 "imdb": 7.8,
 "imdbVotes": 60233,
@@ -338830,7 +342733,7 @@
 "skyshowtime:movie:1245859:sub": {
 "access": "sub",
 "backdropPath": "/9ZzJxEg9zyyGIZx3eplHojYsZ5k.jpg",
-"confirmedAt": "2026-12-19T10:44:09Z",
+"confirmedAt": "2026-12-19T19:05:51Z",
 "date": "2026-12-18",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -342132,7 +346035,7 @@
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 68383,
-"tmdb": 6.5
+"tmdb": 6.4
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -346075,41 +349978,6 @@
 "allEpisodes": false,
 "episodeFrom": 25,
 "episodeTo": 25,
-"genres": [
-16,
-10762,
-10751
-],
-"kind": "series",
-"season": 3,
-"withAds": false
-},
-"origin": "schedule",
-"overview": null,
-"overviewEn": null,
-"popularity": 12.15,
-"ratings": null,
-"serviceKey": "skyshowtime",
-"source": "tmdb",
-"status": "live",
-"title": "Rubble & Crew",
-"titleEn": null,
-"tmdbId": 286277,
-"trailerKey": null
-},
-"skyshowtime:tv:286277:s3e26:sub": {
-"access": "sub",
-"backdropPath": "/bU61zseAE4I4S9uu4cUHFa1kP1H.jpg",
-"confirmedAt": "2026-12-18T11:15:58Z",
-"date": "2026-12-18",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "skyshowtime:tv:286277:s3e26:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 26,
-"episodeTo": 26,
 "genres": [
 16,
 10762,
@@ -350714,7 +354582,7 @@
 "origin": "diff",
 "overview": "Po śmierci babci influencerka namawia swoją matkę i siostrę na wspólną podróż na Bali, aby odkryć historię swojej rodziny.",
 "overviewEn": "Three women, three generations, one island... an island to fall in love with! After the death of her Indian grandmother, influencer Jenny convinces her mother and sister to go to Bali with her. They are completely different and each of the women come to the island with their own motivation and questions. While Jenny tries to save her career, Dewi mainly wants to look for her roots and Cornelie hopes that the journey will bring her and her daughters closer together. Through the search for a family legend, not only an old love story unfolds amid the colorful Indonesian culture, but new loves unexpectedly arise.",
-"popularity": 0.8,
+"popularity": 0.73,
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 2446
@@ -350751,7 +354619,7 @@
 "origin": "diff",
 "overview": "Po śmierci babci influencerka namawia swoją matkę i siostrę na wspólną podróż na Bali, aby odkryć historię swojej rodziny.",
 "overviewEn": "Three women, three generations, one island... an island to fall in love with! After the death of her Indian grandmother, influencer Jenny convinces her mother and sister to go to Bali with her. They are completely different and each of the women come to the island with their own motivation and questions. While Jenny tries to save her career, Dewi mainly wants to look for her roots and Cornelie hopes that the journey will bring her and her daughters closer together. Through the search for a family legend, not only an old love story unfolds amid the colorful Indonesian culture, but new loves unexpectedly arise.",
-"popularity": 0.8,
+"popularity": 0.73,
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 2446
@@ -350788,7 +354656,7 @@
 "origin": "diff",
 "overview": "Po śmierci babci influencerka namawia swoją matkę i siostrę na wspólną podróż na Bali, aby odkryć historię swojej rodziny.",
 "overviewEn": "Three women, three generations, one island... an island to fall in love with! After the death of her Indian grandmother, influencer Jenny convinces her mother and sister to go to Bali with her. They are completely different and each of the women come to the island with their own motivation and questions. While Jenny tries to save her career, Dewi mainly wants to look for her roots and Cornelie hopes that the journey will bring her and her daughters closer together. Through the search for a family legend, not only an old love story unfolds amid the colorful Indonesian culture, but new loves unexpectedly arise.",
-"popularity": 0.8,
+"popularity": 0.73,
 "ratings": {
 "imdb": 6.0,
 "imdbVotes": 2446
@@ -350952,6 +354820,82 @@
 "titleEn": "Mighty Aphrodite",
 "tmdbId": 11448,
 "trailerKey": "6hsIc9reo7k"
+},
+"tvpvod:movie:1151265:paid": {
+"access": "paid",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1151265:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
+},
+"tvpvod:movie:1151265:sub": {
+"access": "sub",
+"backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1151265:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+12,
+14
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"overviewEn": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+"popularity": 4.03,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 118
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Luna i rozgadana świnka",
+"titleEn": "Cloud Girl",
+"tmdbId": 1151265,
+"trailerKey": "UdLKENyhjKM"
 },
 "tvpvod:movie:1152794:free": {
 "access": "free",
@@ -355963,7 +359907,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -356001,7 +359945,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 7501,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -356083,6 +360027,80 @@
 "titleEn": "The Passenger Andrzej Munk",
 "tmdbId": 1451581,
 "trailerKey": null
+},
+"tvpvod:movie:1452110:paid": {
+"access": "paid",
+"backdropPath": "/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1452110:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Oparta na prawdziwych wydarzeniach historia policjanta z wydziału narkotykowego, który musi stoczyć najtrudniejszą walkę swojego życia, gdy jego nastoletnia córka uzależnia się od heroiny.",
+"overviewEn": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+"popularity": 1.8,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 1012
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Czysta gra",
+"titleEn": "Clean Hands",
+"tmdbId": 1452110,
+"trailerKey": "p0izMCPGdGE"
+},
+"tvpvod:movie:1452110:sub": {
+"access": "sub",
+"backdropPath": "/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1452110:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Oparta na prawdziwych wydarzeniach historia policjanta z wydziału narkotykowego, który musi stoczyć najtrudniejszą walkę swojego życia, gdy jego nastoletnia córka uzależnia się od heroiny.",
+"overviewEn": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond.",
+"popularity": 1.8,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 1012
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Czysta gra",
+"titleEn": "Clean Hands",
+"tmdbId": 1452110,
+"trailerKey": "p0izMCPGdGE"
 },
 "tvpvod:movie:14536:free": {
 "access": "free",
@@ -360668,6 +364686,45 @@
 "title": "Arktyczna Przygoda",
 "titleEn": "Midnight Sun",
 "tmdbId": 287935,
+"trailerKey": null
+},
+"tvpvod:movie:2894:free": {
+"access": "free",
+"backdropPath": "/A9O9Hi45tlIefkwN4MWs4BexQNi.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:2894:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+36,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Francja, XVIII wiek. Popierająca monarchię szkocka arystokratka Grace Elliott (Lucy Russell) podczas rewolucji przebywa w Paryżu. Utrzymuje przyjacielskie stosunki z księciem Ludwikiem Filipem Orleańskim (Jean-Claude Dreyfus), swoim dawnym kochankiem, który marzy o koronie królewskiej. W przeciwieństwie do Grace jest zagorzałym rewolucjonistą. Ich przyjaźń w obliczu burzy dziejowej zostaje wystawiona na próbę. Kiedy pałac Tuileries zostaje zdobyty szturmem, a Ludwik XVI aresztowany i osadzony w więzieniu, przerażona Grace udaje się do swojej rezydencji w Meudon. Wkrótce jednak wraca do stolicy. Mimo jej protestów Filip głosuje wraz z innymi za egzekucją króla Ludwika XVI. Grace odbiera to jako zdradę. Kiedy chce opuścić Francję, przekonuje się, że nie może liczyć na łaskę rewolucyjnych przywódców",
+"overviewEn": "Grace Dalrymple Elliot is a British aristocrat trapped in Paris during the French Revolution. Determined to maintain her stiff upper lip and pampered life despite the upheaval, Grace continues her friendship with the Duke of Orléans while risking her life and liberty to protect a fugitive.",
+"popularity": 0.83,
+"ratings": {
+"imdb": 6.8,
+"imdbVotes": 3001,
+"tmdb": 6.5
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Angielka i książę",
+"titleEn": "The Lady and the Duke",
+"tmdbId": 2894,
 "trailerKey": null
 },
 "tvpvod:movie:291276:free": {
@@ -375808,150 +379865,6 @@
 "tmdbId": 245841,
 "trailerKey": null
 },
-"tvpvod:tv:245841:s4e72:free": {
-"access": "free",
-"backdropPath": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
-"confirmedAt": "2026-12-16T01:06:38Z",
-"date": "2026-12-16",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "tvpvod:tv:245841:s4e72:free",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 72,
-"episodeTo": 72,
-"genres": [
-18
-],
-"kind": "series",
-"season": 4,
-"withAds": true
-},
-"origin": "schedule",
-"overview": "Serial opowiada historie Hancer (w tej roli Talya Celebi), która wychodzi za mąż za Cihana (Cenay Turksever), by zdobyć pieniądze na leczenie chorego brata, Cemila. Po ślubie trafia do bardzo tajemniczej rezydencji rodziny Develioglu. Niepodzielnie rządzi tam matka jej męża, obdarzona żelazną wolą i charakterem Mukadder (Betigul Ceylan). Jest też była już żona Cihana, Beyza, która nie może się pogodzić z rozwodem. Hacer i Cemil nie mają rodziców. Dziewczyna wiele już w życiu przeszła. Teraz zrobi wszystko, by uratować brata, który jest jej jedyną rodziną.",
-"overviewEn": "The continuation of the lineage of a deep-rooted family depends on Cihan Develioğlu's unborn son, but Cihan cannot have a child due to his wife. Mukadder plays a cruel game for her son Cihan to have a son. Mukadder goes to Cihan's wife, Beyza, with a dangerous proposal and asks her to divorce her son. Named after her sharp looks, Hançer faces an offer that will turn her life upside down. Mukadder, who takes advantage of the fact that Hançer is poor and has a family that will not cause trouble, offers her the opportunity to marry her son and give birth to a male child. Hançer, who dreams of finding the love of her life and having a happy marriage, first rejects this offer. However, she is forced to accept the offer when she learns that her brother has a deadly illness. Cihan and Hançer, who have entered an irreversible path, will no longer be the same. Will these two young people, drawn into a big game and lost in a dark maze, fall under the spell of love contrary to the planned games?",
-"popularity": 12.62,
-"ratings": {
-"imdb": 4.0,
-"imdbVotes": 268
-},
-"serviceKey": "tvpvod",
-"source": "tmdb",
-"status": "live",
-"title": "Panna młoda",
-"titleEn": "The Bride",
-"tmdbId": 245841,
-"trailerKey": null
-},
-"tvpvod:tv:245841:s4e73:free": {
-"access": "free",
-"backdropPath": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
-"confirmedAt": "2026-12-17T11:38:45Z",
-"date": "2026-12-17",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "tvpvod:tv:245841:s4e73:free",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 73,
-"episodeTo": 73,
-"genres": [
-18
-],
-"kind": "series",
-"season": 4,
-"withAds": true
-},
-"origin": "schedule",
-"overview": "Serial opowiada historie Hancer (w tej roli Talya Celebi), która wychodzi za mąż za Cihana (Cenay Turksever), by zdobyć pieniądze na leczenie chorego brata, Cemila. Po ślubie trafia do bardzo tajemniczej rezydencji rodziny Develioglu. Niepodzielnie rządzi tam matka jej męża, obdarzona żelazną wolą i charakterem Mukadder (Betigul Ceylan). Jest też była już żona Cihana, Beyza, która nie może się pogodzić z rozwodem. Hacer i Cemil nie mają rodziców. Dziewczyna wiele już w życiu przeszła. Teraz zrobi wszystko, by uratować brata, który jest jej jedyną rodziną.",
-"overviewEn": "The continuation of the lineage of a deep-rooted family depends on Cihan Develioğlu's unborn son, but Cihan cannot have a child due to his wife. Mukadder plays a cruel game for her son Cihan to have a son. Mukadder goes to Cihan's wife, Beyza, with a dangerous proposal and asks her to divorce her son. Named after her sharp looks, Hançer faces an offer that will turn her life upside down. Mukadder, who takes advantage of the fact that Hançer is poor and has a family that will not cause trouble, offers her the opportunity to marry her son and give birth to a male child. Hançer, who dreams of finding the love of her life and having a happy marriage, first rejects this offer. However, she is forced to accept the offer when she learns that her brother has a deadly illness. Cihan and Hançer, who have entered an irreversible path, will no longer be the same. Will these two young people, drawn into a big game and lost in a dark maze, fall under the spell of love contrary to the planned games?",
-"popularity": 12.62,
-"ratings": {
-"imdb": 4.0,
-"imdbVotes": 268
-},
-"serviceKey": "tvpvod",
-"source": "tmdb",
-"status": "live",
-"title": "Panna młoda",
-"titleEn": "The Bride",
-"tmdbId": 245841,
-"trailerKey": null
-},
-"tvpvod:tv:245841:s4e74:free": {
-"access": "free",
-"backdropPath": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
-"confirmedAt": "2026-12-18T11:15:58Z",
-"date": "2026-12-18",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "tvpvod:tv:245841:s4e74:free",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 74,
-"episodeTo": 74,
-"genres": [
-18
-],
-"kind": "series",
-"season": 4,
-"withAds": true
-},
-"origin": "schedule",
-"overview": "Serial opowiada historie Hancer (w tej roli Talya Celebi), która wychodzi za mąż za Cihana (Cenay Turksever), by zdobyć pieniądze na leczenie chorego brata, Cemila. Po ślubie trafia do bardzo tajemniczej rezydencji rodziny Develioglu. Niepodzielnie rządzi tam matka jej męża, obdarzona żelazną wolą i charakterem Mukadder (Betigul Ceylan). Jest też była już żona Cihana, Beyza, która nie może się pogodzić z rozwodem. Hacer i Cemil nie mają rodziców. Dziewczyna wiele już w życiu przeszła. Teraz zrobi wszystko, by uratować brata, który jest jej jedyną rodziną.",
-"overviewEn": "The continuation of the lineage of a deep-rooted family depends on Cihan Develioğlu's unborn son, but Cihan cannot have a child due to his wife. Mukadder plays a cruel game for her son Cihan to have a son. Mukadder goes to Cihan's wife, Beyza, with a dangerous proposal and asks her to divorce her son. Named after her sharp looks, Hançer faces an offer that will turn her life upside down. Mukadder, who takes advantage of the fact that Hançer is poor and has a family that will not cause trouble, offers her the opportunity to marry her son and give birth to a male child. Hançer, who dreams of finding the love of her life and having a happy marriage, first rejects this offer. However, she is forced to accept the offer when she learns that her brother has a deadly illness. Cihan and Hançer, who have entered an irreversible path, will no longer be the same. Will these two young people, drawn into a big game and lost in a dark maze, fall under the spell of love contrary to the planned games?",
-"popularity": 12.62,
-"ratings": {
-"imdb": 4.0,
-"imdbVotes": 268
-},
-"serviceKey": "tvpvod",
-"source": "tmdb",
-"status": "live",
-"title": "Panna młoda",
-"titleEn": "The Bride",
-"tmdbId": 245841,
-"trailerKey": null
-},
-"tvpvod:tv:245841:s4e75:free": {
-"access": "free",
-"backdropPath": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
-"confirmedAt": "2026-12-19T10:44:09Z",
-"date": "2026-12-19",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "tvpvod:tv:245841:s4e75:free",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 75,
-"episodeTo": 75,
-"genres": [
-18
-],
-"kind": "series",
-"season": 4,
-"withAds": true
-},
-"origin": "schedule",
-"overview": "Serial opowiada historie Hancer (w tej roli Talya Celebi), która wychodzi za mąż za Cihana (Cenay Turksever), by zdobyć pieniądze na leczenie chorego brata, Cemila. Po ślubie trafia do bardzo tajemniczej rezydencji rodziny Develioglu. Niepodzielnie rządzi tam matka jej męża, obdarzona żelazną wolą i charakterem Mukadder (Betigul Ceylan). Jest też była już żona Cihana, Beyza, która nie może się pogodzić z rozwodem. Hacer i Cemil nie mają rodziców. Dziewczyna wiele już w życiu przeszła. Teraz zrobi wszystko, by uratować brata, który jest jej jedyną rodziną.",
-"overviewEn": "The continuation of the lineage of a deep-rooted family depends on Cihan Develioğlu's unborn son, but Cihan cannot have a child due to his wife. Mukadder plays a cruel game for her son Cihan to have a son. Mukadder goes to Cihan's wife, Beyza, with a dangerous proposal and asks her to divorce her son. Named after her sharp looks, Hançer faces an offer that will turn her life upside down. Mukadder, who takes advantage of the fact that Hançer is poor and has a family that will not cause trouble, offers her the opportunity to marry her son and give birth to a male child. Hançer, who dreams of finding the love of her life and having a happy marriage, first rejects this offer. However, she is forced to accept the offer when she learns that her brother has a deadly illness. Cihan and Hançer, who have entered an irreversible path, will no longer be the same. Will these two young people, drawn into a big game and lost in a dark maze, fall under the spell of love contrary to the planned games?",
-"popularity": 12.62,
-"ratings": {
-"imdb": 4.0,
-"imdbVotes": 268
-},
-"serviceKey": "tvpvod",
-"source": "tmdb",
-"status": "live",
-"title": "Panna młoda",
-"titleEn": "The Bride",
-"tmdbId": 245841,
-"trailerKey": null
-},
 "tvpvod:tv:246770:sub": {
 "access": "sub",
 "backdropPath": "/k8UDlV7UBb9Irrpr5wibh7UXxRT.jpg",
@@ -376638,6 +380551,42 @@
 "titleEn": null,
 "tmdbId": 286255,
 "trailerKey": "aUP6dAyyGVM"
+},
+"tvpvod:tv:286494:sub": {
+"access": "sub",
+"backdropPath": "/7CCvvL5aDjXdetKunIR0BtL9khx.jpg",
+"confirmedAt": "2026-12-19T19:05:51Z",
+"date": "2026-12-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:tv:286494:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+80
+],
+"kind": "series",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Newly appointed court assessor Paul von Fock, heir to Sagadi Manor, navigates a web of murders, missing fortunes, and identity puzzles with the aid of the mysterious Maria von Nottbeck, whom he helps unmask in a shocking finale.",
+"overviewEn": "Newly appointed court assessor Paul von Fock, heir to Sagadi Manor, navigates a web of murders, missing fortunes, and identity puzzles with the aid of the mysterious Maria von Nottbeck, whom he helps unmask in a shocking finale.",
+"popularity": 2.77,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 257
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Von Fock",
+"titleEn": null,
+"tmdbId": 286494,
+"trailerKey": null
 },
 "tvpvod:tv:286822:sub": {
 "access": "sub",
