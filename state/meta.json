@@ -3019,8 +3019,28 @@
 "trailerKey": null
 }
 },
+"movie:1060500": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/5H7ihuvpJiBMCIQgGX0zToeFygd.jpg",
+"genres": [
+10770,
+35,
+10749
+],
+"imdbId": "tt24246004",
+"kind": "movie",
+"overview": "Katya jest znakomita w wymyślaniu nowych urządzeń i przedmiotów. Jej najnowsze dzieło to genialna lampa do hybrydowego manicure, którą chce zaprezentować na Beauty Expo. Z pomocą przychodzi jej Ryan  - młody specjalista od marketingu, który stara się o wymarzoną pracę w Londynie. Jeśli zapewni kobiecie sukces, będzie miał kartę przetargową do rozmów z przyszłym pracodawcą. Mężczyzna ma mnóstwo pomysłów, które nie przekonują jednak Katyi. Mimo to para coraz lepiej się dogaduje. Wszystko się zmienia, gdy do życia wynalazczyni wkracza potencjalny inwestor - przystojny Paul.",
+"overviewEn": "Quirky inventor Katya partners with charismatic and confident marketing consultant Ryan to help her sell her personal manicure device, Phenomenails, at the upcoming Beauty Expo. But their wildly differing methods and Katya’s meddling-but-loving mom, Mila, just might sabotage this business opportunity and the budding romance between Katya and Ryan.",
+"popularity": 1.02,
+"title": "Miłość i manicure",
+"titleEn": "The Perfect Man(icure)",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "movie:1061474": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
 "genres": [
@@ -3098,7 +3118,7 @@
 }
 },
 "movie:1062722": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
 "genres": [
@@ -3725,7 +3745,7 @@
 }
 },
 "movie:1083381": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
 "genres": [
@@ -4097,7 +4117,7 @@
 }
 },
 "movie:1088548": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/vkaujALtN1SZGr4M54selGTImVY.jpg",
 "genres": [
@@ -4189,6 +4209,25 @@
 "trailerKey": "GlTFp8Jwn4U"
 }
 },
+"movie:1092329": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/qJlbMCpBZTvS5QZ7z2bFCYyRjSB.jpg",
+"genres": [
+10751,
+18
+],
+"imdbId": "tt13848804",
+"kind": "movie",
+"overview": "To muzyczna przygoda, która łączy klasyczne bożonarodzeniowe melodie z humorem, wiarą i piosenkami pop, tworząc opowieść o najwspanialszej historii, jaką kiedykolwiek opowiedziano, historii Maryi i Józefa oraz narodzinach Jezusa.",
+"overviewEn": "A young woman carrying an unimaginable responsibility. A young man torn between love and honor. A jealous king who will stop at nothing to keep his crown.",
+"popularity": 3.15,
+"title": "Podróż do Betlejem",
+"titleEn": "Journey to Bethlehem",
+"tmdbRating": 7.7,
+"trailerKey": "EFXcEWalXBI"
+}
+},
 "movie:1092506": {
 "at": "2026-12-06T14:22:39.534200+00:00",
 "meta": {
@@ -4209,7 +4248,7 @@
 }
 },
 "movie:1092934": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
 "genres": [
@@ -5441,6 +5480,25 @@
 "trailerKey": "8l3vQ7cyqeY"
 }
 },
+"movie:11230": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/oxQJT3CCwxRRDgnPUZvT6xmts61.jpg",
+"genres": [
+28,
+35
+],
+"imdbId": "tt0080179",
+"kind": "movie",
+"overview": "Jeden z najsłynniejszych filmów walki w historii gatunku. Film opowiada historię krnąbrnego chłopaka, który oddany na naukę do surowego, acz nie wylewającego za kołnierz mistrza ucieka od niego i zostaje pobity przez zawodowego mordercę. Skruszony wraca do swojego nauczyciela, który udowadnia mu, że stan upojenia alkoholowego może być doskonałą strategią. Film, którego reżyserii podjął się Yuen Woo-Ping, późniejszy autor choreografii walk w \"Matriksie\" uczynił Jackie Chana jednym z najpopularniejszych 'kopiących' aktorów na świecie.",
+"overviewEn": "After getting into trouble, a mischievous young man is sent to train under a brutal, but slovenly old beggar, who teaches him the secret of the Drunken Fist.",
+"popularity": 5.51,
+"title": "Pijany mistrz",
+"titleEn": "Drunken Master",
+"tmdbRating": 7.4,
+"trailerKey": "krvm6ikt6v4"
+}
+},
 "movie:1123113": {
 "at": "2026-12-04T05:55:24.114685+00:00",
 "meta": {
@@ -5516,7 +5574,7 @@
 }
 },
 "movie:1124142": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
 "genres": [
@@ -6337,7 +6395,7 @@
 }
 },
 "movie:1140521": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg",
 "genres": [
@@ -7870,6 +7928,27 @@
 "trailerKey": "VTyhzw0jPJY"
 }
 },
+"movie:118": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg",
+"genres": [
+12,
+35,
+10751,
+14
+],
+"imdbId": "tt0367594",
+"kind": "movie",
+"overview": "Większość kolacji w domu Bucketów to cienki kapuśniak, którym mały Charlie z radością dzieli się ze swoją matką, ojcem i wszystkimi dziadkami. Ich dom jest mały, pochylony i niezbyt ładny, lecz z całą pewnością nie brakuje w nim miłości. Każdego wieczora, ostatnią rzeczą, jaką Charlie widzi przez swoje okno, jest wielka fabryka. Zasypia marząc o tym, co może być w środku. Od niemal piętnastu lat nikt nie widział, by z fabryki wychodził chociaż jeden robotnik, nikt też nie widział samego Willy'ego Wonka, choć - w tajemniczy sposób - fabryka nadal produkowała olbrzymie ilości czekolady, którą wysyłano do sklepów na całym świecie. Pewnego dnia Willy Wonka ogłosił ważną wiadomość. Otworzy bramy swojej fabryki i wyjawi \"wszelkie swe tajemnice i czary\" pięciu szczęśliwym dzieciom, które znajdą złote kupony, ukryte w opakowaniach pięciu losowo wybranych batoników czekoladowych Wonka.",
+"overviewEn": "A young boy wins a tour through the most magnificent chocolate factory in the world, led by the world's most unusual candy maker.",
+"popularity": 17.37,
+"title": "Charlie i fabryka czekolady",
+"titleEn": "Charlie and the Chocolate Factory",
+"tmdbRating": 7.0,
+"trailerKey": "mitOwvo5O60"
+}
+},
 "movie:1180262": {
 "at": "2026-12-17T19:42:57.089006+00:00",
 "meta": {
@@ -8143,7 +8222,7 @@
 }
 },
 "movie:1185806": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
 "genres": [
@@ -9258,7 +9337,7 @@
 }
 },
 "movie:1217505": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/7ww4Zc6XirdNJnj1nMsWq9ycxuz.jpg",
 "genres": [
@@ -9531,7 +9610,7 @@
 }
 },
 "movie:1226699": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/opubkXrPWbXKXIv8hBsiamTmKoM.jpg",
 "genres": [
@@ -9610,7 +9689,7 @@
 }
 },
 "movie:1227877": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/2fuXHiUrCMp100jC6e4k2H222Jn.jpg",
 "genres": [
@@ -10262,7 +10341,7 @@
 }
 },
 "movie:1242265": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/edQ6H75xr7yrtgDY8YBAtDY2mhg.jpg",
 "genres": [
@@ -10565,7 +10644,7 @@
 }
 },
 "movie:1245859": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/9ZzJxEg9zyyGIZx3eplHojYsZ5k.jpg",
 "genres": [
@@ -11220,7 +11299,7 @@
 }
 },
 "movie:1263337": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
 "genres": [
@@ -11609,7 +11688,7 @@
 }
 },
 "movie:1273221": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
 "genres": [
@@ -11706,7 +11785,7 @@
 }
 },
 "movie:1275779": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
 "genres": [
@@ -12009,7 +12088,7 @@
 }
 },
 "movie:1284046": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
 "genres": [
@@ -12049,7 +12128,7 @@
 }
 },
 "movie:1284186": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/12kgv64tdeBHGCtTsZAb7nNaJX5.jpg",
 "genres": [
@@ -12064,7 +12143,7 @@
 "popularity": 6.55,
 "title": "Bogaci i martwi",
 "titleEn": "Sacrifice",
-"tmdbRating": 5.4,
+"tmdbRating": 5.5,
 "trailerKey": "u5qW1gMMSVI"
 }
 },
@@ -13273,7 +13352,7 @@
 }
 },
 "movie:1315772": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
 "genres": [
@@ -14163,7 +14242,7 @@
 }
 },
 "movie:1339713": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
 "genres": [
@@ -14182,7 +14261,7 @@
 }
 },
 "movie:1340206": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
 "genres": [
@@ -14259,7 +14338,7 @@
 }
 },
 "movie:1341138": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
 "genres": [
@@ -14540,6 +14619,26 @@
 "titleEn": "Charlotte Link - Ohne Schuld",
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"movie:13572": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/sFXDOVTlKrfBlRHg8q0ZfdY4q2v.jpg",
+"genres": [
+80,
+53,
+9648
+],
+"imdbId": "tt0315297",
+"kind": "movie",
+"overview": "Jessica pracuje nad swoim pierwszym śledztwem jako oficer policji. Jej zadanie szybko się komplikuje gdy okazuje się że ofiarami morderstw padają jej byli kochankowie. Coraz więcej poszlak wskazuje że młoda policjantka jest zamieszana w zbrodnie które ma rozwikłać. To oraz kłopoty z pamięcią powodują że dziewczyna zaczyna powątpiewać w swoją poczytalność.",
+"overviewEn": "Recently promoted and transferred to the homicide division, Inspector Jessica Shepard feels pressure to prove herself -- and what better way than by solving San Francisco's latest murder? However, as Shepard and her partner, Mike Delmarco, soon discover, the victim shared a romantic connection to her. As more of Shepard's ex-lovers turn up dead, her mind starts to become unstable, and she begins to wonder if she could be the very killer she's trying to track down.",
+"popularity": 2.89,
+"title": "Amnezja",
+"titleEn": "Twisted",
+"tmdbRating": 5.6,
+"trailerKey": "JhvMpmWyHVg"
 }
 },
 "movie:1357886": {
@@ -15035,7 +15134,7 @@
 }
 },
 "movie:1368314": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
 "genres": [
@@ -15304,7 +15403,7 @@
 }
 },
 "movie:1375156": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
 "genres": [
@@ -15976,7 +16075,7 @@
 }
 },
 "movie:1384528": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
 "genres": [
@@ -16338,7 +16437,7 @@
 }
 },
 "movie:1397364": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/baIjN7xPyw2In1CuHACTgzcsF20.jpg",
 "genres": [
@@ -16643,7 +16742,7 @@
 }
 },
 "movie:1405769": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/swiSakxuCsfEsReLf6eX9h6RxRW.jpg",
 "genres": [
@@ -16914,7 +17013,7 @@
 }
 },
 "movie:1419406": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg",
 "genres": [
@@ -17048,7 +17147,7 @@
 }
 },
 "movie:1423191": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
 "genres": [
@@ -17222,7 +17321,7 @@
 }
 },
 "movie:1429520": {
-"at": "2026-12-02T18:52:41.594099+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/tYT4DdVw1utDPE4QIsBHxlKHai8.jpg",
 "genres": [
@@ -17233,7 +17332,7 @@
 "kind": "movie",
 "overview": "Drayton – niegdyś pewny siebie i uwielbiany przez tłumy gwiazdor szkolnej drużyny futbolowej – próbuje wrócić do sportu po bolesnym i poważnym urazie, który niemal zakończył jego karierę. Fizyczna rehabilitacja i presja otoczenia sprawiają, że zaczyna wątpić, czy kiedykolwiek odzyska dawną formę. Tymczasem Dallas mierzy się z własnymi rozterkami: nowe możliwości rozwoju, nadchodzące zmiany i brak pewności co do przyszłości sprawiają, że jej priorytety zaczynają się przesuwać. Związek na odległość, różne tempo dorastania i narastające napięcia wystawiają ich relację na najcięższą próbę. Gdy życie zaczyna zmieniać zasady gry, Drayton i Dallas muszą zdecydować, czy ich miłość jest wystarczająco silna, by przetrwać nadciągające burze.",
 "overviewEn": "Freshman star quarterback Drayton struggles with the weight of expectations after a devastating setback, while dancer Dallas begins to question the future she thought she wanted. As their high school relationship begins to unravel under the pressures of distance and self-discovery, they’ll learn that the bravest versions of themselves emerge when they let life redirect them.",
-"popularity": 13.29,
+"popularity": 5.5,
 "title": "Dziewczyna Bad Boya 2",
 "titleEn": "Sidelined 2: Intercepted",
 "tmdbRating": 7.1,
@@ -17375,7 +17474,7 @@
 }
 },
 "movie:1437696": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
 "genres": [
@@ -17717,7 +17816,7 @@
 }
 },
 "movie:1450527": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/jAOpZDgy4eMY6o6oGdUiXk4SqvE.jpg",
 "genres": [
@@ -17991,7 +18090,7 @@
 }
 },
 "movie:1455686": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/4AX0SJKG1aA2PMaixK6mOoOKEfx.jpg",
 "genres": [
@@ -18331,7 +18430,7 @@
 }
 },
 "movie:1464639": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/bvrMGXihZ7w2nYKwV58Wl8lhDKK.jpg",
 "genres": [
@@ -18370,7 +18469,7 @@
 }
 },
 "movie:1465063": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
 "genres": [
@@ -18540,18 +18639,19 @@
 }
 },
 "movie:1469342": {
-"at": "2026-11-06T20:52:16.000365+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
 "genres": [
+27,
 53,
-27
+878
 ],
 "imdbId": "tt36629665",
 "kind": "movie",
 "overview": "Kiedy futurystyczną metropolię spowija tajemnicza mgła, na wolność wydostaje się śmiercionośna i nieuchwytna istota, z której ręki giną młode kobiety. W tym czasie amerykański żołnierz wyrusza w pełną grozy odyseję, by ocalić swoją córkę z Piekła. Na swojej drodze spotyka młodą kobietę zmagającą się z własnymi demonami, która próbuje odnaleźć zaginionego ojca.",
 "overviewEn": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
-"popularity": 8.14,
+"popularity": 6.93,
 "title": "Jej piekło",
 "titleEn": "Her Private Hell",
 "tmdbRating": 5.4,
@@ -18898,7 +18998,7 @@
 }
 },
 "movie:1476706": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/3FK6TTwDooFqpXsqA3adxiYlV3D.jpg",
 "genres": [
@@ -18916,7 +19016,7 @@
 }
 },
 "movie:1476746": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/lpk0MwAn0UA3qCy9Iub4xMe15gv.jpg",
 "genres": [
@@ -18993,7 +19093,7 @@
 }
 },
 "movie:1477712": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
 "genres": [
@@ -20165,7 +20265,7 @@
 }
 },
 "movie:1515899": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg",
 "genres": [
@@ -20654,7 +20754,7 @@
 }
 },
 "movie:1535440": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/kk8fJsbtT222x8usGvEBsApdNbm.jpg",
 "genres": [
@@ -20875,6 +20975,24 @@
 "popularity": 0.14,
 "title": "Forever Young",
 "titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
+}
+},
+"movie:1544567": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/yTFhyUvwu7yxdmrOJSZR4P66J0G.jpg",
+"genres": [
+9648
+],
+"imdbId": null,
+"kind": "movie",
+"overview": "A silent short film set in an empty space that reflects the subconscious of its main character. The film depicts the inner journey of a young man confronting his silence, his pain, and his memory burdened with loss. Through visual symbols such as an old clock and empty space, the work reveals a hidden conflict that gradually escalates until the final emotional explosion. The film relies on experimental imagery and sound rather than traditional dialogue to create a poetic and tranquil experience that confronts the viewer with questions of repression, identity, and inner transformation.",
+"overviewEn": "A silent short film set in an empty space that reflects the subconscious of its main character. The film depicts the inner journey of a young man confronting his silence, his pain, and his memory burdened with loss. Through visual symbols such as an old clock and empty space, the work reveals a hidden conflict that gradually escalates until the final emotional explosion. The film relies on experimental imagery and sound rather than traditional dialogue to create a poetic and tranquil experience that confronts the viewer with questions of repression, identity, and inner transformation.",
+"popularity": 0.12,
+"title": "نوح",
+"titleEn": "Noah",
 "tmdbRating": null,
 "trailerKey": null
 }
@@ -21498,7 +21616,7 @@
 }
 },
 "movie:1562642": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
 "genres": [
@@ -21512,7 +21630,7 @@
 "popularity": 51.34,
 "title": "Żołnierz widmo",
 "titleEn": "Ghost Soldier",
-"tmdbRating": 8.4,
+"tmdbRating": 8.3,
 "trailerKey": "UKaWzMf9Ybc"
 }
 },
@@ -22058,6 +22176,24 @@
 "titleEn": "The Young and Prodigious T.S. Spivet",
 "tmdbRating": 6.9,
 "trailerKey": "fpDaddj1Upk"
+}
+},
+"movie:157849": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/4lxHAMXrKeSm6Ft5PXyldmjujnL.jpg",
+"genres": [
+53
+],
+"imdbId": "tt1972571",
+"kind": "movie",
+"overview": "10 lat po atakach na World Trade Center służby wywiadowcze świata nadal tropią terrorystów. W Hamburgu działa ekspert ds. terroryzmu Günter Bachmann. W mieście pojawia się młody, skrajnie wycieńczony Czeczen Issa Karpow, który wzbudza niepokój niemieckiego i brytyjskiego kontrwywiadu. Mężczyzna rości sobie prawo do gigantycznej fortuny zdeponowanej w banku Tommy'ego Brue'a. Karpowowi pomaga prawniczka Annabel Richter. Bachmann wprowadza w życie ryzykowny plan, by się przekonać, czy spadek stanie się źródłem finansowania nielegalnych działań.",
+"overviewEn": "A Chechen Muslim illegally immigrates to Hamburg and becomes a person of interest for a covert government team tracking the movements of potential terrorists.",
+"popularity": 3.13,
+"title": "Bardzo poszukiwany człowiek",
+"titleEn": "A Most Wanted Man",
+"tmdbRating": 6.5,
+"trailerKey": "x_brlcjskE0"
 }
 },
 "movie:15791": {
@@ -23023,7 +23159,7 @@
 }
 },
 "movie:1612018": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg",
 "genres": [
@@ -23198,6 +23334,24 @@
 "trailerKey": "JEhar07n_Xs"
 }
 },
+"movie:1618346": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/sdGuCKFomg8bTNQWEHu22dAWNPy.jpg",
+"genres": [
+99
+],
+"imdbId": "tt39389401",
+"kind": "documentary",
+"overview": "Ponad dwie dekady temu Derf Backderf opublikował powieść graficzną o koledze z liceum, Jeffreyu Dahmerze, który stał się seryjnym mordercą. Film pokazuje, jak powstał jego komiks.",
+"overviewEn": "With documentary cartoonist Derf Backderf, a poignant look back at the story of ‘My Friend Dahmer’, an investigative graphic novel exploring existential issues. The author sets out to explore his adolescence, which was overshadowed by Jeffrey Dahmer, a former high school friend who went on to become a serial killer.",
+"popularity": 0.37,
+"title": "Mój kolega morderca i kanibal",
+"titleEn": "The Milwaukee Cannibal",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "movie:1618423": {
 "at": "2026-11-24T15:50:28.805366+00:00",
 "meta": {
@@ -23217,7 +23371,7 @@
 }
 },
 "movie:1619544": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
 "genres": [
@@ -23230,7 +23384,7 @@
 "popularity": 30.4,
 "title": "Fatalnych urodzin!",
 "titleEn": "Crappy Birthday to You",
-"tmdbRating": null,
+"tmdbRating": 5.0,
 "trailerKey": null
 }
 },
@@ -26262,7 +26416,7 @@
 }
 },
 "movie:1772673": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/wCflOMmkSd8MKJbga8ZpfoEOAWw.jpg",
 "genres": [
@@ -27564,7 +27718,7 @@
 }
 },
 "movie:1822888": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
 "genres": [
@@ -28173,7 +28327,7 @@
 }
 },
 "movie:1852796": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg",
 "genres": [
@@ -28357,7 +28511,7 @@
 }
 },
 "movie:1859842": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/i7nb7CE5ubne1BY5h17l4UROEri.jpg",
 "genres": [
@@ -28423,6 +28577,22 @@
 "overviewEn": "A troubled young woman comes to live with her estranged father on the New York waterfront. A tough sailor falls in love with her, sparking conflict between her father and her suitor. What neither knows is that she has a secret that could cause her to lose both of them.",
 "popularity": 0.3,
 "title": "Anna Christie",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
+}
+},
+"movie:1862389": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/zzg4zcxeJcCqnEw7rzPl0aTrLru.jpg",
+"genres": [],
+"imdbId": null,
+"kind": "movie",
+"overview": "It is a cozy fireplace scene with the Muppets on hand. The Muppets’ own description invites viewers to curl up by the hearth as Kermit the Frog, Fozzie Bear, The Great Gonzo and more Muppet pals try to light the lights of their winter fireplace, and promises it will become a very merry part of your  holiday season. It is built to be left on in the background, which is the point of a yule log, and at nearly four hours it will outlast most holiday gatherings.",
+"overviewEn": "It is a cozy fireplace scene with the Muppets on hand. The Muppets’ own description invites viewers to curl up by the hearth as Kermit the Frog, Fozzie Bear, The Great Gonzo and more Muppet pals try to light the lights of their winter fireplace, and promises it will become a very merry part of your  holiday season. It is built to be left on in the background, which is the point of a yule log, and at nearly four hours it will outlast most holiday gatherings.",
+"popularity": 0.3,
+"title": "The Muppets Yule Log",
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": null
@@ -39159,7 +39329,7 @@
 }
 },
 "movie:383785": {
-"at": "2026-11-24T15:50:28.805366+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/meS8C4fE5RbhZBf754WdQ8MiT9f.jpg",
 "genres": [
@@ -39173,7 +39343,7 @@
 "kind": "movie",
 "overview": "W “Kung Fu Yoga” Jack (Jackie Chan), światowej sławy archeolog i jego ekipa, udają się w świat z misją odnalezienia zagubionego indyjskiego skarbu, jednak zostają zaatakowani przez grupę najemników i pozostawieni na pewną śmierć. Z pomocą swojej rozległej wiedzy z dziedziny historii i kung fu, Jack musi poprowadzić swoją grupę w wyścigu przeciwko najemnikom, by ocalić skarb i starożytną kulturę.",
 "overviewEn": "Two professors team up to locate a lost treasure and embark on an adventure that takes them from a Tibetan ice cave to Dubai, and to a mountain temple in India.",
-"popularity": 4.62,
+"popularity": 2.65,
 "title": "Kung Fu Yoga",
 "titleEn": null,
 "tmdbRating": 5.9,
@@ -44019,7 +44189,7 @@
 }
 },
 "movie:467905": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
 "genres": [
@@ -44855,6 +45025,28 @@
 "title": "Miłość w chmurach",
 "titleEn": "Love Is in the Air",
 "tmdbRating": null,
+"trailerKey": null
+}
+},
+"movie:48466": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/7VJGun5fOCOtvxKoOr5o9TwL4Yo.jpg",
+"genres": [
+16,
+35,
+10751,
+27,
+14
+],
+"imdbId": "tt1725156",
+"kind": "animation",
+"overview": "Shrek wraz z przyjaciółmi wyrusza do nawiedzonego zamku lorda Farquaada, gdzie organizowany jest konkurs opowiadania przerażających historii.",
+"overviewEn": "Shrek challenges Donkey, Puss in Boots and his other fairy tale character friends to spend the night in Lord Farquaad's haunted castle, telling scary stories to see who can resist becoming scared and stay the longest.",
+"popularity": 2.43,
+"title": "Shrek ma wielkie oczy",
+"titleEn": "Scared Shrekless",
+"tmdbRating": 6.8,
 "trailerKey": null
 }
 },
@@ -47885,6 +48077,24 @@
 "titleEn": "Deadly Crush",
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"movie:55150": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/gsscmNRUF8AfxNOZWZQ7a8GR0uG.jpg",
+"genres": [
+37
+],
+"imdbId": "tt0058238",
+"kind": "movie",
+"overview": "Akcja filmu dzieje się bezpośrednio po wojnie secesyjnej, w małym miasteczku stanu Nowy Meksyk. Do miasta przybywa najemny morderca, który za cenę 500 dolarów ma obronić mieszkańców przed niebezpiecznym awanturnikiem. Okazuje się jednak, że ów awanturnik jest jedynym uczciwym obywatelem miasta: w okresie kiedy służył w wojsku konfederatów, sąsiedzi sprzedali jego farmę, a jeden z miejscowych notabli ożenił się z jego narzeczoną.",
+"overviewEn": "In New Mexico, a Confederate veteran returns home to find his fiancée married to a Union soldier, his Yankee neighbors rallied against him and his property sold by the local banker who then hires a gunman to kill him.",
+"popularity": 1.8,
+"title": "Zaproszenie dla Rewolwerowca",
+"titleEn": "Invitation to a Gunfighter",
+"tmdbRating": 5.9,
+"trailerKey": "IjfJSG5lifA"
 }
 },
 "movie:551603": {
@@ -51378,7 +51588,7 @@
 }
 },
 "movie:639988": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/1ktHy4yBupG3JzYoFsQ8DFoqZh4.jpg",
 "genres": [
@@ -59937,6 +60147,25 @@
 "trailerKey": null
 }
 },
+"movie:872130": {
+"at": "2026-12-21T22:36:31.942962+00:00",
+"meta": {
+"backdropPath": "/3dfqQHaM2zfuX3bfqgp4aF4c6Xm.jpg",
+"genres": [
+35,
+18
+],
+"imdbId": "tt15388610",
+"kind": "movie",
+"overview": "Zbliżają się pierwsze święta Bożego Narodzenia po śmierci ojca Zoe, Mitcha. Kobieta chce sama zorganizować idealną Wigilię i ugościć całą rodzinę, w tym matkę Maggie, ale w trakcie przygotowań odkrywa, że wcielenie się w rolę jej ojca jest o wiele bardziej skomplikowane, niż to sobie wyobrażała. Kontynuacja serialu \"Zoey's Extraordinary Playlist\".",
+"overviewEn": "On her first holiday without her father, Zoey attempts to create a magical Christmas for her family just like the ones Mitch used to do.",
+"popularity": 2.05,
+"title": "Niezwykłe święta Zoey",
+"titleEn": "Zoey's Extraordinary Christmas",
+"tmdbRating": 6.4,
+"trailerKey": null
+}
+},
 "movie:873224": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -61908,7 +62137,7 @@
 }
 },
 "movie:931285": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg",
 "genres": [
@@ -62085,7 +62314,7 @@
 }
 },
 "movie:936075": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
 "genres": [
@@ -62304,7 +62533,7 @@
 }
 },
 "movie:940009": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
 "genres": [
@@ -62662,7 +62891,7 @@
 }
 },
 "movie:950028": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
 "genres": [
@@ -63391,9 +63620,9 @@
 }
 },
 "movie:969681": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
-"backdropPath": "/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
 "genres": [
 878,
 28,
@@ -64739,7 +64968,7 @@
 }
 },
 "tv:100833": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/tDo8TmCGZv8xlvuej628rJptouM.jpg",
 "genres": [
@@ -64854,7 +65083,7 @@
 }
 },
 "tv:105009": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
 "genres": [
@@ -64875,7 +65104,7 @@
 }
 },
 "tv:107113": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
 "genres": [
@@ -64895,7 +65124,7 @@
 }
 },
 "tv:107387": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/267CRKdYKlfZbGqPMfBEfZ27plC.jpg",
 "genres": [
@@ -64913,7 +65142,7 @@
 }
 },
 "tv:108255": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
 "genres": [
@@ -65059,7 +65288,7 @@
 }
 },
 "tv:112922": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/jaoGUoXicjJdVbkEz5rovvrZcis.jpg",
 "genres": [
@@ -65115,7 +65344,7 @@
 }
 },
 "tv:117488": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
 "genres": [
@@ -65438,7 +65667,7 @@
 }
 },
 "tv:130853": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
 "genres": [
@@ -65475,7 +65704,7 @@
 }
 },
 "tv:132156": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/k1huLkUD5pjYW3k1hLHfVWXHU2z.jpg",
 "genres": [
@@ -65561,7 +65790,7 @@
 }
 },
 "tv:136342": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/27ntwTTA3ygsktcwiJYcximegwb.jpg",
 "genres": [
@@ -65675,7 +65904,7 @@
 }
 },
 "tv:1416": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
 "genres": [
@@ -65730,7 +65959,7 @@
 }
 },
 "tv:14750": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/pmB8uYJF1WKQCZnJjhnAx2IJjhk.jpg",
 "genres": [
@@ -65768,7 +65997,7 @@
 }
 },
 "tv:153312": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
 "genres": [
@@ -65809,7 +66038,7 @@
 }
 },
 "tv:153720": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/lE1KM0vBd61lho2O0qdPxEa8CYm.jpg",
 "genres": [
@@ -65864,7 +66093,7 @@
 }
 },
 "tv:1549": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
 "genres": [
@@ -66037,7 +66266,7 @@
 }
 },
 "tv:1711": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/d1MtRbMampXOZ7il2dDF6fDTTNU.jpg",
 "genres": [
@@ -66513,7 +66742,7 @@
 }
 },
 "tv:205050": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/xcgdODcDuzngTXRtV7AtnAFpWzu.jpg",
 "genres": [
@@ -66586,7 +66815,7 @@
 }
 },
 "tv:207347": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
 "genres": [
@@ -66623,7 +66852,7 @@
 }
 },
 "tv:207863": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
 "genres": [
@@ -66642,7 +66871,7 @@
 }
 },
 "tv:208569": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg",
 "genres": [
@@ -66696,7 +66925,7 @@
 }
 },
 "tv:209504": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/lMIIAqdNUOiyIDlqs8p9H3SHj0G.jpg",
 "genres": [
@@ -66734,7 +66963,7 @@
 }
 },
 "tv:210178": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/zqkqT0JGAz1x5cRhyOB069bV6ap.jpg",
 "genres": [
@@ -66789,7 +67018,7 @@
 }
 },
 "tv:213194": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/a4FHdQfPGT1T2w4DYUEGgRMxSgZ.jpg",
 "genres": [
@@ -66863,7 +67092,7 @@
 }
 },
 "tv:215307": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/175XLntAuTvTJrOzBWglZrWqoXm.jpg",
 "genres": [
@@ -66939,7 +67168,7 @@
 }
 },
 "tv:216467": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
 "genres": [
@@ -66997,7 +67226,7 @@
 }
 },
 "tv:217745": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/wUg6BaGZRGmbXoU50fk4jCFlWpc.jpg",
 "genres": [
@@ -67073,7 +67302,7 @@
 }
 },
 "tv:218347": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
 "genres": [
@@ -67092,7 +67321,7 @@
 }
 },
 "tv:219053": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/4m1guHlI0yVzMghmkc3qwn4vFen.jpg",
 "genres": [
@@ -67202,7 +67431,7 @@
 }
 },
 "tv:224021": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
 "genres": [
@@ -67315,7 +67544,7 @@
 }
 },
 "tv:226637": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/yVP12H81dwaay5B7GVqgO893q2c.jpg",
 "genres": [
@@ -67410,7 +67639,7 @@
 }
 },
 "tv:228696": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/rhu3mzOz2AEWiSkweNUi5q58xFv.jpg",
 "genres": [
@@ -67783,7 +68012,7 @@
 }
 },
 "tv:237003": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/371vbgkRoGfp0YC7N5Ls3Vng7lL.jpg",
 "genres": [
@@ -67801,7 +68030,7 @@
 }
 },
 "tv:237077": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/kmc2ubUpMu663nSPw2Kf59Wbue9.jpg",
 "genres": [
@@ -67913,7 +68142,7 @@
 }
 },
 "tv:238843": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/hbPUaAY6YQOmqMdwd5qm6JavqGk.jpg",
 "genres": [
@@ -67984,7 +68213,7 @@
 }
 },
 "tv:240936": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/jUeSz7rVb8vqbrPVz2n8mG4s3ol.jpg",
 "genres": [
@@ -68004,7 +68233,7 @@
 }
 },
 "tv:241584": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/jJYsoPMMQRzfXV73ZpGlPkcXqJP.jpg",
 "genres": [
@@ -68043,7 +68272,7 @@
 }
 },
 "tv:243200": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
 "genres": [
@@ -68061,7 +68290,7 @@
 }
 },
 "tv:243360": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
 "genres": [
@@ -68140,7 +68369,7 @@
 }
 },
 "tv:245684": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/p63GY5JaHX4fine4fgQkhSoqc6r.jpg",
 "genres": [
@@ -68158,7 +68387,7 @@
 }
 },
 "tv:245841": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
 "genres": [
@@ -68251,7 +68480,7 @@
 }
 },
 "tv:247769": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
 "genres": [
@@ -68270,7 +68499,7 @@
 }
 },
 "tv:248830": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
 "genres": [
@@ -68289,7 +68518,7 @@
 }
 },
 "tv:249522": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
 "genres": [
@@ -68344,7 +68573,7 @@
 }
 },
 "tv:250307": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
 "genres": [
@@ -68362,7 +68591,7 @@
 }
 },
 "tv:250670": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
 "genres": [
@@ -68454,7 +68683,7 @@
 }
 },
 "tv:253811": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
 "genres": [
@@ -68528,7 +68757,7 @@
 }
 },
 "tv:254630": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
 "genres": [
@@ -68548,7 +68777,7 @@
 }
 },
 "tv:255055": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
 "genres": [
@@ -68566,7 +68795,7 @@
 }
 },
 "tv:255351": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/pvXOB54QLsGhZwF4o9rmlDgAD5V.jpg",
 "genres": [
@@ -68605,7 +68834,7 @@
 }
 },
 "tv:255690": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/i21aRmSOavuhps0jvB1rZXBDwwb.jpg",
 "genres": [
@@ -68680,7 +68909,7 @@
 }
 },
 "tv:256711": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
 "genres": [
@@ -68699,7 +68928,7 @@
 }
 },
 "tv:256726": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
 "genres": [
@@ -68775,7 +69004,7 @@
 }
 },
 "tv:258862": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
 "genres": [
@@ -68812,7 +69041,7 @@
 }
 },
 "tv:259140": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
 "genres": [
@@ -68833,7 +69062,7 @@
 }
 },
 "tv:259909": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
 "genres": [
@@ -68873,7 +69102,7 @@
 }
 },
 "tv:260471": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/mDJgsLw4ZNkIRhXySfHr7hDyMXK.jpg",
 "genres": [
@@ -69096,7 +69325,7 @@
 }
 },
 "tv:2734": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
 "genres": [
@@ -69135,7 +69364,7 @@
 }
 },
 "tv:273801": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
 "genres": [
@@ -69154,7 +69383,7 @@
 }
 },
 "tv:273866": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
 "genres": [
@@ -69249,7 +69478,7 @@
 }
 },
 "tv:274660": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
 "genres": [
@@ -69286,7 +69515,7 @@
 }
 },
 "tv:274942": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/8O51oCq24CmBOuMS5dAjmmALsqU.jpg",
 "genres": [
@@ -69306,7 +69535,7 @@
 }
 },
 "tv:2750": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/tT78TvxoSFEMQEqoqHJIw472yrF.jpg",
 "genres": [
@@ -69443,7 +69672,7 @@
 }
 },
 "tv:277573": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/AiSepms3TJ4VRuBJHui3bbZdptb.jpg",
 "genres": [
@@ -69520,7 +69749,7 @@
 }
 },
 "tv:279603": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/5BVOw0s15KTPnBYUihtmPWqFZr4.jpg",
 "genres": [
@@ -69654,7 +69883,7 @@
 }
 },
 "tv:283428": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
 "genres": [
@@ -69728,7 +69957,7 @@
 }
 },
 "tv:284838": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ubqZEVCDp86myrZwJpyNwocLrce.jpg",
 "genres": [
@@ -69839,7 +70068,7 @@
 }
 },
 "tv:286277": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/bU61zseAE4I4S9uu4cUHFa1kP1H.jpg",
 "genres": [
@@ -69915,7 +70144,7 @@
 }
 },
 "tv:286867": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/5M3WnHcPHYN3BrLO9ay9VMeKWT2.jpg",
 "genres": [
@@ -69988,7 +70217,7 @@
 }
 },
 "tv:289214": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/dpdmbawI8S3ZqFAoByuIp5JRvlC.jpg",
 "genres": [
@@ -70095,7 +70324,7 @@
 }
 },
 "tv:290564": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/u33XkP4bARiOCW72AvrQU2MT6ls.jpg",
 "genres": [
@@ -70260,7 +70489,7 @@
 }
 },
 "tv:292741": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
 "genres": [
@@ -70354,7 +70583,7 @@
 }
 },
 "tv:293691": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/rJpRytNyCwXZz2kzMp2U3TEb5Wa.jpg",
 "genres": [
@@ -70502,9 +70731,9 @@
 }
 },
 "tv:297438": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
-"backdropPath": "/tD1pMgt3DNGoJn2M0QaDyaN3FfJ.jpg",
+"backdropPath": "/6QwDoRZ7tiRXeMlsYtNto5sSMUg.jpg",
 "genres": [
 16,
 18
@@ -70576,7 +70805,7 @@
 }
 },
 "tv:300397": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/h7ggKNdLDCd358OcPGf7CgRyS93.jpg",
 "genres": [
@@ -70613,7 +70842,7 @@
 }
 },
 "tv:302030": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/9fCnUBYHIuB6I5LtU3a2y6BGlSP.jpg",
 "genres": [
@@ -70651,7 +70880,7 @@
 }
 },
 "tv:302987": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
 "genres": [
@@ -70821,7 +71050,7 @@
 }
 },
 "tv:305245": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
 "genres": [
@@ -70875,7 +71104,7 @@
 }
 },
 "tv:305520": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
 "genres": [
@@ -70913,7 +71142,7 @@
 }
 },
 "tv:306179": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/1csFLrwh28PrWyWyeUXzgyt4930.jpg",
 "genres": [
@@ -71044,7 +71273,7 @@
 }
 },
 "tv:310209": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
 "genres": [
@@ -71081,7 +71310,7 @@
 }
 },
 "tv:311955": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/iWeUBHcVZANmKptWXAwm7BG2q5K.jpg",
 "genres": [
@@ -71136,7 +71365,7 @@
 }
 },
 "tv:312359": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
 "genres": [
@@ -71558,7 +71787,7 @@
 }
 },
 "tv:318497": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/1Y7Z1LcruxeDg7g0DT4GX9r64OS.jpg",
 "genres": [
@@ -71612,7 +71841,7 @@
 }
 },
 "tv:31991": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
 "genres": [
@@ -71707,7 +71936,7 @@
 }
 },
 "tv:320933": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/8DHwT0V6Pp07VHUHXoo2TtaQTNA.jpg",
 "genres": [
@@ -71726,7 +71955,7 @@
 }
 },
 "tv:320935": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/82F7t5uoI9eYb6RyZvO6USNgcqF.jpg",
 "genres": [
@@ -71745,7 +71974,7 @@
 }
 },
 "tv:320936": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/aDdbMas98lyOdspbSqWpqbho5Wx.jpg",
 "genres": [
@@ -71782,7 +72011,7 @@
 }
 },
 "tv:321421": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/9BTe8tU3OSA29Gn5487bVEGK44b.jpg",
 "genres": [
@@ -71932,7 +72161,7 @@
 }
 },
 "tv:323480": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/huFDzC269NUTrnXQCItNxNZv288.jpg",
 "genres": [
@@ -71954,7 +72183,7 @@
 }
 },
 "tv:323660": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/2JECUzaIiv8EIm2kKSLdkFk1tf9.jpg",
 "genres": [
@@ -71972,7 +72201,7 @@
 }
 },
 "tv:324326": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/59oBbiLeG3jeDOUmx6zF6Qfmea3.jpg",
 "genres": [
@@ -72064,7 +72293,7 @@
 }
 },
 "tv:325762": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/b86uanEjgbU12B0hbN81dXmIU5C.jpg",
 "genres": [
@@ -72138,7 +72367,7 @@
 }
 },
 "tv:328010": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
 "genres": [
@@ -72229,7 +72458,7 @@
 }
 },
 "tv:329490": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/blB4qv0LlOUriouoPqkFJlLe6Ki.jpg",
 "genres": [
@@ -72300,7 +72529,7 @@
 }
 },
 "tv:330808": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
 "genres": [
@@ -72447,7 +72676,7 @@
 }
 },
 "tv:332713": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
 "genres": [
@@ -72484,7 +72713,7 @@
 }
 },
 "tv:333109": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/1DfEh9sF1mJxKMa6u2lCXCUWyr5.jpg",
 "genres": [
@@ -72650,7 +72879,7 @@
 }
 },
 "tv:334629": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
 "genres": [
@@ -72668,7 +72897,7 @@
 }
 },
 "tv:334702": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/gMTcYXihtu73audRCICZJ2ugyQF.jpg",
 "genres": [
@@ -72686,7 +72915,7 @@
 }
 },
 "tv:334706": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/63Hdhs4VFH7LI2sPQwc5SPIFlc9.jpg",
 "genres": [
@@ -72796,7 +73025,7 @@
 }
 },
 "tv:33587": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/njOnS6rOVtOECsoCtZjYBEcd28p.jpg",
 "genres": [
@@ -73058,7 +73287,7 @@
 }
 },
 "tv:338239": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [],
@@ -73074,7 +73303,7 @@
 }
 },
 "tv:338292": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/5Wp70btcm3zuVyrv1lMqzW8r6NO.jpg",
 "genres": [
@@ -73290,7 +73519,7 @@
 }
 },
 "tv:339979": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/g0lDISbZAhHprp5nSEYeteIeGLd.jpg",
 "genres": [
@@ -73364,7 +73593,7 @@
 }
 },
 "tv:34045": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
 "genres": [
@@ -73559,7 +73788,7 @@
 }
 },
 "tv:341164": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/z2e43le4BfA1l2g16nN9M9DEGyl.jpg",
 "genres": [
@@ -73687,7 +73916,7 @@
 }
 },
 "tv:341600": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/kIJyyEolrxCOvvOZSfPou9JZujA.jpg",
 "genres": [
@@ -73898,7 +74127,7 @@
 }
 },
 "tv:342304": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
 "genres": [],
@@ -73948,7 +74177,7 @@
 }
 },
 "tv:342511": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
 "genres": [
@@ -74005,7 +74234,7 @@
 }
 },
 "tv:342643": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -74023,7 +74252,7 @@
 }
 },
 "tv:342644": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/rc7ggGGGQe51K31d7Z4BvAzpxgK.jpg",
 "genres": [
@@ -74165,7 +74394,7 @@
 }
 },
 "tv:343243": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/87rbBsAKQnVczoXoOqfDMIxvvBq.jpg",
 "genres": [
@@ -74184,7 +74413,7 @@
 }
 },
 "tv:343253": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
 "genres": [
@@ -74314,7 +74543,7 @@
 }
 },
 "tv:344150": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
 "genres": [
@@ -74366,7 +74595,7 @@
 }
 },
 "tv:344608": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/bZrfLRjMGrDCQyPzjiQ2PnNoKlW.jpg",
 "genres": [
@@ -74574,7 +74803,7 @@
 }
 },
 "tv:34634": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
 "genres": [
@@ -74709,7 +74938,7 @@
 }
 },
 "tv:387": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
 "genres": [
@@ -74883,7 +75112,7 @@
 }
 },
 "tv:44006": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
 "genres": [
@@ -74994,9 +75223,9 @@
 }
 },
 "tv:456": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
-"backdropPath": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+"backdropPath": "/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
 "genres": [
 16,
 35
@@ -75149,7 +75378,7 @@
 }
 },
 "tv:4656": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
 "genres": [
@@ -75444,7 +75673,7 @@
 }
 },
 "tv:549": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
 "genres": [
@@ -75481,7 +75710,7 @@
 }
 },
 "tv:55808": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/mmRm55pCBRUmWGscuLncdfcVmGm.jpg",
 "genres": [
@@ -75538,7 +75767,7 @@
 }
 },
 "tv:57532": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
 "genres": [
@@ -75557,7 +75786,7 @@
 }
 },
 "tv:58841": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
 "genres": [
@@ -75612,7 +75841,7 @@
 }
 },
 "tv:60603": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
 "genres": [
@@ -75725,7 +75954,7 @@
 }
 },
 "tv:61833": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
 "genres": [
@@ -75850,7 +76079,7 @@
 }
 },
 "tv:62505": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
 "genres": [
@@ -75928,7 +76157,7 @@
 }
 },
 "tv:62650": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg",
 "genres": [
@@ -75964,7 +76193,7 @@
 }
 },
 "tv:62957": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/4XsXz6gGD2WcdMgGz4RUtWqgwA0.jpg",
 "genres": [
@@ -76002,7 +76231,7 @@
 }
 },
 "tv:63926": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
 "genres": [
@@ -76078,7 +76307,7 @@
 }
 },
 "tv:6480": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
 "genres": [
@@ -76097,7 +76326,7 @@
 }
 },
 "tv:64840": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
 "genres": [
@@ -76138,7 +76367,7 @@
 }
 },
 "tv:65701": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
 "genres": [
@@ -76502,7 +76731,7 @@
 }
 },
 "tv:72793": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
 "genres": [
@@ -76558,7 +76787,7 @@
 }
 },
 "tv:73758": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/psHBCVewTbNTvgvCiV5GruZ51V9.jpg",
 "genres": [
@@ -76633,7 +76862,7 @@
 }
 },
 "tv:75219": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
 "genres": [
@@ -76746,7 +76975,7 @@
 }
 },
 "tv:77631": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/bE9xK4FMkIy4FbtZSrtItiGdyYK.jpg",
 "genres": [
@@ -76803,7 +77032,7 @@
 }
 },
 "tv:79461": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/2NzL5R69vWrVm8P5wAMzGM5PueX.jpg",
 "genres": [
@@ -76842,7 +77071,7 @@
 }
 },
 "tv:79744": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
 "genres": [
@@ -76960,7 +77189,7 @@
 }
 },
 "tv:81723": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
 "genres": [
@@ -77051,7 +77280,7 @@
 }
 },
 "tv:82596": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
 "genres": [
@@ -77066,7 +77295,7 @@
 "title": "Emily w Paryżu",
 "titleEn": "Emily in Paris",
 "tmdbRating": 7.5,
-"trailerKey": "oXmk18bJ2Qw"
+"trailerKey": "lptctjAT-Mk"
 }
 },
 "tv:83524": {
@@ -77418,7 +77647,7 @@
 }
 },
 "tv:88957": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/5Bp2lAplKiaq05QzCl5DPvr9vZz.jpg",
 "genres": [
@@ -77491,7 +77720,7 @@
 }
 },
 "tv:90046": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
 "genres": [
@@ -77620,7 +77849,7 @@
 }
 },
 "tv:93449": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/nAqm5z6Rnbd97mCj25AyDkUy5q2.jpg",
 "genres": [
@@ -77767,7 +77996,7 @@
 }
 },
 "tv:96152": {
-"at": "2026-12-21T12:55:40.437947+00:00",
+"at": "2026-12-21T22:36:31.942962+00:00",
 "meta": {
 "backdropPath": "/k4LJJSlCiQ6hILu1kHGfQO8gARN.jpg",
 "genres": [
