@@ -282,9 +282,9 @@
 }
 },
 "movie:1003083": {
-"at": "2026-12-04T22:29:36.290033+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
-"backdropPath": "/5t6HruduaoudF1UB0JBxQCtqRa.jpg",
+"backdropPath": "/iks8nVuB0Hlx4FwPhzrqLsiCtUK.jpg",
 "genres": [
 18
 ],
@@ -292,7 +292,7 @@
 "kind": "movie",
 "overview": "Filadelfia. 1969. Brytyjska lekarka, dr Audrey Evans, zostaje zatrudniona w światowej sławy szpitalu dziecięcym i walczy z seksizmem, konwenansami medycznymi i podstępami swoich kolegów, aby opracować rewolucyjne metody leczenia, zakupić pierwszy Dom Ronalda McDonalda dla rodzin pacjentów i ostatecznie wpłynąć na życie milionów dzieci na całym świecie. Oparte na prawdziwej historii.",
 "overviewEn": "Philadelphia. 1969. British physician, Dr. Audrey Evans, is newly recruited to a world-renowned children’s hospital and battles sexism, medical conventions, and the subterfuge of her peers to develop revolutionary treatments, purchase the first Ronald McDonald House for families of patients and, ultimately, impact the lives of millions of children around the world. Based on a true story.",
-"popularity": 1.18,
+"popularity": 1.04,
 "title": "Dzieci Audrey",
 "titleEn": "Audrey's Children",
 "tmdbRating": null,
@@ -3319,7 +3319,7 @@
 }
 },
 "movie:1062722": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
 "genres": [
@@ -3587,6 +3587,25 @@
 "titleEn": "The Client",
 "tmdbRating": 6.7,
 "trailerKey": "qo7Lqyt5HDg"
+}
+},
+"movie:10734": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/lfLVH3F8Xt8nITqG9cn97b54au1.jpg",
+"genres": [
+18,
+53
+],
+"imdbId": "tt0079116",
+"kind": "movie",
+"overview": "Przez 28 lat położone na wyspie więzienie Alcatraz uchodziło w USA za miejsce, z którego nie sposób było uciec. Nigdy nie zbiegł stamtąd żaden więzień, aż do dnia 11 czerwca 1962 roku, gdy udało się to trójce przestępców. Jeden z nich, inteligentny Frank Morris (Clint Eastwood) przygotowywał wraz ze swymi wspólnikami plan, który realizował, wielomiesięczną i drobiazgową pracą. Ciągle jednak istniała ogromna szansa niepowodzenia, które mogło spowodować nieprzewidziane i tragiczne w skutkach wydarzenia.",
+"overviewEn": "San Francisco Bay, January 18, 1960. Frank Lee Morris is transferred to Alcatraz, a maximum security prison located on a rocky island. Although no one has ever managed to escape from there, Frank and other inmates begin to carefully prepare an escape plan.",
+"popularity": 11.7,
+"title": "Ucieczka z Alcatraz",
+"titleEn": "Escape from Alcatraz",
+"tmdbRating": 7.5,
+"trailerKey": "5bLmGl_USn8"
 }
 },
 "movie:1073865": {
@@ -3966,7 +3985,7 @@
 }
 },
 "movie:1083381": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
 "genres": [
@@ -4338,7 +4357,7 @@
 }
 },
 "movie:1088548": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/vkaujALtN1SZGr4M54selGTImVY.jpg",
 "genres": [
@@ -5645,7 +5664,7 @@
 }
 },
 "movie:1117898": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
 "genres": [
@@ -5782,7 +5801,7 @@
 }
 },
 "movie:1122418": {
-"at": "2026-12-11T21:55:38.894632+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2TaEkr096jxQrzryviiB3izYLEi.jpg",
 "genres": [
@@ -5793,7 +5812,7 @@
 "kind": "movie",
 "overview": "Minnie i Quinn urodzili się w tym samym szpitalu, tego samego dnia, z różnicą jednej minuty. Choć ich życie zaczyna się razem, ich światy są zupełnie różne. Trzydzieści lat później, w Sylwestra, spotykają się znowu. Czy to możliwe, że los próbuje ich połączyć na nowo?",
 "overviewEn": "Minnie and Quinn were both born in London on New Year’s Day, in the same hospital, one minute apart. Thirty years later — and very different people — they find themselves thrown together again in the same city on New Year’s Eve.",
-"popularity": 1.6,
+"popularity": 1.03,
 "title": "Za rok o tej porze",
 "titleEn": "This Time Next Year",
 "tmdbRating": 6.1,
@@ -5932,7 +5951,7 @@
 }
 },
 "movie:1124142": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
 "genres": [
@@ -6772,7 +6791,7 @@
 }
 },
 "movie:1140521": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg",
 "genres": [
@@ -7023,7 +7042,7 @@
 }
 },
 "movie:1145899": {
-"at": "2026-12-20T19:18:25.856183+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/qGPJ9AvOUpbpZjM6R7yqBDs4gsk.jpg",
 "genres": [
@@ -7035,7 +7054,7 @@
 "kind": "movie",
 "overview": "Aby uratować pracę, David zgadza się na szalony plan: przywiezie tajemniczą paczkę z Ameryki Południowej. Trafia na rejs ze swoją byłą, Tess, synem Leo i niezdarnym, nieświadomym niczego kolegą, Stéphane'em, którego David wykorzystuje do transportu paczki zamiast siebie. Wszystko idzie nie tak, gdy Stéphane przypadkowo ją otwiera: pojawia się urocze małe Marsupilami, a podróż zamienia się w chaos!",
 "overviewEn": "David is tasked to deliver a mysterious package from South America, only to find out he is carrying a baby Marsupilami!",
-"popularity": 6.2,
+"popularity": 5.44,
 "title": "Marsupilami",
 "titleEn": null,
 "tmdbRating": 6.4,
@@ -7724,6 +7743,25 @@
 "trailerKey": "M0j63vN8l3A"
 }
 },
+"movie:11631": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/90sDsHugeRU5dtTG3zEVIOXXl4L.jpg",
+"genres": [
+35,
+10749
+],
+"imdbId": "tt0795421",
+"kind": "movie",
+"overview": "Sophie niedługo ma wyjść za mąż. Jednak zanim nadejdzie ten najważniejszy dzień w jej życiu postanawia odnaleźć swojego ojca. Jest tylko jeden problem… nie ma pojęcia kto nim jest. Kiedy wpada jej w ręce pamiętnik jej matki Donny, dziewczyna odkrywa, że jej ojcem może być jeden z trzech jej byłych kochanków. Wiedząc, że matka nie będzie z tego zadowolona, w tajemnicy przed nią Sophie zaprasza wszystkich trzech mężczyzn na swój ślub. Usiłuje utrzymać ich przyjazd w tajemnicy, ale wkrótce cała sprawa wychodzi na jaw i zaczyna się zabawa!",
+"overviewEn": "A spirited young bride-to-be living with her single mother on a small Greek island secretly invites three of her mother's ex-boyfriends in hope of finding her biological father to walk her down the aisle.",
+"popularity": 8.39,
+"title": "Mamma Mia!",
+"titleEn": null,
+"tmdbRating": 7.0,
+"trailerKey": "8RBNHdG35WY"
+}
+},
 "movie:11638": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -8152,6 +8190,26 @@
 "titleEn": "The Untouchables",
 "tmdbRating": 7.8,
 "trailerKey": "YbzkK06MJjE"
+}
+},
+"movie:11702": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/pFLputdnUK2mHLj5EtwoRk0N8vg.jpg",
+"genres": [
+28,
+80,
+53
+],
+"imdbId": "tt0120008",
+"kind": "movie",
+"overview": "Bezwzględny szef syndykatu zbrodni pan Wei (Kenneth Tsang), wynajmuje zawodowego mordercę Johna Lee (Chow Yun-Fat) i zleca mu pomszczenie śmierci swego syna. Ten jednak nie wywiązuje się z powierzonego mu zadania. Z pomocą sprytnej oszustki Meg Coburn (Mira Sorvino), chce wrócić do ojczystych Chin, by uchronić siebie i rodzinę przed zemstą mocodawcy. Pan Wei wysyła w ślad za nim armię uzbrojonych po zęby zabójców. Obie strony zdecydowane są walczyć na śmierć i życie, więc dochodzi do regularnej wojny, w której gra toczy się o najwyższą stawkę.\r \"Zabójczy Układ\" to widowiskowy film akcji, który trzyma w napięciu od pierwszej do ostatniej sceny.  [opis dystrybutora dvd]",
+"overviewEn": "Hired assassin John Lee is asked by Chinatown crime boss Terence Wei to murder the young son of policeman Stan Zedkov. Lee has the boy in his sights, but his conscience gets the better of him, and he spares the child's life. Afraid that Wei will take revenge on his family in China, Lee seeks out expert forger Meg Coburn to obtain the passport he needs to get out of the country, but a band of replacement killers is soon on his trail.",
+"popularity": 5.4,
+"title": "Zabójczy Układ",
+"titleEn": "The Replacement Killers",
+"tmdbRating": 6.3,
+"trailerKey": "_tZWcpRRgHs"
 }
 },
 "movie:1170747": {
@@ -9170,7 +9228,7 @@
 }
 },
 "movie:1197662": {
-"at": "2026-12-12T20:41:38.281896+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/v6sq8i4CWlucGMUrz1pXgiCntOt.jpg",
 "genres": [
@@ -9181,7 +9239,7 @@
 "kind": "movie",
 "overview": "Amerykańska para zabiera swoją 10-letnią córkę, Claire, do hotelu jej dziadka Lawrence'a w Dolomitach we Włoszech. Zazwyczaj przyjeżdżają na Boże Narodzenie, ale w tym roku jest sierpień. Faktem jest, że się rozstają, a gdy Claire zdaje sobie sprawę, że w tym roku nie będzie rodzinnych świąt, nalega, aby wszyscy przyjechali na święta w sierpniu. Claire, w zmowie ze swoim dziadkiem, planuje działania, które mają na celu ponowne zjednoczenie jej rodziców.",
 "overviewEn": "An American couple bring their 10 year old daughter, Claire, to her grandfather Lawrence's hotel in The Dolomites, Italy. They usually come for Christmas but this year it’s August. The fact is they are breaking up, and once Claire realizes there’s not going to be a family Christmas this year, she insists on everyone making it out for Christmas in August. Claire, in collusion with her grandfather, plan activities that are designed to re-unite her parents.",
-"popularity": 2.71,
+"popularity": 2.66,
 "title": "Gwiazdka w środku lata",
 "titleEn": "A Sudden Case of Christmas",
 "tmdbRating": 5.7,
@@ -9759,7 +9817,7 @@
 }
 },
 "movie:1211472": {
-"at": "2026-11-12T21:49:59.131477+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/s1PW2xCJPehFP4J5YNkg8GecBU7.jpg",
 "genres": [
@@ -9770,8 +9828,8 @@
 "imdbId": "tt28082769",
 "kind": "movie",
 "overview": "Podczas Igrzysk Olimpijskich w Monachium w 1972 roku amerykańska ekipa komentatorska musiała zrelacjonować kryzys związany z zakładnikami, w który zaangażowani byli izraelscy sportowcy.",
-"overviewEn": "During the 1972 Munich Olympics, an American sports broadcasting crew finds itself thrust into covering the hostage crisis involving Israeli athletes.",
-"popularity": 3.74,
+"overviewEn": "During the 1972 Munich Olympics, a hostage crisis pushes legendary TV executive Roone Arledge to thrust an untested sports producer, Geoff Mason, into the spotlight of breaking news coverage.",
+"popularity": 2.45,
 "title": "5 września",
 "titleEn": "September 5",
 "tmdbRating": 7.0,
@@ -10364,7 +10422,7 @@
 }
 },
 "movie:1226699": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/opubkXrPWbXKXIv8hBsiamTmKoM.jpg",
 "genres": [
@@ -10425,7 +10483,7 @@
 }
 },
 "movie:1227739": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
 "genres": [
@@ -11114,7 +11172,7 @@
 }
 },
 "movie:1242265": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/edQ6H75xr7yrtgDY8YBAtDY2mhg.jpg",
 "genres": [
@@ -11775,6 +11833,26 @@
 "trailerKey": null
 }
 },
+"movie:1255718": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/yMpLgrUs5AILPQwXO2eMtgEEar0.jpg",
+"genres": [
+18,
+10749,
+80
+],
+"imdbId": "tt27550504",
+"kind": "movie",
+"overview": "Młody policjant pod przykrywką ma tropić mężczyzn, lecz wszystko się komplikuje, gdy zakochuje się w jednym z podejrzanych.",
+"overviewEn": "In 1990s New York, an undercover police officer receives an assignment to lure and arrest gay men. However, he's surprised to discover a scintillating connection with one of his targets. As their secret connection deepens and internal pressure to deliver arrests intensifies, he finds himself torn between duty and desire.",
+"popularity": 2.58,
+"title": "W ukryciu",
+"titleEn": "Plainclothes",
+"tmdbRating": 7.3,
+"trailerKey": "1TTFDF9i0PY"
+}
+},
 "movie:1255775": {
 "at": "2026-11-07T11:43:12.383621+00:00",
 "meta": {
@@ -12094,7 +12172,7 @@
 }
 },
 "movie:1263337": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
 "genres": [
@@ -12209,7 +12287,7 @@
 }
 },
 "movie:1266800": {
-"at": "2026-11-16T13:36:17.243003+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/raTby3MY67GCHiF1S0VSwq01fds.jpg",
 "genres": [
@@ -12220,7 +12298,7 @@
 "kind": "movie",
 "overview": "Dwunastoletnia Sun wyrusza na Saharę, by rozwikłać sekret starej legendy opowiadanej przez dziadka. Na miejscu poznaje prawdziwe losy chłopca, który w wieku dwóch lat zaginął podczas potężnej burzy piaskowej. Pozostawiony na pastwę pustyni, zostaje cudownie ocalony przez stadko strusi. Spędza z nimi następne dziesięć lat, ucząc się przetrwania i dorastając z dala od ludzi. Jego największym przyjacielem i towarzyszem zabaw jest fenek – wielkouchy lisek pustyni. Chłopiec uczy się komunikować ze zwierzętami, a dzika natura staje się jego domem. To opowieść o niezwykłej więzi, która potrafi narodzić się nawet w najbardziej nieoczekiwanych miejscach.",
 "overviewEn": "14-year-old Sun has written and successfully published a story based on an incredible story told by her late grandfather about a wild child called Hadara, who is saved by a group of ostriches when he becomes separated from his family in a storm, and is then raised in the desert amid a host of wild animals, including his best friend, a desert fox. When Sun is invited to travel to the Sahara by a local community who has heard about her book, she meets Kharouba, a Nomad girl of her own age, and realizes there may be much more to Hadara than just a character in a bedtime story.",
-"popularity": 4.74,
+"popularity": 2.55,
 "title": "Księga pustyni",
 "titleEn": "The Desert Child",
 "tmdbRating": 7.3,
@@ -12483,7 +12561,7 @@
 }
 },
 "movie:1273221": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
 "genres": [
@@ -12538,6 +12616,26 @@
 "trailerKey": "Weq2PtC73Ew"
 }
 },
+"movie:127380": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/wijltj1toRcicHlCn8Cpsp4yPXe.jpg",
+"genres": [
+12,
+16,
+10751
+],
+"imdbId": "tt2277860",
+"kind": "animation",
+"overview": "Dory jest uroczą rybką, którą cierpi na pewną przypadłość - brak pamięci krótkotrwałej. Gdy była mała, kochający rodzice z całych sił starali się ustrzec ją przed niebezpieczeństwem. Pewnego dnia jednak Dory wpadła w prąd oceaniczny, który porwał ją w nieznane. Teraz próbuje przypomnieć sobie swoją przeszłość i odnaleźć rodziców. Wyrusza do Kalifornii, a pomagają jej w tym przyjaciele: błazenek Marlin i jego synek Nemo, zgryźliwa ośmiornica Hank, narwalowaty Bailey, przekonany o tym, że cierpi na zaburzenia echolokacji, i Nadzieja, rekin wielorybi z wadą wzroku.",
+"overviewEn": "Dory is reunited with her friends Nemo and Marlin in the search for answers about her past. What can she remember? Who are her parents? And where did she learn to speak Whale?",
+"popularity": 8.23,
+"title": "Gdzie jest Dory",
+"titleEn": "Finding Dory",
+"tmdbRating": 7.0,
+"trailerKey": "zpy1ryOegfc"
+}
+},
 "movie:1274214": {
 "at": "2026-12-04T05:55:24.114685+00:00",
 "meta": {
@@ -12580,7 +12678,7 @@
 }
 },
 "movie:1275779": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
 "genres": [
@@ -12884,7 +12982,7 @@
 }
 },
 "movie:1282159": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
 "genres": [
@@ -12920,7 +13018,7 @@
 }
 },
 "movie:1283515": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
 "genres": [
@@ -12939,7 +13037,7 @@
 }
 },
 "movie:1283671": {
-"at": "2026-12-20T19:18:25.856183+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/u8Q09sSvPMWlst3MB2XX48ex1H9.jpg",
 "genres": [
@@ -12950,8 +13048,8 @@
 "imdbId": "tt33335204",
 "kind": "movie",
 "overview": "Czterdziestopięcioletni Adam prowadzi skromne, uporządkowane życie, będąc właścicielem schroniska dla psów. Większość czasu spędza ze swoim najlepszym przyjacielem Frankiem oraz wymagającym, ale życzliwym ojcem (Gilles Renaud). Pozory potrafią mylić, bo nadwrażliwy mężczyzna jest na skraju depresji, ukrywając swoje egzystencjalne lęki. W dużej mierze są one związane z kondycją naszej planety. Adama przytłacza myśl, że zmiany klimatyczne osiągnęły punkt krytyczny i nie ma już od niego odwrotu. Oprócz przepisanych przez psychiatrę leków, mężczyzna decyduje się spróbować solarnej lampy terapeutycznej, która ma poprawić jego samopoczucie. Dzwoniąc na infolinię pomocy technicznej, poznaje Tinę. Pogodną kobietę, której głos łagodzi wszystkie jego zmartwienia. To nieoczekiwane telefoniczne spotkanie zmienia wszystko…",
-"overviewEn": "A kennel owner, grappling with climate anxiety, falls in love with a customer service rep over the phone. Amid a natural disaster, he embarks on an adventurous, bilingual romantic journey to find her.",
-"popularity": 2.86,
+"overviewEn": "Adam is a kind-hearted kennel-owner. Hypersensitive and borderline depressed, he hides his existential fears from his affection-avoidant father, and lets his young assistant take advantage of his good nature. To help combat his eco-anxiety, Adam orders a therapeutic solar lamp. Through the lamp’s supplier’s technical support line, he meets Tina, a radiant woman with a voice that soothes all of his worries. This unexpected encounter changes everything: Earth trembles, and hearts explode…It’s love!",
+"popularity": 2.32,
 "title": "Miłość w czasach apokalipsy",
 "titleEn": "Peak Everything",
 "tmdbRating": null,
@@ -12959,7 +13057,7 @@
 }
 },
 "movie:1284046": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
 "genres": [
@@ -12999,7 +13097,7 @@
 }
 },
 "movie:1284186": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/12kgv64tdeBHGCtTsZAb7nNaJX5.jpg",
 "genres": [
@@ -13805,7 +13903,7 @@
 }
 },
 "movie:1306884": {
-"at": "2026-11-15T20:23:02.056756+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
 "genres": [
@@ -13817,7 +13915,7 @@
 "kind": "movie",
 "overview": "Jest rok 1939. Świat pogrąża się w chaosie. Tysiące Polaków, przetrzymywanych przez Rosjan w dawnym klasztorze, poddawane są brutalnej indoktrynacji. Ambitny agent wroga stawia sobie za punkt honoru złamanie oporu jednego z nich. To młody pianista światowej sławy, cieszący się szacunkiem współosadzonych. Jego kapitulacja może skutkować przeciągnięciem wielu innych na stronę przeciwnika. Rozpoczyna się podstępna gra, pełna wyrafinowanych manipulacji, gróźb i obietnic. Czy młody artysta, kochający ojciec i mąż, może wygrać pojedynek z agentem, za którym stoi potęga i perfidia rosyjskiego systemu?",
 "overviewEn": "The year is 1939. The world is falling into chaos. Thousands of Poles, held by the Russians in a former monastery, are subjected to brutal indoctrination. An ambitious enemy agent makes it a point of honour to break the resistance of one of them. He is a young, world-famous pianist, respected by his fellow prisoners. His capitulation may result in winning many others over to the enemy's side. An insidious game begins, full of sophisticated manipulation, threats and promises. Can the young artist, a loving father and husband, win a duel with an agent backed by the power and perfidy of the Russian system?",
-"popularity": 1.24,
+"popularity": 1.02,
 "title": "Pojedynek",
 "titleEn": "Gorky Resort",
 "tmdbRating": null,
@@ -13862,7 +13960,7 @@
 }
 },
 "movie:1307373": {
-"at": "2026-11-22T21:01:57.442934+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/qLp9td9ZfOe7G6wHhrepKtIH5Qe.jpg",
 "genres": [
@@ -13874,7 +13972,7 @@
 "kind": "movie",
 "overview": "Nadzieje Taylora na nowy początek po zwolnieniu warunkowym zostają zniweczone przez przybycie współwięźnia Dee. Gdy Dee bierze Taylora pod swoje skrzydła, brutalny atak wystawia ich więź na próbę, zmuszając Taylora do wyboru między ochroną Dee a własnymi szansami na wolność.",
 "overviewEn": "Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.",
-"popularity": 9.12,
+"popularity": 4.64,
 "title": "Więzień",
 "titleEn": "Wasteman",
 "tmdbRating": 7.4,
@@ -14224,9 +14322,9 @@
 }
 },
 "movie:1315303": {
-"at": "2026-11-07T11:43:12.383621+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
-"backdropPath": "/d5C5Wsx4fnMRA0tj9BK1kTPcgQe.jpg",
+"backdropPath": "/9uakM2woks0JV8HKIc4oatIVS88.jpg",
 "genres": [
 27,
 53
@@ -14235,7 +14333,7 @@
 "kind": "movie",
 "overview": "Gdy Lucy Pinborough wraca na Hawaje po pierwszym roku studiów, marzy o beztroskich wakacjach w gronie przyjaciół: Hannah, Kate i Nicka, a także swojej siostry Erin oraz ukochanego pupila rodziny - szympansa Bena. Ponieważ ich ojciec Adam zostaje pilnie wezwany w sprawach służbowych, Lucy i dziewczyny planują odpocząć przy basenie w rodzinnym domu - luksusowej posiadłości położonej na klifie. Łagodny Ben, wychowywany jak członek rodziny cieszy się z powrotu Lucy. Wkrótce jednak szympans zaczyna zachowywać się w sposób niepokojąco agresywny. Gdy jego wrogość narasta, Lucy zbyt późno uświadamia sobie, że z Benem dzieje się coś bardzo złego.",
 "overviewEn": "College student Lucy and her friends spend their vacation at her family's home in Hawaii, which includes her pet chimpanzee, Ben. However, when Ben contracts rabies after being bitten by a rabid animal, the group must fight for their lives in order to avoid the now-violent chimp.",
-"popularity": 8.28,
+"popularity": 5.98,
 "title": "Szympans",
 "titleEn": "Primate",
 "tmdbRating": 6.4,
@@ -14243,7 +14341,7 @@
 }
 },
 "movie:1315772": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
 "genres": [
@@ -15076,7 +15174,7 @@
 }
 },
 "movie:1339175": {
-"at": "2026-12-12T20:41:38.281896+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/VhBMTmRt7lFKddjCqFTe0jRa1E.jpg",
 "genres": [
@@ -15086,10 +15184,10 @@
 "kind": "movie",
 "overview": "Koniec lat 70., gdzieś na Morzu Śródziemnym: Marcos Timoleon, potentat finansowy, organizuje wystawne, ekstrawaganckie przyjęcie urodzinowe dla Sofii na swojej ekskluzywnej prywatnej wyspie. Przyjęcie to doskonały pretekst dla różnych osób z jego życia, by zwrócić się do niego z własnymi planami.",
 "overviewEn": "The late 1970s, somewhere in the Mediterranean: Marcos Timoleon, a tycoon, is throwing a lavish, extravagant birthday party for Sofia on his exclusive private island. The party is a perfect excuse for various people in his life to approach him with their own agendas.",
-"popularity": 4.21,
-"title": "The Birthday Party",
-"titleEn": null,
-"tmdbRating": 6.0,
+"popularity": 1.59,
+"title": "Urodziny",
+"titleEn": "The Birthday Party",
+"tmdbRating": 5.9,
 "trailerKey": "LeSzEsiVu4g"
 }
 },
@@ -15194,7 +15292,7 @@
 }
 },
 "movie:1339713": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
 "genres": [
@@ -15290,7 +15388,7 @@
 }
 },
 "movie:1341138": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
 "genres": [
@@ -15501,6 +15599,27 @@
 "titleEn": "A Life Among Elephants",
 "tmdbRating": null,
 "trailerKey": "nT2Nml6E5o0"
+}
+},
+"movie:135397": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/dF6FjTZzRTENfB4R17HDN20jLT2.jpg",
+"genres": [
+12,
+878,
+53,
+28
+],
+"imdbId": "tt0369610",
+"kind": "movie",
+"overview": "Przed 22 laty John Hammond zamarzył o parku rozrywki, którego goście staną oko w oko z żywymi dinozaurami. Teraz Jurassic World przyjmuje dziesiątki tysięcy gości dziennie, ale wśród atrakcji parku pojawia się niebezpieczeństwo: agresywny, genetycznie zmodyfikowany dinozaur wymykający się wszelkiej kontroli. Gdy na wyspie wybucha chaos, i Claire muszą pospiesznie przywrócić porządek, by pobyt w parku nie zamienił się w szkołę przetrwania.",
+"overviewEn": "Twenty-two years after the events of Jurassic Park, Isla Nublar now features a fully functioning dinosaur theme park, Jurassic World, as originally envisioned by John Hammond.",
+"popularity": 14.56,
+"title": "Jurassic World",
+"titleEn": null,
+"tmdbRating": 6.7,
+"trailerKey": "aJJrkyHas78"
 }
 },
 "movie:1356071": {
@@ -15787,7 +15906,7 @@
 }
 },
 "movie:1363387": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/7NUx7bQAD4lo9yMDbprvIblhWo2.jpg",
 "genres": [
@@ -16146,7 +16265,7 @@
 }
 },
 "movie:1368314": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
 "genres": [
@@ -16283,7 +16402,7 @@
 }
 },
 "movie:137113": {
-"at": "2026-12-18T19:44:27.980794+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/4V1yIoAKPMRQwGBaSses8Bp2nsi.jpg",
 "genres": [
@@ -16294,7 +16413,7 @@
 "kind": "movie",
 "overview": "Niedaleka przyszłość. Nieznana rasa obcych atakuje Ziemię, niszcząc miasta i zabijając miliony ludzi. Wojska z całego świata łączą siły, by wspólnie walczyć najeźdźcą.  Podpułkownik Bill Cage, który nigdy wcześniej nie uczestniczył w prawdziwej walce, bez odpowiedniego przygotowania i słabo wyposażony, zostaje rzucony na pierwsza linię. Po kilku minutach ginie, chwilę wcześniej jednak udaje mu się zabić jednego z obcych. W niewyjaśniony sposób ożywa znów na początku owego przeklętego dnia, znowu idzie do walki, ginie, znowu ożywa... Za każdym razem Cage jest jednak mądrzejszy, bardziej doświadczony i bezwzględny dla wroga. Wraz z Ritą Vrataski, żołnierzem sił specjalnych, która zabiła więcej kosmitów, niż ktokolwiek inny, z każdą kolejną walką zbliżają się do poznania sposobu na ostateczne pokonanie wroga.",
 "overviewEn": "Major Bill Cage is an officer who has never seen a day of combat when he is unceremoniously demoted and dropped into combat. Cage is killed within minutes, managing to take an alpha alien down with him. He awakens back at the beginning of the same day and is forced to fight and die again... and again - as physical contact with the alien has thrown him into a time loop.",
-"popularity": 16.19,
+"popularity": 16.9,
 "title": "Na skraju jutra",
 "titleEn": "Edge of Tomorrow",
 "tmdbRating": 7.6,
@@ -16455,7 +16574,7 @@
 }
 },
 "movie:1375441": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
 "genres": [
@@ -16777,7 +16896,7 @@
 }
 },
 "movie:1380417": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg",
 "genres": [
@@ -17353,7 +17472,7 @@
 }
 },
 "movie:1393056": {
-"at": "2026-12-19T19:05:51.933993+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/wFpNYYrdUsx4h5HzjBCWqr9yL6K.jpg",
 "genres": [
@@ -17363,7 +17482,7 @@
 "kind": "movie",
 "overview": "Nastolatkowie bezceremonialnie wchodzą na teren opuszczonego parku rozrywki Mickey's Playhouse, gdzie muszą zmierzyć się z mroczną historią i osobistymi lękami. Ich przygoda z dreszczykiem emocji przybiera przerażający obrót, a nastroje mieszkańców ulegają pogorszeniu.",
 "overviewEn": "Teens trespass deserted Mickey's Playhouse amusement park, confronting dark history and personal fears as thrill-seeking turns harrowing amid lingering spirits.",
-"popularity": 0.91,
+"popularity": 0.92,
 "title": "Mordercza mysz",
 "titleEn": "Mickey's Slayhouse",
 "tmdbRating": 5.9,
@@ -17487,7 +17606,7 @@
 }
 },
 "movie:1397364": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/baIjN7xPyw2In1CuHACTgzcsF20.jpg",
 "genres": [
@@ -17810,7 +17929,7 @@
 }
 },
 "movie:1405769": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/swiSakxuCsfEsReLf6eX9h6RxRW.jpg",
 "genres": [
@@ -18101,7 +18220,7 @@
 }
 },
 "movie:1419406": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg",
 "genres": [
@@ -18409,7 +18528,7 @@
 }
 },
 "movie:1429520": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/tYT4DdVw1utDPE4QIsBHxlKHai8.jpg",
 "genres": [
@@ -18444,6 +18563,24 @@
 "titleEn": "Can Elon Musk Rule the World?",
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"movie:143049": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/3misyCAXrCVLg2S6M42Pj0iTyPZ.jpg",
+"genres": [
+35
+],
+"imdbId": "tt1067765",
+"kind": "movie",
+"overview": "Amy (Emma Roberts) ukończyła college, wierząc, że jej przeznaczeniem jest zostać wielką poetką. Niepowodzenia zmuszają ją jednak do odłożenia realizacji planów i znalezienia źródła utrzymania. Wkrótce dziewczyna zatrudnia się w sklepie dla dorosłych.",
+"overviewEn": "Amy, a naive college graduate who believes she's destined to be a great poet, begrudgingly accepts a job at a sex shop while she pursues a mentorship with reclusive writer Rat Billings.",
+"popularity": 2.47,
+"title": "Tylko dla dorosłych",
+"titleEn": "Adult World",
+"tmdbRating": 6.0,
+"trailerKey": "yrHVFpdOetY"
 }
 },
 "movie:1430593": {
@@ -18581,7 +18718,7 @@
 }
 },
 "movie:1437696": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
 "genres": [
@@ -18923,7 +19060,7 @@
 }
 },
 "movie:1450527": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jAOpZDgy4eMY6o6oGdUiXk4SqvE.jpg",
 "genres": [
@@ -19255,7 +19392,7 @@
 }
 },
 "movie:1457866": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
 "genres": [
@@ -19596,7 +19733,7 @@
 }
 },
 "movie:1465063": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
 "genres": [
@@ -19766,7 +19903,7 @@
 }
 },
 "movie:1469342": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
 "genres": [
@@ -20145,7 +20282,7 @@
 }
 },
 "movie:1476706": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/3FK6TTwDooFqpXsqA3adxiYlV3D.jpg",
 "genres": [
@@ -20163,7 +20300,7 @@
 }
 },
 "movie:1476746": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/lpk0MwAn0UA3qCy9Iub4xMe15gv.jpg",
 "genres": [
@@ -20240,7 +20377,7 @@
 }
 },
 "movie:1477712": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
 "genres": [
@@ -20337,7 +20474,7 @@
 }
 },
 "movie:1480574": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
 "genres": [
@@ -20643,7 +20780,7 @@
 }
 },
 "movie:1487852": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/hP2fwUHdm7AP64GU5lkn5BYsBsz.jpg",
 "genres": [
@@ -21008,6 +21145,24 @@
 "popularity": 0.41,
 "title": "49 Miles More",
 "titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
+}
+},
+"movie:1501523": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/xGGLRAl3nue0G0uzaIG4CI8DNOR.jpg",
+"genres": [
+35
+],
+"imdbId": "tt37741089",
+"kind": "movie",
+"overview": "Kiedy 35-letnia Fanny dowiaduje się, że jest w ciąży, ma tylko jedną obsesję: opuścić dom ojca, w którym mieszka z mężem Virgilem, i znaleźć mieszkanie. Wpada w pułapkę zastawioną przez kobietę udającą umierającą, elegancką Madame Massenę, która sprzedaje jej mieszkanie za dożywotnią rentę. Gdy tylko Fanny odkrywa oszustwo, dochodzi do pojedynku między kobietami…",
+"overviewEn": "Fanny, 30 years old and pregnant, is exhausted from living with her father alongside Virgil, her partner who’s a master of procrastination. When she stumbles upon a rent-to-own listing for a charming Parisian apartment with vintage appeal, she begins to believe she’s found her chance to finally turn her life around. But the saleswoman, Masséna, is far from fitting the image of a fragile, dying property owner. Determined to seize what she sees as her chance at independence, Fanny launches into a ruthless war against the woman she perceives as a calculating con artist.",
+"popularity": 2.64,
+"title": "Naciągaczka",
+"titleEn": "The Con Artist",
 "tmdbRating": null,
 "trailerKey": null
 }
@@ -21448,7 +21603,7 @@
 }
 },
 "movie:1515899": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg",
 "genres": [
@@ -21711,7 +21866,7 @@
 }
 },
 "movie:1523071": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/bYDf1zMoDyQMaXBXjtaZd33GrYd.jpg",
 "genres": [
@@ -21784,6 +21939,24 @@
 "titleEn": "Boogeyman 3",
 "tmdbRating": 5.2,
 "trailerKey": "4FBrn8VW3bE"
+}
+},
+"movie:1527265": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/cwuuLcP523zV9bC5Md0DDNj1325.jpg",
+"genres": [
+878
+],
+"imdbId": "tt33317797",
+"kind": "movie",
+"overview": "Gdy niezwykły rozbłysk słoneczny wymazuje wszelkie wspomnienia, Thalía musi na nowo odkryć, kim jest, i odnaleźć swoją zaginioną córkę w świecie pełnym chosu.",
+"overviewEn": "After an unusual solar flare erases all memories, Thalía must rediscover who she is and find her lost daughter in a chaotic new world.",
+"popularity": 0.66,
+"title": "Borealis",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
 }
 },
 "movie:152737": {
@@ -21865,7 +22038,7 @@
 }
 },
 "movie:1528901": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/hqBXSwSypl9KTv8t2tr21vtWDhw.jpg",
 "genres": [
@@ -22915,7 +23088,7 @@
 }
 },
 "movie:1562642": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
 "genres": [
@@ -23802,7 +23975,7 @@
 }
 },
 "movie:1590613": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9rZVlvA5Nk3SA4GJk1ySUbZLtTg.jpg",
 "genres": [
@@ -23976,7 +24149,7 @@
 }
 },
 "movie:1596249": {
-"at": "2026-12-20T19:18:25.856183+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/dEu8lwu4q6k3m8xOLxGJzYoxjix.jpg",
 "genres": [
@@ -23988,7 +24161,7 @@
 "kind": "movie",
 "overview": "Haru i Luis uwielbiają rywalizować na tokijskiej scenie tańca towarzyskiego. Ale po tragedii Haru wycofuje się i izoluje. Kiedy przyjaciele namawiają ją do powrotu do studia, zaczyna się zakochiwać w nowym instruktorze. Musi stawić czoła temu, co przyniesie przyszłość, gdy iskry będą się sypać.",
 "overviewEn": "After a tragedy drives a competitive ballroom dancer into isolation, she is coaxed back to the studio, where an infatuation with a new instructor forces her to confront unexpected feelings and new possibilities.",
-"popularity": 5.9,
+"popularity": 4.62,
 "title": "Ha-chan, Shake Your Booty!",
 "titleEn": "Ha-Chan, Shake Your Booty!",
 "tmdbRating": null,
@@ -24271,7 +24444,7 @@
 }
 },
 "movie:1599220": {
-"at": "2026-12-06T22:21:53.832627+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/fUzcmu7zqpDlmiR91MTu8lb3DaC.jpg",
 "genres": [
@@ -24281,8 +24454,8 @@
 "imdbId": "tt39298331",
 "kind": "movie",
 "overview": "W absurdalnym świecie, gdzie posiadanie dzieci wymaga fizycznych poświęceń, a stres dosłownie zabija, stroiciel fortepianów Samuel przekonuje się, że szczęście nie przychodzi łatwo.",
-"overviewEn": "When people literally explode from emotional overload, grief is just the beginning. A wildly surrealist charade in which a bereaved man, his friend and mother spiral through village life.",
-"popularity": 1.4,
+"overviewEn": "In a world where children are cooked from the finest parts of their parents, piano tuner Samuel longs for a family. His unspoken desire builds unbearable pressure, until his wife eventually literally explodes from stress. As Samuel struggles to regain control of his life, his mother steps in with a radical solution: a magical fertility jam that promises a new beginning.",
+"popularity": 1.2,
 "title": "Daremny hołd dla matczynej miłości",
 "titleEn": "A Messy Tribute to Motherly Love",
 "tmdbRating": null,
@@ -24554,7 +24727,7 @@
 }
 },
 "movie:1612018": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg",
 "genres": [
@@ -24784,7 +24957,7 @@
 }
 },
 "movie:1620334": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
 "genres": [
@@ -26284,6 +26457,26 @@
 "trailerKey": null
 }
 },
+"movie:168259": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/ehzI1mVcnHqB58NqPyQwpMqcVoz.jpg",
+"genres": [
+28,
+80,
+53
+],
+"imdbId": "tt2820852",
+"kind": "movie",
+"overview": "Tej prędkości, tej wściekłości nigdy dość! Dominic Toretto Brian O'Conner, Letty Ortiz i inni szybcy i wściekli wracają na ekrany kin. Za każdym razem twórcy filmu starają się przebić efekty poprzedniej części, tak będzie i tym razem - zwłaszcza że motywem przewodnim filmu będzie zemsta. Tyle, że ta nie będzie słodka, a wyrafinowana, brutalna i skuteczna - Deckard Shaw planuje pomścić śmierć brata – Owena. W filmie po raz ostatni zobaczymy Paula Walkera.",
+"overviewEn": "Deckard Shaw seeks revenge against Dominic Toretto and his family for his comatose brother.",
+"popularity": 12.03,
+"title": "Szybcy i wściekli 7",
+"titleEn": "Furious 7",
+"tmdbRating": 7.2,
+"trailerKey": "B3Ms2yFvus0"
+}
+},
 "movie:1685055": {
 "at": "2026-12-12T20:41:38.281896+00:00",
 "meta": {
@@ -26399,7 +26592,7 @@
 }
 },
 "movie:1690098": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
 "genres": [
@@ -26979,6 +27172,27 @@
 "trailerKey": null
 }
 },
+"movie:172": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/y0klN15XPVyYtd4P7HYecgJXSsZ.jpg",
+"genres": [
+878,
+28,
+12,
+53
+],
+"imdbId": "tt0098382",
+"kind": "movie",
+"overview": "Data Gwiezdna 8454.130. Kapitan Kirk musi stawić czoła dwóm wyzwaniom - wspinaczce na El Captain w Parku Yosemite i nauczeniu Spocka obozowych piosenek. Wakacje zostają jednak nagle przerwane, gdy zdradziecki Wulkanita porywa Enterprise wraz z załogą i wyrusza w podróż ku ostatecznej granicy, chcąc odkryć największy sekret wszechświata.  Gwiazdy \"Star Trek\" wracają w jednej z najbardziej zdumiewającej podróży w swojej historii - wraz nimi dreszcz emocji i zabawa, za którymi fani tak przepadają. Zapnijcie więc pasy - czeka Was skok w nieznane, który dostarczy Wam niezapomnianych wrażeń. Ten film to duchowa odyseja i kosmiczna przygoda w jednym.",
+"overviewEn": "A renegade Vulcan with a startling secret hijacks the U.S.S. Enterprise in order to find a mythical planet.",
+"popularity": 4.54,
+"title": "Star Trek V: Ostateczna granica",
+"titleEn": "Star Trek V: The Final Frontier",
+"tmdbRating": 5.7,
+"trailerKey": "6dxp_4bB2sA"
+}
+},
 "movie:1721121": {
 "at": "2026-12-09T18:55:04.553782+00:00",
 "meta": {
@@ -27351,6 +27565,26 @@
 "trailerKey": null
 }
 },
+"movie:1734": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/7s7WkAFPBsMTprYMbqbgKoppQsR.jpg",
+"genres": [
+12,
+28,
+14
+],
+"imdbId": "tt0209163",
+"kind": "movie",
+"overview": "Jest rok 1933. Kapitan Legii Cudzoziemskiej Rick O'Connell i badaczka Egiptu Evelyn pobrali się i mieszkają w Londynie z synem Aleksem. Przechowywana w muzeum mumia kapłana Imhotepa ożywa. W tym samym czasie z trwającego setki lat snu zostaje obudzony król Skorpion. Obie złe moce dążą do objęcia panowania nad światem. Skorpion jest potężniejszy od Imhotepa. Kapłan może pokonać króla tylko za pomocą przedmiotu, który przypadkiem znalazł się w rękach Aleksa. Chłopiec zostaje porwany. Aby ratować syna, Rick i Evelyn wyruszają do Egiptu.",
+"overviewEn": "Rick and Evelyn O’Connell, along with their 8-year-old son Alex, discover the key to the legendary Scorpion King’s might: the fabled Bracelet of Anubis. Unfortunately, a newly resurrected Imhotep has designs on the bracelet as well, and isn’t above kidnapping its new bearer, Alex, to gain control of Anubis’s otherworldly army.",
+"popularity": 11.39,
+"title": "Mumia powraca",
+"titleEn": "The Mummy Returns",
+"tmdbRating": 6.4,
+"trailerKey": "ptmLrNpmcBo"
+}
+},
 "movie:1735": {
 "at": "2026-12-23T20:38:45.742328+00:00",
 "meta": {
@@ -27545,7 +27779,7 @@
 }
 },
 "movie:1742458": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
 "genres": [
@@ -28142,6 +28376,25 @@
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"movie:177677": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/vYIUN5rrCncHFY8WvcuXQlM4hk5.jpg",
+"genres": [
+28,
+12
+],
+"imdbId": "tt2381249",
+"kind": "movie",
+"overview": "Po zamknięciu przez CIA ich elitarnej jednostki, agent Ethan Hunt i jego zespół muszą wyjść zwycięsko z wyścigu z czasem i powstrzymać Syndykat - śmiertelnie niebezpieczną organizację byłych agentów, którzy zdradzili swoich dawnych mocodawców. By zapobiec globalnemu zagrożeniu, Ethan musi połączyć siły z nieuchwytną agentką, której lojalność nie jest oczywista i przeprowadzić najbardziej brawurową misję w swojej dotychczasowej karierze.",
+"overviewEn": "Ethan and team take on their most impossible mission yet—eradicating 'The Syndicate', an International and highly-skilled rogue organization committed to destroying the IMF.",
+"popularity": 11.59,
+"title": "Mission: Impossible - Rogue Nation",
+"titleEn": null,
+"tmdbRating": 7.2,
+"trailerKey": "F-qBD17wwrQ"
 }
 },
 "movie:1777376": {
@@ -29207,6 +29460,46 @@
 "trailerKey": null
 }
 },
+"movie:181808": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/5Iw7zQTHVRBOYpA0V6z0yypOPZh.jpg",
+"genres": [
+12,
+28,
+878
+],
+"imdbId": "tt2527336",
+"kind": "movie",
+"overview": "Rey po odnalezieniu Luke'a Skywalkera postanawia szkolić się pod jego okiem, by zostać Mistrzem Jedi. Nie wszystko jednak układa się po jej myśli. Dodatkowo Kylo Ren kierowany rządzą zemsty staje na czele Najwyższego Porządku, by raz na zawsze unicestwić Ruch Oporu. W tej trudnej chwili Rey, Luke, Finn oraz Poe Dameron będą musieli połączyć siły, by powstrzymać ciemną stronę Mocy.",
+"overviewEn": "Rey develops her newly discovered abilities with the guidance of Luke Skywalker, who is unsettled by the strength of her powers. Meanwhile, the Resistance prepares to do battle with the First Order.",
+"popularity": 20.04,
+"title": "Gwiezdne wojny Część VIII: Ostatni Jedi",
+"titleEn": "Star Wars: The Last Jedi",
+"tmdbRating": 6.7,
+"trailerKey": "IcF-cPP5_1E"
+}
+},
+"movie:181812": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/auJKGst3vXpJozHZh4nMFs0xWIU.jpg",
+"genres": [
+12,
+28,
+878
+],
+"imdbId": "tt2527338",
+"kind": "movie",
+"overview": "Lucasfilm i reżyser J.J. Abrams raz jeszcze łączą siły, aby zabrać widzów w spektakularną podróż do odległej galaktyki w filmie Gwiezdne wojny: Skywalker. Odrodzenie. Saga rodziny Skywalkerów dobiega końca. Tego po prostu nie można przegapić! Czym zaskoczą w finale twórcy jednej z najbardziej kultowych serii w historii kina? Jaki będzie finał odwiecznej batalii pomiędzy jasną i ciemną stroną mocy?",
+"overviewEn": "The surviving Resistance faces the First Order once again as the journey of Rey, Finn and Poe Dameron continues. With the power and knowledge of generations behind them, the final battle begins.",
+"popularity": 14.63,
+"title": "Gwiezdne wojny Część IX: Skywalker. Odrodzenie",
+"titleEn": "Star Wars: The Rise of Skywalker",
+"tmdbRating": 6.2,
+"trailerKey": "8Qn_spdM5Zg"
+}
+},
 "movie:1818957": {
 "at": "2026-12-06T22:21:53.832627+00:00",
 "meta": {
@@ -29627,7 +29920,7 @@
 }
 },
 "movie:1827575": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
 "genres": [
@@ -30790,6 +31083,26 @@
 "trailerKey": "e0QkbuRaEDc"
 }
 },
+"movie:1892": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/ziECpBRIyclmBNaFSWlvCfsKbMD.jpg",
+"genres": [
+12,
+28,
+878
+],
+"imdbId": "tt0086190",
+"kind": "movie",
+"overview": "Kolejna część wielkiej Gwiezdnej Sagi. Imperium ponownie rośnie w siły. Budowa Drugiej Gwiadzy Śmierci zbliża się ku końcowi. Rebelianci również nie próżnują. Luke Skywalker (Mark Hamill), Leia (Carrie Fisher), Lando Calrissian (Billy Dee Williams) i Chewie (Peter Mayhew) udają się na pustynną Tatooine, aby uwolnić Hana Solo (Harrison Ford) z rąk Jabby Hutta. Rebelianci chcąc jak najszybciej zakończyć rządy Imperatora (Ian McDiarmid), zamierzają nie dopuścić do ukończenia budowy Gwiazdy Śmierci. Dzielą się na dwa oddziały - jeden będzie przeprowadzał akcję dywersyjną na księżycu Endor, a drugi zaatakuje bezpośrednio bazę Imperium. Luke udaje się z Rebeliantami lecącymi na Endor. Przeczuwa, że jego przeznaczeniem jest ponowne zmierzenie się Vaderem. W międzyczasie dowiaduje się, że ma siostrę...",
+"overviewEn": "Luke Skywalker leads a mission to rescue his friend Han Solo from the clutches of Jabba the Hutt, the Emperor prepares to crush the Rebellion with a more powerful Death Star, and the Rebel fleet mounts a massive attack on the space station. Luke Skywalker confronts Darth Vader in a final climactic duel before the evil Emperor.",
+"popularity": 11.41,
+"title": "Gwiezdne wojny: Część VI - Powrót Jedi",
+"titleEn": "Return of the Jedi",
+"tmdbRating": 7.9,
+"trailerKey": "MAW1E3JIQZE"
+}
+},
 "movie:1893": {
 "at": "2026-12-23T20:38:45.742328+00:00",
 "meta": {
@@ -30848,6 +31161,26 @@
 "titleEn": "Star Wars: Episode III - Revenge of the Sith",
 "tmdbRating": 7.5,
 "trailerKey": "5UnjrG_N8hU"
+}
+},
+"movie:1903": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/wwLufumafJojc59hgIamHyJSTO9.jpg",
+"genres": [
+9648,
+10749,
+878
+],
+"imdbId": "tt0259711",
+"kind": "movie",
+"overview": "Tom Cruise gra bogatego \"kobieciarza\", który niespodziewanie zakochuje się w dziewczynie (Penelope Cruz) swojego przyjaciela (Jason Lee). Niestety, w wyniku wypadku samochodowego spowodowanego przez byłą narzeczoną (Cameron Diaz) jego twarz jest całkowicie zmasakrowana. Po operacji plastycznej staje się nowym człowiekiem. Jednakże zbieg tajemniczych okoliczności uświadamia mu, że z jakiś powodów nie ma już kontroli nad własnym życiem.",
+"overviewEn": "David Aames has it all: wealth, good looks and gorgeous women on his arm. But just as he begins falling for the warmhearted Sofia, his face is horribly disfigured in a car accident. That's just the beginning of his troubles as the lines between illusion and reality, between life and death, are blurred.",
+"popularity": 6.99,
+"title": "Vanilla Sky",
+"titleEn": null,
+"tmdbRating": 6.8,
+"trailerKey": "rRUnUbVB-eU"
 }
 },
 "movie:1904": {
@@ -31549,6 +31882,27 @@
 "titleEn": null,
 "tmdbRating": 7.8,
 "trailerKey": "OtuY5bQrDuE"
+}
+},
+"movie:201": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/6z9w8eidKWDDXwZNSVNaRolAYEP.jpg",
+"genres": [
+878,
+28,
+12,
+53
+],
+"imdbId": "tt0253754",
+"kind": "movie",
+"overview": "Obrawszy kurs na galaktykę niespotykanej akcji i przygody kapitan Jean-Luc Picard (Patrick Stewart) i załoga jego krążownika toczy walkę z przerażającym nowym wrogiem... połączonym szokującą więzią z Picardem!  W przeddzień radosnego ślubu Rikera (Jonathan Frakes) i Troi (Marina Sirtis), Picard ma jeszcze jeden powód do świętowania: Romulanie pragną pokoju a kapitan zostaje mianowany emisariuszem Federacji. Ale kiedy Enterprise udaje się w kierunku Imperium Romulanów, czeka nań przebiegły wróg kryjący diaboliczny plan destrukcji i niewyobrażalny sekret, który postawi Picarda w obliczu straszliwego wyzwania.  W filmie wystąpili również: Brent Spiner, LeVar Burton, Michael Dorn, Gates McFadden oraz debiutujący Tom Hardy jako śmiertelny wróg Picarda. „Star Trek: Nemesis\" to dzieło „Ekscytujące! Skrzące pomysłami i nieoczekiwanymi zwrotami akcji od początku do końca filmu!\"",
+"overviewEn": "En route to the honeymoon of William Riker to Deanna Troi on her home planet of Betazed, Captain Jean-Luc Picard and the crew of the U.S.S. Enterprise receives word from Starfleet that a coup has resulted in the installation of a new Romulan political leader, Shinzon, who claims to seek peace with the human-backed United Federation of Planets. Once in enemy territory, the captain and his crew make a startling discovery: Shinzon is human, a slave from the Romulan sister planet of Remus, and has a secret, shocking relationship to Picard himself.",
+"popularity": 4.59,
+"title": "Star Trek: Nemesis",
+"titleEn": null,
+"tmdbRating": 6.3,
+"trailerKey": "TXvCIWWCiFo"
 }
 },
 "movie:201658": {
@@ -33182,6 +33536,25 @@
 "trailerKey": "Lw6GJiGNO74"
 }
 },
+"movie:22804": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/gqR59DjJGr6i8mxRD1VfOzCueTI.jpg",
+"genres": [
+27,
+53
+],
+"imdbId": "tt1233227",
+"kind": "movie",
+"overview": "Gdy wydawało się, że Jigsaw umarł, okazało się, że ma następców. Równie bezwzględnych jak on, ale działających już bez jego filozoficznego imperatywu. Jego spadkobiercą, ogarniętym obsesją zabijania i stosującym także jego metody, stał się detektyw Hoffman (Costas Mandylor). Agenci FBI, zachowując środki ostrożności, próbują zbliżyć się do Hoffmanna, ale ten podejmuje z nimi śmiercionośną grę, wierząc, że jej finał pozwoli zrozumieć światu plan Jigsawa.",
+"overviewEn": "Special Agent Strahm is dead, and Detective Hoffman has emerged as the unchallenged successor to Jigsaw's legacy. However, when the FBI draws closer to Hoffman, he is forced to set a game into motion, and Jigsaw's grand scheme is finally understood.",
+"popularity": 4.3,
+"title": "Piła VI",
+"titleEn": "Saw VI",
+"tmdbRating": 6.3,
+"trailerKey": "iadkoC3aIEs"
+}
+},
 "movie:228092": {
 "at": "2026-11-08T19:40:20.654914+00:00",
 "meta": {
@@ -34407,7 +34780,7 @@
 }
 },
 "movie:251": {
-"at": "2026-12-02T18:52:41.594099+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/6nLdSON3ErniBZTXWG7WRqs5jGz.jpg",
 "genres": [
@@ -34419,7 +34792,7 @@
 "kind": "movie",
 "overview": "Sam i Molly są szczęśliwą, kochającą się parą. Pewnego wieczoru, w drodze powrotnej z teatru, zostają napadnięci i Sam ginie w walce. Zostaje uwięziony w postaci ducha do czasu, aż wyjaśni się, że jego śmierć nie była przypadkiem. Stara się ostrzec Molly przed grożącym jej niebezpieczeństwem, ale jak się okazuje, nie jest to takie łatwe dla ducha...",
 "overviewEn": "After a young man is murdered, his spirit stays behind to warn his lover of impending danger, with the help of a reluctant psychic.",
-"popularity": 9.53,
+"popularity": 9.69,
 "title": "Uwierz w ducha",
 "titleEn": "Ghost",
 "tmdbRating": 7.2,
@@ -35949,6 +36322,26 @@
 "trailerKey": "LYIoEt_mZGY"
 }
 },
+"movie:2758": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/sZhTfYouKM1iV3rVbgIVEQFQogA.jpg",
+"genres": [
+35,
+10751,
+14
+],
+"imdbId": "tt0106220",
+"kind": "movie",
+"overview": "Miłość wisi w powietrzu. Kiedy atmosfera miłości otoczy rodzinę Addamsów, życie biegnie zadziwiająco niezwykłymi drogami. Morticia i Gomez: są porywczy, oddani, szaleni i wstrząśnięci narodzinami nowego potomka Puberta, promieniującego na prawo i lewo słodkimi uśmiechami, rodzinną bladością i pokazującego milutkie malutkie wąsiki. Miłość zainfekowała także wujka Festera, najbardziej niewinnego człowieka, jaki kiedykolwiek istniał. Zapałał on namiętnością do nowej niani Debbie Jelinsky, która miała wiele planów związanych z przyszłością Festera, lecz żaden z nich nie zakładał jego długowieczności. Nawet młoda Wednesday poddając się uniesieniu ogarniającemu całą rodzinę Addamsów, odnajduje pokrewną sobie duszę w najmniej spodziewanym miejscu - na letnim obozie. Świat rodziny Addamsów jest jedyny - trzeba go poznać!",
+"overviewEn": "Siblings Wednesday and Pugsley Addams will stop at nothing to get rid of Pubert, the new baby boy adored by parents Gomez and Morticia. Things go from bad to worse when the new \"black widow\" nanny, Debbie Jellinsky, launches her plan to add Fester to her collection of dead husbands.",
+"popularity": 6.67,
+"title": "Rodzina Addamsów 2",
+"titleEn": "Addams Family Values",
+"tmdbRating": 7.0,
+"trailerKey": "Bb2FTulPpOA"
+}
+},
 "movie:276905": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -36433,9 +36826,9 @@
 }
 },
 "movie:284054": {
-"at": "2026-11-06T20:52:16.000365+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
-"backdropPath": "/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+"backdropPath": "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
 "genres": [
 28,
 12,
@@ -36445,7 +36838,7 @@
 "kind": "movie",
 "overview": "T’Challa (Chadwick Boseman) po śmierci swojego ojca, króla Wakandy, wraca do rodzinnego kraju, by objąć tron. Wkrótce Wakanda zostaje napadnięta przez dawnego wroga. W obliczu niebezpieczeństwa młody władca zbiera sojuszników i robi wszystko, aby pokonać groźnego przeciwnika i ochronić swój dotąd pozostający w izolacji lud, jego kulturę i całą wysoce rozwiniętą technologicznie cywilizację. By udowodnić, że jest godzien miana króla, T’Challa jako Czarna Pantera staje w obronie nie tylko swojej ojczyzny, ale i całego świata.",
 "overviewEn": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
-"popularity": 17.74,
+"popularity": 26.65,
 "title": "Czarna Pantera",
 "titleEn": "Black Panther",
 "tmdbRating": 7.4,
@@ -37130,6 +37523,26 @@
 "trailerKey": "S9GnCti_ct4"
 }
 },
+"movie:293660": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/en971MEXui9diirXlogOrPKmsEn.jpg",
+"genres": [
+28,
+12,
+35
+],
+"imdbId": "tt1431045",
+"kind": "movie",
+"overview": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w nowe zdolności oraz czarne poczucie humoru wyrusza z misją wymierzenia sprawiedliwości człowiekowi, który niemal zniszczył mu życie.",
+"overviewEn": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
+"popularity": 27.55,
+"title": "Deadpool",
+"titleEn": null,
+"tmdbRating": 7.6,
+"trailerKey": "ezjLcjZHm_U"
+}
+},
 "movie:294047": {
 "at": "2026-11-24T15:50:28.805366+00:00",
 "meta": {
@@ -37457,7 +37870,7 @@
 }
 },
 "movie:299537": {
-"at": "2026-11-06T20:52:16.000365+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/qAzYK4YPSWDc7aa4R43LcwRIAyb.jpg",
 "genres": [
@@ -37469,7 +37882,7 @@
 "kind": "movie",
 "overview": "Bądź świadkiem narodzin superbohaterki! Kapitan Marvel z Marvel Studios zabierze cię na spektakularną przygodę w lata 90. XX wieku. Kiedy galaktyczna wojna dociera na Ziemię, Carol Danvers (Brie Larson) poznaje młodego agenta Nicka Fury'ego (Samuel L. Jackson) i trafia w sam środek zawirowań, które sprawiają, że staje się jedną z Avengersów!",
 "overviewEn": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
-"popularity": 15.72,
+"popularity": 19.2,
 "title": "Kapitan Marvel",
 "titleEn": "Captain Marvel",
 "tmdbRating": 6.8,
@@ -38430,6 +38843,27 @@
 "trailerKey": "wqq63ZJ5q3w"
 }
 },
+"movie:316152": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/crVDxx9KgNW7Bm1wyXqBYpzG2TS.jpg",
+"genres": [
+28,
+18,
+36,
+10752
+],
+"imdbId": "tt1124037",
+"kind": "movie",
+"overview": "Wojna secesyjna. Newton Knight (Matthew McConaughey) służy w Armii Konfederacji, jednak jego poglądy na temat niewolnictwa zdecydowanie odbiegają od zapatrywań zwierzchników. Postanawia więc zrzucić mundur i powrócić na rodzinną farmę. Gdy i tam dociera wojenna zawierucha, decyduje się chwycić za broń i wystąpić w obronie dyskryminowanych. Stając na czele powstania pragnie stworzyć w hrabstwie Jones niepodległy stan, w którym wszyscy byliby sobie równi.",
+"overviewEn": "In 1863, Mississippi farmer Newt Knight serves as a medic for the Confederate Army. Opposed to slavery, Knight would rather help the wounded than fight the Union. After his nephew dies in battle, Newt returns home to Jones County to safeguard his family but is soon branded an outlaw deserter. Forced to flee, he finds refuge with a group of runaway slaves hiding out in the swamps. Forging an alliance with the slaves and other farmers, Knight leads a rebellion that would forever change history.",
+"popularity": 3.48,
+"title": "Rebeliant",
+"titleEn": "Free State of Jones",
+"tmdbRating": 6.8,
+"trailerKey": "3EMkxEKKSQI"
+}
+},
 "movie:31642": {
 "at": "2026-11-06T20:52:16.000365+00:00",
 "meta": {
@@ -39111,6 +39545,27 @@
 "trailerKey": "KoOr_OoHbv4"
 }
 },
+"movie:331": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/8v8x4vVbRgrsdU3M4drnD7HQbfe.jpg",
+"genres": [
+12,
+53,
+878,
+28
+],
+"imdbId": "tt0163025",
+"kind": "movie",
+"overview": "Sławny paleontolog dr Alan Grant zgadza się towarzyszyć ekscentrycznej parze milionerów w wyprawie na wyspę Isla Sorna, do miejsca, gdzie InGens prowadził niegdyś eksperymenty z prehistorycznymi dinozaurami. Jednak z pozoru zwykła wycieczka zamienia się w koszmar, kiedy dr Grant odkrywa prawdziwy powód wyprawy małżonków, a zamieszkujące wyspę dinozaury okazują się niebezpiecznymi potworami. W tym zapierającym dech w piersiach thrillerze dr Grant stanie twarzą w twarz z bestiami gorszymi niż mógł się spodziewać.",
+"overviewEn": "In need of funds for research, Dr. Alan Grant accepts a large sum of money to accompany Paul and Amanda Kirby on an aerial tour of the infamous Isla Sorna. It isn't long before all hell breaks loose and the stranded wayfarers must fight for survival as a host of new -- and even more deadly -- dinosaurs try to make snacks of them.",
+"popularity": 0.46,
+"title": "Park Jurajski III",
+"titleEn": "Jurassic Park III",
+"tmdbRating": 6.2,
+"trailerKey": "FBRWNdXpG1g"
+}
+},
 "movie:331836": {
 "at": "2026-11-22T21:01:57.442934+00:00",
 "meta": {
@@ -39572,6 +40027,45 @@
 "trailerKey": "u_AIV9c0FWc"
 }
 },
+"movie:337167": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/9ywA15OAiwjSTvg3cBs9B7kOCBF.jpg",
+"genres": [
+18,
+10749
+],
+"imdbId": "tt4477536",
+"kind": "movie",
+"overview": "Trzecia część ekranizacji światowego bestselleru - trylogii autorstwa E.L. James. Szczęśliwi Christian i Ana wiodą dostatnie, pełne miłości życie. Codzienność nie zabiła w nich namiętności. Ale nad ich związek nadciągają czarne chmury. Były szef Any, Jack Hyde, który poprzysiągł zemstę, czeka na czas, w którym będzie mógł jej dokonać.",
+"overviewEn": "Believing they have left behind shadowy figures from their past, newlyweds Christian and Ana fully embrace an inextricable connection and shared life of luxury. But just as she steps into her role as Mrs. Grey and he relaxes into an unfamiliar stability, new threats could jeopardize their happy ending before it even begins.",
+"popularity": 13.32,
+"title": "Nowe oblicze Greya",
+"titleEn": "Fifty Shades Freed",
+"tmdbRating": 6.7,
+"trailerKey": "nJCc5HRPxYA"
+}
+},
+"movie:337339": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/3IJ8kG8i84PncXkSovu0PaZQfjM.jpg",
+"genres": [
+28,
+80,
+53
+],
+"imdbId": "tt4630562",
+"kind": "movie",
+"overview": "Dom i Letty cieszą się swym miesiącem miodowym, Brian i Mia wycofali się z gry, a reszcie ekipy udało się znaleźć oczyszczającą namiastkę normalnego życia. To właśnie wtedy pojawia się ona. Tajemnicza kobieta, która wciąga Doma w niebezpieczny świat, z którego nie ma ucieczki. Dom zdradzi najbliższych. Wszystkich czeka czas pełen prób i testów, jakich nie widzieliśmy dotąd w kinie. Od wybrzeży Kuby przez ulice Nowego Jorku po lody arktycznego morza Barentsa – „Szybcy i Wściekli” przemierzą świat, by powstrzymać zło i chaos. I uratować tego, który uczynił ich rodziną.",
+"overviewEn": "When a mysterious woman seduces Dom into the world of crime and a betrayal of those closest to him, the crew face trials that will test them as never before.",
+"popularity": 8.83,
+"title": "Szybcy i wściekli 8",
+"titleEn": "The Fate of the Furious",
+"tmdbRating": 6.8,
+"trailerKey": "iVdIiOKBPkg"
+}
+},
 "movie:337433": {
 "at": "2026-12-05T14:18:33.727194+00:00",
 "meta": {
@@ -39607,6 +40101,25 @@
 "titleEn": null,
 "tmdbRating": 7.5,
 "trailerKey": "mIjSaHUKD5I"
+}
+},
+"movie:338947": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/3r3tZgKTw1554hcFoUfydLHE38w.jpg",
+"genres": [
+27,
+53
+],
+"imdbId": "tt0887261",
+"kind": "movie",
+"overview": "Młoda kobieta walcząca z nałogiem wchodzi w posiadanie starożytnego pudła-zagadki, nieświadoma, że ​​jego celem jest przywołanie cenobitów, grupy sadystycznych nadprzyrodzonych istot z innego wymiaru.",
+"overviewEn": "A young woman struggling with addiction comes into possession of an ancient puzzle box, unaware that its purpose is to summon the Cenobites, a group of sadistic supernatural beings from another dimension.",
+"popularity": 3.4,
+"title": "Hellraiser",
+"titleEn": null,
+"tmdbRating": 6.2,
+"trailerKey": "oUlgwJNdu2I"
 }
 },
 "movie:338953": {
@@ -41433,7 +41946,7 @@
 }
 },
 "movie:369885": {
-"at": "2026-12-02T18:52:41.594099+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/cdR0qwyaMfuZRfTYEixUmRnmdop.jpg",
 "genres": [
@@ -41447,7 +41960,7 @@
 "kind": "movie",
 "overview": "1942 rok, Afryka Północna. Max Vatan, oficer wywiadu, spotyka na swej drodze działaczkę francuskiego Ruchu Oporu Marianne Beausejour, zaangażowaną w śmiertelnie niebezpieczną misję na tyłach wroga. Ich związek torpeduje ekstremalna presja związana z trwającą wojną.",
 "overviewEn": "In 1942, an intelligence officer in North Africa encounters a female French Resistance fighter on a deadly mission behind enemy lines. When they reunite in London, their relationship is tested by the pressures of war.",
-"popularity": 6.43,
+"popularity": 5.45,
 "title": "Sprzymierzeni",
 "titleEn": "Allied",
 "tmdbRating": 6.8,
@@ -42555,6 +43068,26 @@
 "trailerKey": "gVkgqQgKN_o"
 }
 },
+"movie:385128": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/xXHZeb1yhJvnSHPzZDqee0zfMb6.jpg",
+"genres": [
+28,
+12,
+80
+],
+"imdbId": "tt5433138",
+"kind": "movie",
+"overview": "Dominic prowadzi spokojne życie z Letty i ze swoim synem Brianem. Jednak nadal czyhają na niego różne niebezpieczeństwa. Tym razem Dominic będzie musiał zmierzyć się z duchami własnej przeszłości. Jego ekipa znów połączy siły, żeby pokonać wroga - doskonałego kierowcę Jacoba Toretto, który jest bratem Dominica skłóconym z nim od wielu lat.",
+"overviewEn": "Dominic Toretto and his crew battle the most skilled assassin and high-performance driver they've ever encountered: his forsaken brother.",
+"popularity": 6.73,
+"title": "Szybcy i wściekli 9",
+"titleEn": "F9",
+"tmdbRating": 7.0,
+"trailerKey": "cDKPSXjosW8"
+}
+},
 "movie:38521": {
 "at": "2026-12-11T21:55:38.894632+00:00",
 "meta": {
@@ -43095,7 +43628,7 @@
 }
 },
 "movie:3933": {
-"at": "2026-12-19T19:05:51.933993+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/v23fWgJUEt8EMmvn19btIacxP8E.jpg",
 "genres": [
@@ -43107,7 +43640,7 @@
 "kind": "animation",
 "overview": "Scenariusz filmu powstał na podstawie XIX-wiecznej legendy, pochodzącej z jednego z krajów Europy Wschodniej. Akcja filmu skupia się na losach młodzieńca o imieniu Viktor, który razem ze swoim przyjacielem wraca z podróży, aby poślubić swoją narzeczoną Victorię. Gdy zatrzymują się w lesie, Victor znajduje patyk (który tak naprawdę jest skostniałym palcem) na który dla zabawy nakłada obrączkę, po czym wypowiada słowa przysięgi małżeńskiej. Okazuje się jednak, że to palec i na dodatek należący do zamordowanej dziewczyny... Victor decyduje się zawędrować do świata zmarłych, aby ją odnaleźć i poślubić (gdyż dziewczyna uważa się za jego prawowitą małżonkę). W tym czasie jego przyszła żona, Victoria, zastanawia się gdzie jest jej ukochany...",
 "overviewEn": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
-"popularity": 13.61,
+"popularity": 12.9,
 "title": "Gnijąca panna młoda",
 "titleEn": "Corpse Bride",
 "tmdbRating": 7.6,
@@ -44442,7 +44975,7 @@
 }
 },
 "movie:417859": {
-"at": "2026-12-17T19:42:57.089006+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
 "genres": [
@@ -44456,7 +44989,7 @@
 "kind": "animation",
 "overview": "Przygody uwielbianego przez wszystkich kota… przyjaciela Shreka… Kot w Butach, który jako mistrz fechtunku organizuje napad, którego celem jest kradzież mitycznej gęsi znoszącej złote jaja. Główną rywalką Kota będzie Kitty Kociłapka. Zanim jednak Kot w Butach poznał zielonego ogra, był już znanym w okolicy zawadiaką. Znakomita rozrywka dla widzów w każdym wieku!",
 "overviewEn": "Long before he even met Shrek, the notorious fighter, lover and outlaw Puss in Boots becomes a hero when he sets off on an adventure with the tough and street smart Kitty Softpaws and the mastermind Humpty Dumpty to save his town. This is the true story of The Cat, The Myth, The Legend... The Boots.",
-"popularity": 11.09,
+"popularity": 9.72,
 "title": "Kot w butach",
 "titleEn": "Puss in Boots",
 "tmdbRating": 6.6,
@@ -44905,6 +45438,26 @@
 "titleEn": "I'm a Killer",
 "tmdbRating": 6.7,
 "trailerKey": "LGttDCMpsiI"
+}
+},
+"movie:424783": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/17nDJQsGVim6oows2TlN98UacbO.jpg",
+"genres": [
+28,
+12,
+878
+],
+"imdbId": "tt4701182",
+"kind": "movie",
+"overview": "Rok 1987. Na jednej z kalifornijskich plaż Bumblebee znajduje azyl na złomowisku. Tymczasem Charlie, dziewczyna u progu dorosłości, próbuje zrozumieć świat, wciąż szukając w nim dla siebie miejsca i roli. Na wspomnianym złomowisku znajduje zdezelowanego, rdzewiejącego Bumblebee. Kiedy udaje jej się go odrestaurować, szybko orientuje się, że Bumblebee nie jest zwykłym żółtym \"garbusem\".",
+"overviewEn": "On the run in the year 1987, Bumblebee finds refuge in a junkyard in a small Californian beach town. Charlie, on the cusp of turning 18 and trying to find her place in the world, discovers Bumblebee, battle-scarred and broken.  When Charlie revives him, she quickly learns this is no ordinary yellow VW bug.",
+"popularity": 8.93,
+"title": "Bumblebee",
+"titleEn": null,
+"tmdbRating": 6.7,
+"trailerKey": "lcwmDAYt22k"
 }
 },
 "movie:4248": {
@@ -45777,6 +46330,27 @@
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": "kYXxfBXE7OM"
+}
+},
+"movie:438695": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
+"genres": [
+16,
+35,
+10751,
+10402
+],
+"imdbId": "tt6467266",
+"kind": "animation",
+"overview": "Legenda rocka, stary lew Clay, zaszył się w samotni. Grupa rozśpiewanych zwierzaków pragnie, by wrócił na scenę. Liczą, że we współpracy z Clayem zapracują na sukces nowego widowiska muzycznego, które zostanie wystawione na deskach teatru Crystal.",
+"overviewEn": "Buster and his new cast now have their sights set on debuting a new show at the Crystal Tower Theater in glamorous Redshore City. But with no connections, he and his singers must sneak into the Crystal Entertainment offices, run by the ruthless wolf mogul Jimmy Crystal, where the gang pitches the ridiculous idea of casting the lion rock legend Clay Calloway in their show. Buster must embark on a quest to find the now-isolated Clay and persuade him to return to the stage.",
+"popularity": 11.2,
+"title": "Sing 2",
+"titleEn": null,
+"tmdbRating": 7.8,
+"trailerKey": "EPZu5MA2uqI"
 }
 },
 "movie:438799": {
@@ -46689,6 +47263,25 @@
 "titleEn": "The King's Speech",
 "tmdbRating": 7.7,
 "trailerKey": "HXMqX9s67kY"
+}
+},
+"movie:453": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/hCJFWTPghXCwwSpvPpAoIB8318Q.jpg",
+"genres": [
+18,
+10749
+],
+"imdbId": "tt0268978",
+"kind": "movie",
+"overview": "Prawdziwa historia Johna Forbesa Nasha Jr., paranoicznego schizofrenika, a jednocześnie genialnego matematyka XX wieku, którego stworzone w latach 50-tych formuły stały się podstawami Teorii Gier stosowanej w ekonomii, za co otrzymał Nagrodę Nobla po 40 latach w 1994 roku. Film jest biograficznym obrazem, skupiającym się na związku Johna z żoną, kreślącym drogę, jaką potoczyło się jego życie, od sukcesu poprzez chorobę umysłową wykrytą w wieku 30 lat, aż po powrót do zdrowia.",
+"overviewEn": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+"popularity": 13.27,
+"title": "Piękny umysł",
+"titleEn": "A Beautiful Mind",
+"tmdbRating": 7.9,
+"trailerKey": "WFJgUm7iOKw"
 }
 },
 "movie:453296": {
@@ -47633,7 +48226,7 @@
 }
 },
 "movie:467905": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
 "genres": [
@@ -48958,7 +49551,7 @@
 }
 },
 "movie:49444": {
-"at": "2026-12-19T19:05:51.933993+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/iBUIS2duNa9aDfLgRr8thsUPRs0.jpg",
 "genres": [
@@ -48971,7 +49564,7 @@
 "kind": "animation",
 "overview": "Kontynuacja przygód Po i jego przyjaciół. Tym razem grupa sympatycznych adeptów kung-fu będzie musiała stawić czoła nikczemnemu lordowi Shenowi, który za cel postawił sobie podbicie Chin. Po i jego towarzysze wkrótce odkrywają, że ich wróg dysponuje potężną bronią.",
 "overviewEn": "Po is finally living the dream as the Dragon Warrior—until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins—and find inner peace before his past tears him apart.",
-"popularity": 10.97,
+"popularity": 12.08,
 "title": "Kung Fu Panda 2",
 "titleEn": null,
 "tmdbRating": 7.1,
@@ -50304,7 +50897,7 @@
 }
 },
 "movie:519182": {
-"at": "2026-11-06T20:52:16.000365+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
 "genres": [
@@ -50318,10 +50911,10 @@
 "kind": "animation",
 "overview": "Gru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie musiał zmierzyć się z nowym nemezis w postaci Maxime’a Le Mala i jego femme fatale, Valentiny. Pełen nieprzerwanej akcji i charakterystycznego, przewrotnego humoru film „Gru i Minionki: Pod Przykrywką” został wyreżyserowany przez nominowanego do Oscara® Chrisa Renauda i wyprodukowany przez Illumination.",
 "overviewEn": "Gru and Lucy and their girls—Margo, Edith and Agnes—welcome a new member to the Gru family, Gru Jr., who is intent on tormenting his dad. Gru also faces a new nemesis in Maxime Le Mal and his femme fatale girlfriend Valentina, forcing the family to go on the run.",
-"popularity": 18.22,
+"popularity": 16.12,
 "title": "Gru i Minionki: Pod przykrywką",
 "titleEn": "Despicable Me 4",
-"tmdbRating": 7.0,
+"tmdbRating": 6.9,
 "trailerKey": "g4BfJk4fDf0"
 }
 },
@@ -51118,6 +51711,26 @@
 "trailerKey": "Mmr3kD3Q0u0"
 }
 },
+"movie:535544": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/lgQQ6n1vPw40buW7QGc1DxDzQS9.jpg",
+"genres": [
+18,
+10749,
+36
+],
+"imdbId": "tt6398184",
+"kind": "movie",
+"overview": "Jest rok 1927 (rok po zakończeniu szóstego sezonu serialu). Ponownie znajdziemy się w niezwykłym domostwie, jeszcze bardziej niż dotąd pełnym przepychu. Czegoś takiego jeszcze nie widzieliśmy – wystawne wnętrza, nieprawdopodobne kostiumy, glamour. Czas jeszcze raz znaleźć się w świecie, w którym przeplata się dramat, komedia i romans. Wracając do domu Granthamów, zobaczymy rodzinę oraz służbę w czasie przygotowań do największego zaszczytu, jaki można sobie wyobrazić – wizyty królewskiej.",
+"overviewEn": "The beloved Crawleys and their intrepid staff prepare for the most important moment of their lives. A royal visit from the King and Queen of England will unleash scandal, romance and intrigue that will leave the future of Downton hanging in the balance.",
+"popularity": 5.68,
+"title": "Downton Abbey",
+"titleEn": null,
+"tmdbRating": 7.1,
+"trailerKey": "tu3mP0c51hE"
+}
+},
 "movie:535581": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -51294,7 +51907,7 @@
 }
 },
 "movie:539745": {
-"at": "2026-12-18T19:44:27.980794+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
 "genres": [
@@ -51308,7 +51921,7 @@
 "kind": "animation",
 "overview": "Grupa zwierząt buntuje się przeciwko swoim ludzkim panom i przejmuje kontrolę nad farmą. Po zakończeniu buntu stają przed nowymi wyzwaniami pod rządami przebiegłej świni o imieniu Napoleon. Ta sytuacja zmusza ich do znalezienia odwagi, by przeciwstawić się Napoleonowi.",
 "overviewEn": "A group of farm animals rise up against their neglectful owner, dreaming of equality and freedom. But as the pigs take control, the revolution turns into tyranny, with truth rewritten and dissent crushed.",
-"popularity": 4.79,
+"popularity": 4.65,
 "title": "Folwark zwierzęcy",
 "titleEn": "Animal Farm",
 "tmdbRating": 6.2,
@@ -53623,7 +54236,7 @@
 }
 },
 "movie:588648": {
-"at": "2026-12-05T14:18:33.727194+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/h9YlRHAZWOWtGonllmj6JJg1FrE.jpg",
 "genres": [
@@ -53637,7 +54250,7 @@
 "kind": "animation",
 "overview": "W starożytnych Chinach smoki żyły w przyjaźni z ludźmi. Niestety, ludzka chciwość zakończyła ten sojusz. Wiele lat później mała sierota Ping dba o ostatnią parę uwięzionych smoków. Dziewczynka pomaga swej opiekunce w pałacowym gospodarstwie. Próbuje też trzymać z dala od kłopotów niesforną przyjaciółkę, myszkę Hua Hua, która ciągle przeszkadza w obowiązkach. Pewnego dnia Ping dowiaduje się o swoim prawdziwym przeznaczeniu – musi uratować niezwykle cenne, smocze jajo. Dziewczynka, w towarzystwie starego smoka, wyrusza w pełną wyzwań podróż, by odnaleźć magiczną wodę. Tylko tam przychodzą bowiem na świat nowe smoki. Podczas tej niebezpiecznej przygody Ping znajdzie sposób na uwolnienie swej mocy i odkryje, że jest prawdziwą Strażniczką Smoków",
 "overviewEn": "Set in Han Imperial China, the plot follows the adventures of enslaved girl Ping with ancient dragon Long Danzi. Dragons had been banished from the kingdom. Ping, an orphan, finds one of the last remaining dragon eggs. Palace guards force Ping to run away in order to return the dragon egg to the ocean and save all dragons from extinction. Ping discovers that she is a true Dragonkeeper.",
-"popularity": 2.49,
+"popularity": 3.25,
 "title": "Strażniczka smoków",
 "titleEn": "Dragonkeeper",
 "tmdbRating": 7.6,
@@ -56704,6 +57317,26 @@
 "trailerKey": "qlSS_gwVTF4"
 }
 },
+"movie:663": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/3lrNJ5jNqKq9UpQrXo8FNFzyoE4.jpg",
+"genres": [
+27,
+53,
+80
+],
+"imdbId": "tt0890870",
+"kind": "movie",
+"overview": "Okrutny Jigsaw i jego równie bezwzględna uczennica Amanda nie żyją. Zginął również detektyw Kerry. Na wieść o jego śmierci agent Strahm (Scott Patterson) i agentka Perez (Athena Karkanis) przyjeżdżają do opustoszałego komisariatu policji, by pomóc detektywowi Hoffmanowi (Costas Mandylor) poskładać w całość tę przerażającą układankę. Wkrótce dowódca policyjnych sił specjalnych Rigg (Lyriq Bent), jedyny miejscowy oficer policji, który poznał metody działania Jigsawa (Tobin Bell), zostaje uprowadzony i zmuszony do udziału w wyczerpującej grze szaleńca. Ma jedynie 90 minut, by przejść zwycięsko przez serię diabolicznych pułapek...",
+"overviewEn": "Despite Jigsaw's death, and in order to save the lives of two of his colleagues, Lieutenant Rigg is forced to take part in a new game, which promises to test him to the limit.",
+"popularity": 5.14,
+"title": "Piła IV",
+"titleEn": "Saw IV",
+"tmdbRating": 6.2,
+"trailerKey": "OxwdZMMymqY"
+}
+},
 "movie:663255": {
 "at": "2026-11-24T15:50:28.805366+00:00",
 "meta": {
@@ -56918,7 +57551,7 @@
 }
 },
 "movie:667538": {
-"at": "2026-11-09T23:46:08.120886+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2vFuG6bWGyQUzYS9d69E5l85nIz.jpg",
 "genres": [
@@ -56930,7 +57563,7 @@
 "kind": "movie",
 "overview": "OPTIMUS PRIME i AUTOBOTY w nowej, pełnej adrenaliny przygodzie. W obliczu grożącego planecie niebezpieczeństwa Transformersi muszą połączyć siły z potężną frakcją Maximali, aby wziąć udział w ostatecznej bitwie o ocalenie Ziemi. Gdy los ludzkości będzie zagrożony, Noah  i Elena  zrobią co tylko w ich mocy, by pomóc w ostatecznej walce o ocalenie Ziemi w nowym, ekscytującym rozdziale sagi z cyklu TRANSFORMERS.",
 "overviewEn": "When a new threat capable of destroying the entire planet emerges, Optimus Prime and the Autobots must team up with a powerful faction known as the Maximals. With the fate of humanity hanging in the balance, humans Noah and Elena will do whatever it takes to help the Transformers as they engage in the ultimate battle to save Earth.",
-"popularity": 12.27,
+"popularity": 12.16,
 "title": "Transformers. Przebudzenie bestii",
 "titleEn": "Transformers: Rise of the Beasts",
 "tmdbRating": 7.1,
@@ -57669,6 +58302,26 @@
 "trailerKey": "_iH0UBYDI4g"
 }
 },
+"movie:68721": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
+"genres": [
+28,
+12,
+878
+],
+"imdbId": "tt1300854",
+"kind": "movie",
+"overview": "Świat Tony'ego Starka legł w gruzach w skutek podstępnych działań jednego z jego najpotężniejszych wrogów. W poszukiwaniu zemsty Stark wyrusza w podróż, która wystawi na próbę siłę jego charakteru i ducha walki. Przyparty do muru, znów może polegać wyłącznie na swojej pomysłowości i instynkcie. Wkrótce odkrywa odpowiedź na od dawna nurtujące go pytanie: Czy to zbroja czyni superbohatera?",
+"overviewEn": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
+"popularity": 26.37,
+"title": "Iron Man 3",
+"titleEn": null,
+"tmdbRating": 6.9,
+"trailerKey": "YLorLVa95Xo"
+}
+},
 "movie:68737": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -57954,6 +58607,27 @@
 "titleEn": "The Law and the Fist",
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"movie:698687": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+"genres": [
+16,
+878,
+12,
+10751
+],
+"imdbId": "tt8864596",
+"kind": "animation",
+"overview": "Poznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
+"overviewEn": "The untold origin story of Optimus Prime and Megatron, better known as sworn enemies, but once were friends bonded like brothers who changed the fate of Cybertron forever.",
+"popularity": 9.9,
+"title": "Transformers: Początek",
+"titleEn": "Transformers One",
+"tmdbRating": 8.0,
+"trailerKey": "_NKmP44pVMg"
 }
 },
 "movie:70": {
@@ -59519,6 +60193,25 @@
 "trailerKey": "RAEECjfWKPE"
 }
 },
+"movie:749004": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/yuXZXuS4RCTnCYScrRWBCNz2ywB.jpg",
+"genres": [
+18,
+14
+],
+"imdbId": "tt13204490",
+"kind": "movie",
+"overview": "Czy potrafilibyśmy zaprzyjaźnić się ze swoim rodzicem, gdyby nasze wspólne drogi przecięły się w czasie, kiedy oboje byliśmy dziećmi? Taka sytuacja przytrafia się ośmioletniej Nelly, która spotyka rówieśniczkę łudząco podobną do swojej matki. To niecodzienne wydarzenie staje się punktem wyjścia do opowieści o przyjaźni, potrafiącej przekroczyć pokoleniowe bariery i zarazem studium potęgi dziecięcej wyobraźni.",
+"overviewEn": "After the death of her beloved grandmother, eight-year-old Nelly meets a strangely familiar girl her own age in the woods. Instantly forming a connection with this mysterious new friend, Nelly embarks on a fantastical journey of discovery which helps her come to terms with this newfound loss.",
+"popularity": 3.54,
+"title": "Mała mama",
+"titleEn": "Petite Maman",
+"tmdbRating": 7.1,
+"trailerKey": "iavDAuCkQEE"
+}
+},
 "movie:750482": {
 "at": "2026-11-18T22:35:03.709805+00:00",
 "meta": {
@@ -59769,6 +60462,27 @@
 "titleEn": "Rambo",
 "tmdbRating": 6.7,
 "trailerKey": "2oVMgRVk4lE"
+}
+},
+"movie:75612": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg",
+"genres": [
+28,
+878,
+12,
+9648
+],
+"imdbId": "tt1483013",
+"kind": "movie",
+"overview": "Jest rok 2077: Jack Harper (Tom Cruise) stacjonuje na ewakuowanej Ziemi, serwisując niesprawne drony. Jego misja jako część operacji mającej na celu zabezpieczenie niezbędnych surowców po dekadach wojen z obcymi dobiega końca. Za dwa tygodnie Harper dołączy do grupy ocalałych przebywających w kolonii, na księżycu Saturna - Tytanie, z dala od zniszczonego wojną świata, który kiedyś nazywał domem. Życie patrolującego niebo z wysokości tysięcy metrów Jacka ulega drastycznej zmianie, kiedy ratuje z rozbitego statku kosmicznego piękną nieznajomą. Pojawienie się kobiety daje początek łańcuchowi wydarzeń, które zmuszają Jacka do podania w wątpliwość wszystkiego, co do tej pory wiedział. Odkrywając szokującą prawdę, która łączy go z Ziemią z przeszłości, Jack zostaje zmuszony do licznych aktów odwagi. Los ludzkości spoczywa teraz w rękach człowieka, który wierzył, że nasz świat wkrótce zostanie stracony na zawsze.",
+"overviewEn": "Jack Harper is one of the last few drone repairmen stationed on Earth. Part of a massive operation to extract vital resources after decades of war with a terrifying threat known as the Scavs, Jack’s mission is nearly complete. His existence is brought crashing down when he rescues a beautiful  stranger from a downed spacecraft. Her arrival triggers a chain of events that  forces him to question everything he knows and puts the fate of humanity in his hands.",
+"popularity": 11.4,
+"title": "Niepamięć",
+"titleEn": "Oblivion",
+"tmdbRating": 6.7,
+"trailerKey": "tx6_JMDFfWI"
 }
 },
 "movie:756196": {
@@ -60039,6 +60753,24 @@
 "popularity": 0.79,
 "title": "Opętany",
 "titleEn": "Obsessed",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
+"movie:761284": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": null,
+"genres": [
+99
+],
+"imdbId": "tt13040390",
+"kind": "documentary",
+"overview": "Full of archival flavors, the story of an aristocrat cursed by his family, a man of many faces and talents living in turbulent times. Who was August Zamoyski? A lover of female beauty, an athlete, a sculptor, and a citizen of the world who draws full attention from life?",
+"overviewEn": "Full of archival flavors, the story of an aristocrat cursed by his family, a man of many faces and talents living in turbulent times. Who was August Zamoyski? A lover of female beauty, an athlete, a sculptor, and a citizen of the world who draws full attention from life?",
+"popularity": 0.59,
+"title": "Guczo. Notatki z życia",
+"titleEn": "Guczo. Notes on Life",
 "tmdbRating": null,
 "trailerKey": null
 }
@@ -61689,6 +62421,26 @@
 "trailerKey": "vlJQVmlCoBg"
 }
 },
+"movie:805": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/qszuXKhzYR24oRpsmh7eZaPbvL8.jpg",
+"genres": [
+18,
+27,
+53
+],
+"imdbId": "tt0063522",
+"kind": "movie",
+"overview": "Rosemary i Guy Woodhouse'owie wynajmują mieszkanie w starej kamienicy. Dobrotliwi, choć nazbyt opiekuńczy, sąsiedzi bardzo interesują się młodą kobietą i w końcu zdobywają jej przyjaźń. Pewnego dnia pani Castevet częstuje Rosemary deserem, po którym kobieta ma wizję, że została zgwałcona przez demoniczną istotę. Niebawem okazuje się, że spodziewa się dziecka. Z dnia na dzień czuje się coraz gorzej. Za radą Castevetów oddaje się pod opiekę doktora Sapirsteina. Z rosnącym przerażeniem oczekuje porodu i prawdy o swoim dziecku.",
+"overviewEn": "A young couple, Rosemary and Guy, moves into an infamous New York apartment building, known by frightening legends and mysterious events, with the purpose of starting a family.",
+"popularity": 6.79,
+"title": "Dziecko Rosemary",
+"titleEn": "Rosemary's Baby",
+"tmdbRating": 7.8,
+"trailerKey": "pwLKIcB0zDw"
+}
+},
 "movie:8052": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -62500,7 +63252,7 @@
 }
 },
 "movie:82": {
-"at": "2026-12-02T18:52:41.594099+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jYhMlpOJMIiDTGcwZsKikZ7FShq.jpg",
 "genres": [
@@ -62512,7 +63264,7 @@
 "kind": "movie",
 "overview": "Po tragicznym naruszeniu bezpieczeństwa w Joint Inter-Agency Task Force (JIATF), FBI prosi o pomoc władze z Miami. Do zadania zostają przydzieleni detektywi James 'Sonny' Crockett i Ricardo 'Rico' Tubbs. Działając pod przykrywką uczestników przybrzeżnych wyścigów łodzi oraz wyjętych spod prawa przemytników Sonny'ego Burnetta i Rico Coopera, rozpracowują sieć handlarzy narkotyków na czele z tajemniczym Arcángelem de Jesús Montoy'ą i jego kubańsko-chińską bankierką Isabellą. Intensywność sprawy pcha Crocketta i Tubbsa poza krawędź, gdzie granice między tożsamością a pozorami zamazują się, gdzie policjant i gracz stają się jednym - zwłaszcza kiedy Crockett traci głowę dla Isabelli i kiedy dochodzi do napadu na ukochaną Tubbsa.",
 "overviewEn": "A case involving drug lords and murder in South Florida takes a personal turn for undercover detectives Sonny Crockett and Ricardo Tubbs. Unorthodox Crockett gets involved romantically with the Chinese-Cuban wife of a trafficker of arms and drugs, while Tubbs deals with an assault on those he loves.",
-"popularity": 6.01,
+"popularity": 7.98,
 "title": "Miami Vice",
 "titleEn": null,
 "tmdbRating": 6.2,
@@ -62989,7 +63741,7 @@
 }
 },
 "movie:82702": {
-"at": "2026-11-12T21:49:59.131477+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
 "genres": [
@@ -63003,11 +63755,33 @@
 "kind": "animation",
 "overview": "W drugim rozdziale porywającej trylogii JAK WYTRESOWAĆ SMOKA powracamy do fantastycznego świata Czkawki i Szczerbatka w pięć lat po tym, jak udało im się zjednoczyć smoki i wikingów na wyspie Berk. Podczas gdy Astrid i pozostali biorą udział w wyścigach smoków (nowy najpopularniejszy sport zespołowy na wyspie), nierozłączna para Czkawka i Szczerbatek przemierza niebo, odkrywając nieznane ziemie i nowe światy. Gdy podczas jednej z wypraw natrafiają na tajemną lodową jaskinię, a w niej setki nowych dzikich smoków i tajemniczego Jeźdźca Smoków, dostają się w sam środek wojny o pokój. Czkawka i Szczerbatek zrobią wszystko, by stawić czoła wyzwaniu i odkryją, że tylko wspólnymi siłami mogą zmienić przyszłość zarówno ludzi, jak i smoków.",
 "overviewEn": "Five years after uniting the dragons and Vikings of Berk, Hiccup and Toothless soar beyond their homeland, charting the vast unknown. During one of their adventures, the pair discover a secret cave that houses hundreds of wild dragons—and a mysterious dragon rider with a startling connection to Hiccup. And as the ruthless conqueror Drago Bludvist rises to seize control of both dragons and people alike, Hiccup must step into his role as a true leader and, alongside his friends and Toothless, protect Berk from a devastating war.",
-"popularity": 11.7,
+"popularity": 14.17,
 "title": "Jak wytresować smoka 2",
 "titleEn": "How to Train Your Dragon 2",
 "tmdbRating": 7.7,
 "trailerKey": "1Y0erVF9cLI"
+}
+},
+"movie:82703": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/bJKoNFCLC0C3viZtsvP4lSDDXNO.jpg",
+"genres": [
+16,
+878,
+35,
+12,
+10751
+],
+"imdbId": "tt0864835",
+"kind": "animation",
+"overview": "Pan Peabody to najmądrzejszy pies na świecie, naukowiec-geniusz, który wynalazł wehikuł czasu, laureat nagrody Nobla i doradca głów państw. Gdy jego podopieczny, chłopiec o imieniu Sherman wyrusza w podróż wehikułem czasu, najsłynniejsze wydarzenia z historii wymykają się spod kontroli, a efektem jest wielka katastrofa i równie wielka dawka humoru. Niezwykły pies i jego pan muszą załatać dziurę w czasie, zanim nasz świat zmieni się raz na zawsze.",
+"overviewEn": "A young boy and his dog, who happens to have a genius-level IQ, spring into action when their time-machine is stolen and moments in history begin to be changed.",
+"popularity": 6.53,
+"title": "Pan Peabody i Sherman",
+"titleEn": "Mr. Peabody & Sherman",
+"tmdbRating": 6.7,
+"trailerKey": "aMl2tTVwsZA"
 }
 },
 "movie:827218": {
@@ -63353,7 +64127,7 @@
 }
 },
 "movie:83533": {
-"at": "2026-11-06T20:52:16.000365+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
 "genres": [
@@ -63365,7 +64139,7 @@
 "kind": "movie",
 "overview": "W obliczu niszczycielskiej wojny z RDA i utraty najstarszego syna, Jake Sully i Neytiri stają w obliczu nowego zagrożenia na Pandorze: Ash People, brutalnego i żądnego władzy plemienia Na'vi dowodzonego przez bezwzględnego Varanga. Rodzina Jake'a musi walczyć o przetrwanie i przyszłość Pandory w konflikcie, który popycha ich do granic możliwości emocjonalnych i fizycznych.",
 "overviewEn": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
-"popularity": 44.82,
+"popularity": 29.59,
 "title": "Avatar: Ogień i popiół",
 "titleEn": "Avatar: Fire and Ash",
 "tmdbRating": 7.6,
@@ -63391,6 +64165,25 @@
 "titleEn": "Ice Age: Dawn of the Dinosaurs",
 "tmdbRating": 6.8,
 "trailerKey": "byUCa2vjDik"
+}
+},
+"movie:8358": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/oCFVYPXI4IfhtF3GapU2jkDicDI.jpg",
+"genres": [
+12,
+18
+],
+"imdbId": "tt0162222",
+"kind": "movie",
+"overview": "Chuck Noland jest menedżerem w amerykańskiej firmie kurierskiej Federal Express. Jego praca wymaga ciągłego przemieszczania się po całym świecie. Noland, fanatyk organizacji bezgranicznie oddany pracy, jest w zawodzie numerem jeden. Nawet spotkania z narzeczoną są podporządkowane dzwonkom pagera, który wzywa go w trasę. Tymczasem podczas jednej z podróży odrzutowiec Federal Express wpada do Pacyfiku. Tylko Chuckowi udaje się wyjść cało z katastrofy. Fale wyrzucają go na brzeg bezludnej wyspy.",
+"overviewEn": "Chuck Noland, a top international manager for FedEx, and Kelly, a Ph.D. student, are in love and heading towards marriage. Then Chuck's plane to Malaysia crashes at sea during a terrible storm. He's the only survivor, and finds himself marooned on a desolate island. With no way to escape, Chuck must find ways to survive in his new home.",
+"popularity": 11.78,
+"title": "Cast Away: Poza światem",
+"titleEn": "Cast Away",
+"tmdbRating": 7.7,
+"trailerKey": "2dZvTscDGek"
 }
 },
 "movie:83666": {
@@ -64153,6 +64946,24 @@
 "trailerKey": "xqwlIaOyBSA"
 }
 },
+"movie:85350": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/qRwkMMZhQRKM4uDaXpd2XbZZmkE.jpg",
+"genres": [
+18
+],
+"imdbId": "tt1065073",
+"kind": "movie",
+"overview": "Realizowany w krótkich odstępach czasu między 2002 a 2013 rokiem, \"Boyhood\" to przełomowe wydarzenie filmowe opowiadające o 12 latach z życia pewnej rodziny. W centrum wydarzeń znajduje się Mason, który wspólnie z siostrą Samanthą zostaje zabrany w emocjonalną, transcendentną podróż przez lata dzieciństwa aż do dorosłości.",
+"overviewEn": "The film tells a story of a divorced couple trying to raise their young son. The story follows the boy for twelve years, from first grade at age 6 through 12th grade at age 17-18, and examines his relationship with his parents as he grows.",
+"popularity": 6.14,
+"title": "Boyhood",
+"titleEn": null,
+"tmdbRating": 7.5,
+"trailerKey": "oNC3NYWh1vI"
+}
+},
 "movie:85394": {
 "at": "2026-12-18T19:44:27.980794+00:00",
 "meta": {
@@ -64283,7 +65094,7 @@
 }
 },
 "movie:857": {
-"at": "2026-12-02T18:52:41.594099+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
 "genres": [
@@ -64295,7 +65106,7 @@
 "kind": "movie",
 "overview": "Czerwiec 1944 roku, właśnie ruszył tzw. drugi front w Europie. Lądujący na plaży Omaha w Normandii oddział Rangersów kapitana Millera zostaje zdziesiątkowany. Z ocalałych żołnierzy, Miller wybiera kilku do niebezpiecznej misji. Otrzymuje rozkaz przeniknięcia za linię frontu i odnalezienia szeregowca Jamesa Ryan'a, jednego z tysięcy spadochroniarzy zrzuconych w noc poprzedzającą lądowanie aliantów na tyłach niemieckiej obrony. Dowództwo traktuje akcję prestiżowo. Trzej bracia Ryana, zginęli w walce i nie można dopuścić, aby matka straciła ostatniego syna. Miller ma odnaleźć i uratować Ryana nawet za cenę śmierci swoich ludzi...",
 "overviewEn": "As U.S. troops storm the beaches of Normandy, three brothers lie dead on the battlefield, with a fourth trapped behind enemy lines. Ranger captain John Miller and seven men are tasked with penetrating German-held territory and bringing the boy home.",
-"popularity": 19.42,
+"popularity": 20.37,
 "title": "Szeregowiec Ryan",
 "titleEn": "Saving Private Ryan",
 "tmdbRating": 8.2,
@@ -64303,7 +65114,7 @@
 }
 },
 "movie:858035": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
 "genres": [
@@ -64317,7 +65128,7 @@
 "popularity": 16.44,
 "title": "Klara i Słońce",
 "titleEn": "Klara and the Sun",
-"tmdbRating": 6.4,
+"tmdbRating": 6.3,
 "trailerKey": "wixzainceAE"
 }
 },
@@ -64591,7 +65402,7 @@
 }
 },
 "movie:86829": {
-"at": "2026-12-10T20:49:49.574761+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/kdkCTC6Cl20TJSf4B1eIJXAFeXl.jpg",
 "genres": [
@@ -64602,7 +65413,7 @@
 "kind": "movie",
 "overview": "Tytułowy Davis to przenoszący się z jednej kanapy na drugą, z podrzędnego nowojorskiego baru do kolejnego, intrygujący muzyk. Davis szuka nie tylko swojego miejsca w świecie, ale także wciąż uciekającego mu kota. Po drodze marzy o zrobieniu wielkiej kariery muzycznej. Gra co prawda z Justinem Timberlakiem, ale nie da się ukryć, że muzycy mijają się w doborze repertuaru. Davis na pewno nie jest mistrzem w podejmowaniu właściwych decyzji. Nieustająco zostawia i zabiera rzeczy od dziewczyny przyjaciela, z którą sam miał romans. Ich dialogi skrzące od ciętych ripost zapewne przejdą do zbioru najlepszych tekstów Coenów.",
 "overviewEn": "In Greenwich Village in the early 1960s, gifted but volatile folk musician Llewyn Davis struggles with money, relationships, and his uncertain future.",
-"popularity": 7.77,
+"popularity": 5.34,
 "title": "Co jest grane, Davis?",
 "titleEn": "Inside Llewyn Davis",
 "tmdbRating": 7.2,
@@ -65625,6 +66436,25 @@
 "trailerKey": null
 }
 },
+"movie:89": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/7KGdTzKux4fp5sW7hUM33NWqBU1.jpg",
+"genres": [
+12,
+28
+],
+"imdbId": "tt0097576",
+"kind": "movie",
+"overview": "Nie ma nic bardziej ekscytującego niż staranie się dotrzymać kroku Jonesom w filmie \"Indiana Jones i ostatnia krucjata\". Nazistowscy wrogowie Indy'ego powracają i porywają mu ojca, profesora Henry'ego Jonesa, by pomógł  odnaleźć Świętego Grala. Od zagubionych miast, po skarby templariuszy i  podziemia Wenecji, odkryj źródło wiecznego życia i największą ekranową przygodę Indiany Jonesa!",
+"overviewEn": "In 1938, an art collector appeals to eminent archaeologist Dr. Indiana Jones to embark on a search for the Holy Grail. Indy learns that a medieval historian has vanished while searching for it, and the missing man is his own father, Dr. Henry Jones Sr.. He sets out to rescue his father by following clues in the old man's notebook, which his father had mailed to him before he went missing. Indy arrives in Venice, where he enlists the help of a beautiful academic, Dr. Elsa Schneider, along with Marcus Brody and Sallah. Together they must stop the Nazis from recovering the power of eternal life and taking over the world!",
+"popularity": 12.54,
+"title": "Indiana Jones i ostatnia krucjata",
+"titleEn": "Indiana Jones and the Last Crusade",
+"tmdbRating": 7.9,
+"trailerKey": "GRfckj3ETh0"
+}
+},
 "movie:890215": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -65973,6 +66803,26 @@
 "trailerKey": null
 }
 },
+"movie:899469": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": null,
+"genres": [
+18,
+10752,
+35
+],
+"imdbId": "tt0085598",
+"kind": "movie",
+"overview": "Akcja toczy się wiosną 1944 w małym miasteczku na Kresach. Jury będący alumnem, dostrzegając kolumny wojska na jezdni, ucieka z klasztoru. Drzemiącego w pobliżu rzeki zauważa kradnący kury Włodek. Obaj pojawiają się w sennym, wyludnionym miasteczku, którego centralnym obiektem jest drewniana, niesłychanie barwnie wymalowana stodoła. Jest ona siedzibą kina Świt. Jury i Włodek rozglądają się po opuszczonym wnętrzu, w którym jakiś czas temu Włodek był jeszcze zatrudniony. Bekiesińska, która jest właścicielką kina, cieszy się z powrotu Włodka i proponuje aby wraz z Jurym zajął się obsługą projektorów filmowych.",
+"overviewEn": "Two young boys living in a small town in the east of Poland try to survive the war by working as projectionists in a local cinema. They provide entertainment to Poles, Germans and Russians alike.",
+"popularity": 0.29,
+"title": "Głowy pełne gwiazd",
+"titleEn": "Heads Full of Stars",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "movie:899524": {
 "at": "2026-12-09T18:55:04.553782+00:00",
 "meta": {
@@ -66097,6 +66947,24 @@
 "titleEn": "Significant Other",
 "tmdbRating": 6.0,
 "trailerKey": "A2ArvtpGtKU"
+}
+},
+"movie:901454": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/uqSGAT3hsRGSs7EXyYw8SNvcwnv.jpg",
+"genres": [
+10749
+],
+"imdbId": "tt14421754",
+"kind": "movie",
+"overview": "Grupa chętnych zostaje zaproszona do zagrania w erotyczny teleturniej... ale wszystko nie jest takie, jak się wydaje, ponieważ sprawy przybierają ostry obrót na najgorsze!",
+"overviewEn": "A group of hopefuls are invited to play an erotic game show.. but all is not as it seems as things take a sharp turn for the worst!",
+"popularity": 1.0,
+"title": "Dirty Games",
+"titleEn": null,
+"tmdbRating": 4.6,
+"trailerKey": "OGNcKpJVIDQ"
 }
 },
 "movie:9029": {
@@ -66466,7 +67334,7 @@
 }
 },
 "movie:917496": {
-"at": "2026-12-19T19:05:51.933993+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/A1dZ6faTjg0e6HYftBmEKujuXGQ.jpg",
 "genres": [
@@ -66478,7 +67346,7 @@
 "kind": "movie",
 "overview": "Po rodzinnej tragedii trzy pokolenia rodziny Deetzów wracają do domu w Winter River. Życie Lydii, wciąż nawiedzanej przez Beetlejuice'a, zostaje wywrócone do góry nogami, gdy jej nastoletnia córka, Astrid, przypadkowo otwiera portal do zaświatów.",
 "overviewEn": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Betelgeuse, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Afterlife.",
-"popularity": 12.62,
+"popularity": 9.77,
 "title": "Beetlejuice Beetlejuice",
 "titleEn": null,
 "tmdbRating": 6.9,
@@ -67047,7 +67915,7 @@
 }
 },
 "movie:931285": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg",
 "genres": [
@@ -67064,6 +67932,26 @@
 "titleEn": null,
 "tmdbRating": 7.7,
 "trailerKey": "qGyIEis2T2o"
+}
+},
+"movie:9323": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/gTRXgigmgKpeJjW07iq686HZyBD.jpg",
+"genres": [
+28,
+16,
+878
+],
+"imdbId": "tt0113568",
+"kind": "animation",
+"overview": "Akcja rozgrywa się w roku 2029, w świecie, w którym komputery są wszechobecne. Wraz z ich ekspansją zmieniła się definicja przestępstwa. Teraz najgorszą zbrodnią jest włamywanie się do sieci. Aby temu zapobiec, powołano specjalny oddział Sekcja 9, składający się z cyborgów mających dostęp do sieci z każdego miejsca na Ziemi. \"Ghost in the Shell\" opowiada o poszukiwaniach przez parę agentów groźnego hakera ukrywającego się pod pseudonimem \"Władca marionetek\".",
+"overviewEn": "In the year 2029, the barriers of our world have been broken down by the net and by cybernetics, but this brings new vulnerability to humans in the form of brain-hacking. When a highly-wanted hacker known as 'The Puppetmaster' begins involving them in politics, Section 9, a group of cybernetically enhanced cops, are called in to investigate and stop the Puppetmaster.",
+"popularity": 11.32,
+"title": "Ghost in the Shell",
+"titleEn": null,
+"tmdbRating": 7.9,
+"trailerKey": "R1K__7QhLaA"
 }
 },
 "movie:933088": {
@@ -67875,7 +68763,7 @@
 }
 },
 "movie:950028": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
 "genres": [
@@ -67895,7 +68783,7 @@
 }
 },
 "movie:9502": {
-"at": "2026-12-19T19:05:51.933993+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
 "genres": [
@@ -67908,7 +68796,7 @@
 "kind": "animation",
 "overview": "Osadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
 "overviewEn": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach.",
-"popularity": 18.39,
+"popularity": 17.56,
 "title": "Kung Fu Panda",
 "titleEn": null,
 "tmdbRating": 7.3,
@@ -68550,6 +69438,25 @@
 "trailerKey": "zySkt53-USU"
 }
 },
+"movie:9654": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/scub2eRSY0c3feyVIZhjZFXvgeV.jpg",
+"genres": [
+28,
+80
+],
+"imdbId": "tt0317740",
+"kind": "movie",
+"overview": "Grupa ekskluzywnych złodziei, pod wodzą mistrza Johna, w skład której wchodzą jeszcze: główny organizator Charlie, jego prawa ręka Steve, komputerowy geniusz Lyle, brawurowy kierowca \"Przystojny\" Rob i ekspert od materiałów wybuchowych Left Ear, kradnie z weneckiego pałacu sejf z wartymi 34 mln dolarów sztabami złota. I w trakcie świętowania udanej akcji Steve nieoczekiwanie wyciąga broń i zabija Johna. Reszta grupy wpada do lodowatej wody. Steve przekonany, że wszystkich uśmiercił - ulatnia się z łupem. Po roku poszukiwań udaje im się go namierzyć w Los Angeles. Aby odzyskać łup, do grupy dołącza córka Johna - Stella, pracującą jako specjalistka od zabezpieczeń sejfów...",
+"overviewEn": "Charlie Croker pulled off the crime of a lifetime. The one thing that he didn't plan on was being double-crossed. Along with a drop-dead gorgeous safecracker, Croker and his team take off to re-steal the loot and end up in a pulse-pounding, pedal-to-the-metal chase that careens up, down, above and below the streets of Los Angeles.",
+"popularity": 7.59,
+"title": "Włoska Robota",
+"titleEn": "The Italian Job",
+"tmdbRating": 6.8,
+"trailerKey": "mJgGUnV9i54"
+}
+},
 "movie:966724": {
 "at": "2026-11-18T22:35:03.709805+00:00",
 "meta": {
@@ -68725,7 +69632,7 @@
 }
 },
 "movie:969681": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
 "genres": [
@@ -69692,6 +70599,27 @@
 "trailerKey": "OP0hloUyhEg"
 }
 },
+"movie:9869": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/26Ftg4S0uORiachoSFR59biJC9c.jpg",
+"genres": [
+18,
+28,
+53,
+80
+],
+"imdbId": "tt0105112",
+"kind": "movie",
+"overview": "Ten film to eksplozja akcji w thrillerze powstałym na podstawie bestsellera Toma Clancy'ego pod tym samym tytułem, z Harrisonem Fordem w roli głównej. Jack Ryan (Ford), były analityk CIA, spędza wakacje w Londynie w towarzystwie żony (Anne Archer) i córki (Thora Birch). Podczas zwiedzania okolic Pałacu Buckingham trafiają w sam środek zamachu IRA na członka królewskiej rodziny (James Fox). Bohaterska interwencja Jacka ratuje życie oficera, ale ma też skutki uboczne - czyni go celem groźnego terrorysty (Sean Bean), którego brat zginął w akcji. Teraz Ryana czeka najtrudniejsza ze wszystkich misji - walka o życie swoje i rodziny.  [opis dystrybutora dvd]",
+"overviewEn": "When CIA Analyst Jack Ryan interferes with an IRA assassination, a renegade faction targets Jack and his family as revenge.",
+"popularity": 5.26,
+"title": "Czas patriotów",
+"titleEn": "Patriot Games",
+"tmdbRating": 6.7,
+"trailerKey": "bq26pM6Om-A"
+}
+},
 "movie:987919": {
 "at": "2026-12-02T18:52:41.594099+00:00",
 "meta": {
@@ -70366,7 +71294,7 @@
 }
 },
 "tv:105009": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
 "genres": [
@@ -70387,7 +71315,7 @@
 }
 },
 "tv:107113": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
 "genres": [
@@ -70407,7 +71335,7 @@
 }
 },
 "tv:107387": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/267CRKdYKlfZbGqPMfBEfZ27plC.jpg",
 "genres": [
@@ -70425,7 +71353,7 @@
 }
 },
 "tv:108255": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
 "genres": [
@@ -70460,7 +71388,7 @@
 }
 },
 "tv:108545": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
 "genres": [
@@ -70495,6 +71423,25 @@
 "titleEn": "Mega Transports",
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"tv:108886": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/igE0tRfgimbQSHoWiC2FJH7tFMl.jpg",
+"genres": [
+18,
+10768
+],
+"imdbId": "tt10236760",
+"kind": "series",
+"overview": "Finnish peace negotiator Ann-Mari Sundell has recently retired from her post as a crisis response adviser in the Ministry for Foreign Affairs. Suddenly, she is invited by the UN mandate to lead an international conflict resolution process in Turkey. As the peace talks proceed, Ann-Mari has to reconcile with her past before her personal life comes in the way of the whole peace process.",
+"overviewEn": "Finnish peace negotiator Ann-Mari Sundell has recently retired from her post as a crisis response adviser in the Ministry for Foreign Affairs. Suddenly, she is invited by the UN mandate to lead an international conflict resolution process in Turkey. As the peace talks proceed, Ann-Mari has to reconcile with her past before her personal life comes in the way of the whole peace process.",
+"popularity": 2.04,
+"title": "Rauhantekijä",
+"titleEn": "Peacemaker",
+"tmdbRating": null,
+"trailerKey": "arH-yzTYUvg"
 }
 },
 "tv:109905": {
@@ -70591,7 +71538,7 @@
 }
 },
 "tv:112922": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jaoGUoXicjJdVbkEz5rovvrZcis.jpg",
 "genres": [
@@ -70605,6 +71552,22 @@
 "popularity": 4.66,
 "title": "LOL: Si te ríes, pierdes",
 "titleEn": "LOL - Last One Laughing Spain",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
+"tv:114656": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/vKk3womxcGLqOZLiGZ2aXA2PtOV.jpg",
+"genres": [],
+"imdbId": "tt13438882",
+"kind": "series",
+"overview": "Hosted by Pat Sajak and Vanna White, celebrity contestants spin the wheel and solve word puzzles for a chance to win up to one million dollars for charity.",
+"overviewEn": "Hosted by Pat Sajak and Vanna White, celebrity contestants spin the wheel and solve word puzzles for a chance to win up to one million dollars for charity.",
+"popularity": 12.98,
+"title": "Celebrity Wheel of Fortune",
+"titleEn": null,
 "tmdbRating": null,
 "trailerKey": null
 }
@@ -70647,7 +71610,7 @@
 }
 },
 "tv:117488": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
 "genres": [
@@ -70816,7 +71779,7 @@
 }
 },
 "tv:125935": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
 "genres": [
@@ -70988,7 +71951,7 @@
 }
 },
 "tv:130853": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
 "genres": [
@@ -71025,7 +71988,7 @@
 }
 },
 "tv:132156": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/k1huLkUD5pjYW3k1hLHfVWXHU2z.jpg",
 "genres": [
@@ -71245,7 +72208,7 @@
 }
 },
 "tv:1416": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
 "genres": [
@@ -71300,7 +72263,7 @@
 }
 },
 "tv:14750": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/pmB8uYJF1WKQCZnJjhnAx2IJjhk.jpg",
 "genres": [
@@ -71379,7 +72342,7 @@
 }
 },
 "tv:153720": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/lE1KM0vBd61lho2O0qdPxEa8CYm.jpg",
 "genres": [
@@ -71434,7 +72397,7 @@
 }
 },
 "tv:1549": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
 "genres": [
@@ -71607,7 +72570,7 @@
 }
 },
 "tv:1711": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/d1MtRbMampXOZ7il2dDF6fDTTNU.jpg",
 "genres": [
@@ -71797,6 +72760,24 @@
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": null
+}
+},
+"tv:196000": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/7SH80iew1boqPUVKhamFu627qjj.jpg",
+"genres": [
+18
+],
+"imdbId": "tt15295430",
+"kind": "series",
+"overview": "Serial \"Śmiertelne Zastrzyki\" opowiada o pielęgniarce Maiken i jej narzeczonym, doktorze Jacobie, którzy utknęli w związku bez żadnej pasji. Ale wszystko się zmienia, gdy na oddziale szpitalnym dołącza do nich młoda norweska pielęgniarka Ida. Bo Ida jest urocza, uwodzicielska i spontaniczna – w krótkim czasie wszyscy zostają najlepszymi przyjaciółmi. Przyjaźń, która zamienia się w pociąg seksualny i czystą pasję. Przez chwilę wszystko jest niesamowite. Ale Ida ma tajemnice. Mroczne sekrety. Wkrótce atrakcyjność przeradza się w strach, gdy Maiken zaczyna podejrzewać, że Ida jest odpowiedzialna za wielokrotne zgony w szpitalu.",
+"overviewEn": "Fatal Injections is about the nurse Maiken and her fiancé, Doctor Jacob who are stuck in a relationship without any passion. But all that changes when a young Norwegian nurse, Ida, joins them at the hospital ward. Because Ida is charming, seductive and spontaneous - in no time they all become best friends. A friendship that turns into sexual attraction and pure passion. For a second everything is amazing. But Ida has secrets. Dark secrets. And soon attraction turns into fear when Maiken begins to suspect that Ida is responsible for multiple deaths at the hospital.",
+"popularity": 3.24,
+"title": "Śmiertelne Zastrzyki",
+"titleEn": "Fatal Injections",
+"tmdbRating": null,
+"trailerKey": "b7yjcpBphPw"
 }
 },
 "tv:196979": {
@@ -72083,7 +73064,7 @@
 }
 },
 "tv:205050": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xcgdODcDuzngTXRtV7AtnAFpWzu.jpg",
 "genres": [
@@ -72156,7 +73137,7 @@
 }
 },
 "tv:207347": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
 "genres": [
@@ -72193,7 +73174,7 @@
 }
 },
 "tv:207863": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
 "genres": [
@@ -72212,7 +73193,7 @@
 }
 },
 "tv:208569": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg",
 "genres": [
@@ -72304,7 +73285,7 @@
 }
 },
 "tv:210178": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/zqkqT0JGAz1x5cRhyOB069bV6ap.jpg",
 "genres": [
@@ -72379,7 +73360,7 @@
 }
 },
 "tv:213194": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/a4FHdQfPGT1T2w4DYUEGgRMxSgZ.jpg",
 "genres": [
@@ -72453,7 +73434,7 @@
 }
 },
 "tv:215307": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/175XLntAuTvTJrOzBWglZrWqoXm.jpg",
 "genres": [
@@ -72529,7 +73510,7 @@
 }
 },
 "tv:216467": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
 "genres": [
@@ -72587,7 +73568,7 @@
 }
 },
 "tv:217745": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/wUg6BaGZRGmbXoU50fk4jCFlWpc.jpg",
 "genres": [
@@ -72663,7 +73644,7 @@
 }
 },
 "tv:218347": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
 "genres": [
@@ -72701,7 +73682,7 @@
 }
 },
 "tv:219053": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/4m1guHlI0yVzMghmkc3qwn4vFen.jpg",
 "genres": [
@@ -72811,7 +73792,7 @@
 }
 },
 "tv:224021": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
 "genres": [
@@ -72849,7 +73830,7 @@
 }
 },
 "tv:224377": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
 "genres": [
@@ -72943,7 +73924,7 @@
 }
 },
 "tv:226637": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/yVP12H81dwaay5B7GVqgO893q2c.jpg",
 "genres": [
@@ -73038,7 +74019,7 @@
 }
 },
 "tv:228696": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/rhu3mzOz2AEWiSkweNUi5q58xFv.jpg",
 "genres": [
@@ -73393,7 +74374,7 @@
 }
 },
 "tv:2370": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/kitfuCa2TqX6oY5HvdFRjMMaLwc.jpg",
 "genres": [
@@ -73411,7 +74392,7 @@
 }
 },
 "tv:237003": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/371vbgkRoGfp0YC7N5Ls3Vng7lL.jpg",
 "genres": [
@@ -73429,7 +74410,7 @@
 }
 },
 "tv:237077": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/kmc2ubUpMu663nSPw2Kf59Wbue9.jpg",
 "genres": [
@@ -73447,7 +74428,7 @@
 }
 },
 "tv:237241": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -73541,7 +74522,7 @@
 }
 },
 "tv:238843": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/hbPUaAY6YQOmqMdwd5qm6JavqGk.jpg",
 "genres": [
@@ -73612,7 +74593,7 @@
 }
 },
 "tv:240936": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jUeSz7rVb8vqbrPVz2n8mG4s3ol.jpg",
 "genres": [
@@ -73632,7 +74613,7 @@
 }
 },
 "tv:241584": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jJYsoPMMQRzfXV73ZpGlPkcXqJP.jpg",
 "genres": [
@@ -73671,7 +74652,7 @@
 }
 },
 "tv:243200": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
 "genres": [
@@ -73689,7 +74670,7 @@
 }
 },
 "tv:243214": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/qIvxKwp8H0jPcEeXs2H0vZTX6af.jpg",
 "genres": [
@@ -73708,7 +74689,7 @@
 }
 },
 "tv:243360": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
 "genres": [
@@ -73729,7 +74710,7 @@
 }
 },
 "tv:243875": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
 "genres": [
@@ -73805,7 +74786,7 @@
 }
 },
 "tv:245684": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/p63GY5JaHX4fine4fgQkhSoqc6r.jpg",
 "genres": [
@@ -73823,7 +74804,7 @@
 }
 },
 "tv:245841": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/t6lbaygKyJ34pp1pV6X9bEsr6X2.jpg",
 "genres": [
@@ -73916,7 +74897,7 @@
 }
 },
 "tv:247769": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
 "genres": [
@@ -73935,7 +74916,7 @@
 }
 },
 "tv:248334": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/f2rsjNgROcPp5OxH0WecRQeBdAJ.jpg",
 "genres": [
@@ -73955,7 +74936,7 @@
 }
 },
 "tv:248830": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
 "genres": [
@@ -73974,7 +74955,7 @@
 }
 },
 "tv:249037": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9l76F6xKDf9YQPaHGy24BOtDxdv.jpg",
 "genres": [
@@ -73992,7 +74973,7 @@
 }
 },
 "tv:249522": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
 "genres": [
@@ -74047,7 +75028,7 @@
 }
 },
 "tv:250307": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
 "genres": [
@@ -74065,7 +75046,7 @@
 }
 },
 "tv:250670": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
 "genres": [
@@ -74231,7 +75212,7 @@
 }
 },
 "tv:254630": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
 "genres": [
@@ -74251,7 +75232,7 @@
 }
 },
 "tv:255055": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
 "genres": [
@@ -74269,7 +75250,7 @@
 }
 },
 "tv:255351": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/pvXOB54QLsGhZwF4o9rmlDgAD5V.jpg",
 "genres": [
@@ -74308,7 +75289,7 @@
 }
 },
 "tv:255690": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/i21aRmSOavuhps0jvB1rZXBDwwb.jpg",
 "genres": [
@@ -74402,7 +75383,7 @@
 }
 },
 "tv:256726": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
 "genres": [
@@ -74478,7 +75459,7 @@
 }
 },
 "tv:258862": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg",
 "genres": [
@@ -74536,7 +75517,7 @@
 }
 },
 "tv:259909": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
 "genres": [
@@ -74576,7 +75557,7 @@
 }
 },
 "tv:260471": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/mDJgsLw4ZNkIRhXySfHr7hDyMXK.jpg",
 "genres": [
@@ -74799,7 +75780,7 @@
 }
 },
 "tv:2734": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
 "genres": [
@@ -74838,7 +75819,7 @@
 }
 },
 "tv:273801": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
 "genres": [
@@ -74989,7 +75970,7 @@
 }
 },
 "tv:274942": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/8O51oCq24CmBOuMS5dAjmmALsqU.jpg",
 "genres": [
@@ -75009,7 +75990,7 @@
 }
 },
 "tv:2750": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/tT78TvxoSFEMQEqoqHJIw472yrF.jpg",
 "genres": [
@@ -75146,7 +76127,7 @@
 }
 },
 "tv:277573": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/AiSepms3TJ4VRuBJHui3bbZdptb.jpg",
 "genres": [
@@ -75223,7 +76204,7 @@
 }
 },
 "tv:279603": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/5BVOw0s15KTPnBYUihtmPWqFZr4.jpg",
 "genres": [
@@ -75357,7 +76338,7 @@
 }
 },
 "tv:283428": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
 "genres": [
@@ -75431,7 +76412,7 @@
 }
 },
 "tv:284838": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ubqZEVCDp86myrZwJpyNwocLrce.jpg",
 "genres": [
@@ -75618,7 +76599,7 @@
 }
 },
 "tv:286867": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/5M3WnHcPHYN3BrLO9ay9VMeKWT2.jpg",
 "genres": [
@@ -75691,7 +76672,7 @@
 }
 },
 "tv:289214": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/dpdmbawI8S3ZqFAoByuIp5JRvlC.jpg",
 "genres": [
@@ -75763,6 +76744,24 @@
 "trailerKey": "2UUB54kGsKM"
 }
 },
+"tv:289832": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/27hjo0GX3w22lE9bDkU4AtXvc2.jpg",
+"genres": [
+99
+],
+"imdbId": "tt32316882",
+"kind": "doc_series",
+"overview": "The HISTORY Channel’s popular series The Secret of Skinwalker Ranch tracks the boldest efforts yet of ranch owner Brandon Fugal and his team to reveal the ultimate truth behind the anomalous property.",
+"overviewEn": "The HISTORY Channel’s popular series The Secret of Skinwalker Ranch tracks the boldest efforts yet of ranch owner Brandon Fugal and his team to reveal the ultimate truth behind the anomalous property.",
+"popularity": 3.14,
+"title": "The Secret of Skinwalker Ranch: Behind the Gates",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": "48r_qFu-PPA"
+}
+},
 "tv:290388": {
 "at": "2026-12-13T19:53:31.628027+00:00",
 "meta": {
@@ -75798,7 +76797,7 @@
 }
 },
 "tv:290564": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/u33XkP4bARiOCW72AvrQU2MT6ls.jpg",
 "genres": [
@@ -75816,7 +76815,7 @@
 }
 },
 "tv:290825": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/k5BvMQBxjpm2QwU9Ddaj9kExna4.jpg",
 "genres": [
@@ -76000,7 +76999,7 @@
 }
 },
 "tv:292741": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
 "genres": [
@@ -76015,7 +77014,7 @@
 "popularity": 72.79,
 "title": "Ukryte w ciemności",
 "titleEn": "Nocturne",
-"tmdbRating": 7.6,
+"tmdbRating": 7.5,
 "trailerKey": "AaEy1f2Dgys"
 }
 },
@@ -76113,9 +77112,9 @@
 }
 },
 "tv:293691": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
-"backdropPath": "/rJpRytNyCwXZz2kzMp2U3TEb5Wa.jpg",
+"backdropPath": "/eFK1v31SCDgctunzLxFdXtPqpik.jpg",
 "genres": [
 99
 ],
@@ -76261,7 +77260,7 @@
 }
 },
 "tv:296244": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
 "genres": [
@@ -76281,7 +77280,7 @@
 }
 },
 "tv:296551": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/c3AZsjinLr4U90bRnsqJSdFi0Fz.jpg",
 "genres": [
@@ -76301,7 +77300,7 @@
 }
 },
 "tv:297438": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/6QwDoRZ7tiRXeMlsYtNto5sSMUg.jpg",
 "genres": [
@@ -76375,7 +77374,7 @@
 }
 },
 "tv:300397": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/h7ggKNdLDCd358OcPGf7CgRyS93.jpg",
 "genres": [
@@ -76412,7 +77411,7 @@
 }
 },
 "tv:302030": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9fCnUBYHIuB6I5LtU3a2y6BGlSP.jpg",
 "genres": [
@@ -76450,7 +77449,7 @@
 }
 },
 "tv:302987": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
 "genres": [
@@ -76843,7 +77842,7 @@
 }
 },
 "tv:310209": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
 "genres": [
@@ -76880,7 +77879,7 @@
 }
 },
 "tv:310295": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/A75QxqzTEx6DU9xraxX5OHUq5dO.jpg",
 "genres": [
@@ -76898,7 +77897,7 @@
 }
 },
 "tv:311379": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jIKkCGRhzHWtPYTEWdbo9yxIsLM.jpg",
 "genres": [
@@ -76971,7 +77970,7 @@
 }
 },
 "tv:312359": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
 "genres": [
@@ -77266,7 +78265,7 @@
 }
 },
 "tv:315569": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/fI4m1z0H9m7El84jMqSjFzmSMtw.jpg",
 "genres": [
@@ -77356,7 +78355,7 @@
 }
 },
 "tv:317460": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/lFGgkQXONfzKfiA3uHYGBFqORpy.jpg",
 "genres": [
@@ -77447,7 +78446,7 @@
 }
 },
 "tv:318497": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/1Y7Z1LcruxeDg7g0DT4GX9r64OS.jpg",
 "genres": [
@@ -77501,7 +78500,7 @@
 }
 },
 "tv:31991": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
 "genres": [
@@ -77596,7 +78595,7 @@
 }
 },
 "tv:320933": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/8DHwT0V6Pp07VHUHXoo2TtaQTNA.jpg",
 "genres": [
@@ -77615,7 +78614,7 @@
 }
 },
 "tv:320935": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/82F7t5uoI9eYb6RyZvO6USNgcqF.jpg",
 "genres": [
@@ -77634,7 +78633,7 @@
 }
 },
 "tv:320936": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/aDdbMas98lyOdspbSqWpqbho5Wx.jpg",
 "genres": [
@@ -77653,7 +78652,7 @@
 }
 },
 "tv:321109": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/labHeM2SKq1LpFqETuLzfFHeMMT.jpg",
 "genres": [
@@ -77690,7 +78689,7 @@
 }
 },
 "tv:321421": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9BTe8tU3OSA29Gn5487bVEGK44b.jpg",
 "genres": [
@@ -77840,7 +78839,7 @@
 }
 },
 "tv:323480": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/huFDzC269NUTrnXQCItNxNZv288.jpg",
 "genres": [
@@ -77862,7 +78861,7 @@
 }
 },
 "tv:323660": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2JECUzaIiv8EIm2kKSLdkFk1tf9.jpg",
 "genres": [
@@ -77880,7 +78879,7 @@
 }
 },
 "tv:324326": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/59oBbiLeG3jeDOUmx6zF6Qfmea3.jpg",
 "genres": [
@@ -78030,7 +79029,7 @@
 }
 },
 "tv:326367": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xQHu8hGhjFgi8Vk5D7KnLcMyhDv.jpg",
 "genres": [
@@ -78064,7 +79063,7 @@
 }
 },
 "tv:328010": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
 "genres": [
@@ -78373,7 +79372,7 @@
 }
 },
 "tv:332713": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
 "genres": [
@@ -78410,7 +79409,7 @@
 }
 },
 "tv:333109": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/1DfEh9sF1mJxKMa6u2lCXCUWyr5.jpg",
 "genres": [
@@ -78558,7 +79557,7 @@
 }
 },
 "tv:334629": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
 "genres": [
@@ -78576,7 +79575,7 @@
 }
 },
 "tv:334702": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/gMTcYXihtu73audRCICZJ2ugyQF.jpg",
 "genres": [
@@ -78594,7 +79593,7 @@
 }
 },
 "tv:334706": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/63Hdhs4VFH7LI2sPQwc5SPIFlc9.jpg",
 "genres": [
@@ -78704,7 +79703,7 @@
 }
 },
 "tv:33587": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/njOnS6rOVtOECsoCtZjYBEcd28p.jpg",
 "genres": [
@@ -78720,6 +79719,24 @@
 "titleEn": null,
 "tmdbRating": null,
 "trailerKey": "Eqzf6FZONKE"
+}
+},
+"tv:335968": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/b6E7yZk9tdRinhPCWjiQq2zU9ZZ.jpg",
+"genres": [
+99
+],
+"imdbId": "tt43329561",
+"kind": "doc_series",
+"overview": "Across habitats, predators rule. Not by force, but by intellect and strategy. From a cobra calculating a next strike, to a lioness strategising a take-down, the hunt begins in the mind of a predator.",
+"overviewEn": "Across habitats, predators rule. Not by force, but by intellect and strategy. From a cobra calculating a next strike, to a lioness strategising a take-down, the hunt begins in the mind of a predator.",
+"popularity": 0.49,
+"title": "Mind of a Predator",
+"titleEn": null,
+"tmdbRating": null,
+"trailerKey": null
 }
 },
 "tv:335981": {
@@ -78761,7 +79778,7 @@
 }
 },
 "tv:336139": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/yXnQpMsbuTmtV5qRaRsM1rX28PR.jpg",
 "genres": [
@@ -78854,7 +79871,7 @@
 }
 },
 "tv:337122": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2dzpcwDLFJpAQuevloLElv1OtX0.jpg",
 "genres": [
@@ -79003,7 +80020,7 @@
 }
 },
 "tv:338239": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [],
@@ -79019,7 +80036,7 @@
 }
 },
 "tv:338292": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/5Wp70btcm3zuVyrv1lMqzW8r6NO.jpg",
 "genres": [
@@ -79269,7 +80286,7 @@
 }
 },
 "tv:339979": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/g0lDISbZAhHprp5nSEYeteIeGLd.jpg",
 "genres": [
@@ -79557,7 +80574,7 @@
 }
 },
 "tv:341168": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/tNKOlFDO83UzPaB9dCbX346AZrp.jpg",
 "genres": [
@@ -79684,7 +80701,7 @@
 }
 },
 "tv:341600": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/kIJyyEolrxCOvvOZSfPou9JZujA.jpg",
 "genres": [
@@ -79843,7 +80860,7 @@
 }
 },
 "tv:342003": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/iGUDJeUk1liWmi37ViCzsmlrQVg.jpg",
 "genres": [
@@ -79880,7 +80897,7 @@
 }
 },
 "tv:342075": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
 "genres": [
@@ -79934,7 +80951,7 @@
 }
 },
 "tv:342304": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
 "genres": [],
@@ -80021,7 +81038,7 @@
 }
 },
 "tv:342613": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/6Vgd2v9QKxhNQ42fqPVnWHjXxXx.jpg",
 "genres": [
@@ -80077,7 +81094,7 @@
 }
 },
 "tv:342644": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/rc7ggGGGQe51K31d7Z4BvAzpxgK.jpg",
 "genres": [
@@ -80238,7 +81255,7 @@
 }
 },
 "tv:343253": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
 "genres": [
@@ -80368,7 +81385,7 @@
 }
 },
 "tv:344150": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg",
 "genres": [
@@ -80386,7 +81403,7 @@
 }
 },
 "tv:344155": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -80421,7 +81438,7 @@
 }
 },
 "tv:344317": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg",
 "genres": [
@@ -80440,7 +81457,7 @@
 }
 },
 "tv:344413": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -80459,7 +81476,7 @@
 }
 },
 "tv:344510": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
 "genres": [
@@ -80495,7 +81512,7 @@
 }
 },
 "tv:344580": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/xwQdwpjEZ6ld8iRk5bdcqSjPKSL.jpg",
 "genres": [
@@ -80685,7 +81702,7 @@
 }
 },
 "tv:345259": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/o4jEFikgu9ARSAQjfOUQFa3Or22.jpg",
 "genres": [
@@ -80703,7 +81720,7 @@
 }
 },
 "tv:345316": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/iRh77kBK9cxi7RBjkSKC1HPEJmL.jpg",
 "genres": [
@@ -80758,7 +81775,7 @@
 }
 },
 "tv:345988": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -80846,7 +81863,7 @@
 }
 },
 "tv:346528": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -80866,7 +81883,7 @@
 }
 },
 "tv:346530": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": null,
 "genres": [
@@ -80924,7 +81941,7 @@
 }
 },
 "tv:36409": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2tUbAHofT2jy4IjeF4rGPA280KR.jpg",
 "genres": [
@@ -81019,7 +82036,7 @@
 }
 },
 "tv:387": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
 "genres": [
@@ -81193,7 +82210,7 @@
 }
 },
 "tv:44006": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
 "genres": [
@@ -81304,7 +82321,7 @@
 }
 },
 "tv:456": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
 "genres": [
@@ -81421,7 +82438,7 @@
 }
 },
 "tv:4614": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
 "genres": [
@@ -81441,7 +82458,7 @@
 }
 },
 "tv:46268": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
 "genres": [
@@ -81458,8 +82475,28 @@
 "trailerKey": "zuUciIKohWE"
 }
 },
+"tv:46410": {
+"at": "2026-12-24T20:37:58.268949+00:00",
+"meta": {
+"backdropPath": "/dz1IE2ofDb5qo3w2pd2z3f45bRh.jpg",
+"genres": [
+16,
+35,
+10751
+],
+"imdbId": "tt2279853",
+"kind": "series",
+"overview": "Based on the books by Sam McBratney, and illustrated by Anita Jeram, Guess How Much I Love You sees Little and Big Nutbrown Hare explore their beautiful surroundings, play with their friends and delight in the love between them. The series not only explores the tender idea of the boundless love between father and son, but opens up their world... a beautiful and pristine valley full of playful friends and delights of nature in every season.",
+"overviewEn": "Based on the books by Sam McBratney, and illustrated by Anita Jeram, Guess How Much I Love You sees Little and Big Nutbrown Hare explore their beautiful surroundings, play with their friends and delight in the love between them. The series not only explores the tender idea of the boundless love between father and son, but opens up their world... a beautiful and pristine valley full of playful friends and delights of nature in every season.",
+"popularity": 3.47,
+"title": "Nawet nie wiesz jak bardzo Cię kocham",
+"titleEn": "Guess How Much I Love You",
+"tmdbRating": null,
+"trailerKey": null
+}
+},
 "tv:4656": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
 "genres": [
@@ -81754,7 +82791,7 @@
 }
 },
 "tv:549": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
 "genres": [
@@ -81791,7 +82828,7 @@
 }
 },
 "tv:55808": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/mmRm55pCBRUmWGscuLncdfcVmGm.jpg",
 "genres": [
@@ -81867,7 +82904,7 @@
 }
 },
 "tv:58841": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
 "genres": [
@@ -81904,7 +82941,7 @@
 }
 },
 "tv:60603": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
 "genres": [
@@ -82017,7 +83054,7 @@
 }
 },
 "tv:61833": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
 "genres": [
@@ -82142,7 +83179,7 @@
 }
 },
 "tv:62505": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
 "genres": [
@@ -82220,7 +83257,7 @@
 }
 },
 "tv:62650": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg",
 "genres": [
@@ -82256,7 +83293,7 @@
 }
 },
 "tv:62957": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/4XsXz6gGD2WcdMgGz4RUtWqgwA0.jpg",
 "genres": [
@@ -82294,7 +83331,7 @@
 }
 },
 "tv:63926": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
 "genres": [
@@ -82370,7 +83407,7 @@
 }
 },
 "tv:6480": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
 "genres": [
@@ -82389,7 +83426,7 @@
 }
 },
 "tv:64840": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
 "genres": [
@@ -82676,7 +83713,7 @@
 }
 },
 "tv:69880": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/u8EUQWxMVYnUENwAhKyoRE5iBCa.jpg",
 "genres": [
@@ -82794,7 +83831,7 @@
 }
 },
 "tv:72793": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
 "genres": [
@@ -82850,7 +83887,7 @@
 }
 },
 "tv:73758": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/psHBCVewTbNTvgvCiV5GruZ51V9.jpg",
 "genres": [
@@ -82945,7 +83982,7 @@
 }
 },
 "tv:75219": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
 "genres": [
@@ -83058,7 +84095,7 @@
 }
 },
 "tv:77631": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/bE9xK4FMkIy4FbtZSrtItiGdyYK.jpg",
 "genres": [
@@ -83115,7 +84152,7 @@
 }
 },
 "tv:79461": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/2NzL5R69vWrVm8P5wAMzGM5PueX.jpg",
 "genres": [
@@ -83154,7 +84191,7 @@
 }
 },
 "tv:79744": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
 "genres": [
@@ -83383,7 +84420,7 @@
 }
 },
 "tv:82596": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
 "genres": [
@@ -83823,7 +84860,7 @@
 }
 },
 "tv:90046": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
 "genres": [
@@ -84099,7 +85136,7 @@
 }
 },
 "tv:96152": {
-"at": "2026-12-24T12:23:53.306455+00:00",
+"at": "2026-12-24T20:37:58.268949+00:00",
 "meta": {
 "backdropPath": "/k4LJJSlCiQ6hILu1kHGfQO8gARN.jpg",
 "genres": [
