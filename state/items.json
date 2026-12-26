@@ -4045,7 +4045,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "appletv",
 "source": "tmdb",
@@ -4082,7 +4082,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "appletv",
 "source": "tmdb",
@@ -4167,6 +4167,45 @@
 "titleEn": "Disclosure Day",
 "tmdbId": 1275779,
 "trailerKey": "XmEFhm8uM0E"
+},
+"appletv:movie:12766:free": {
+"access": "free",
+"backdropPath": "/oftyzHLMpnpOHe5gV5Vvf0tu7o6.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:12766:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37,
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Trane i Erin po zakończeniu wojny secesyjnej szukają zatrudnienia. Wynajmują się do ochrony cesarza Meksyku, Maksymiliana, który zabiera kobiety ze swego dworu do Vera Cruz. Tymczasem okazuje się również, że do Vera Cruz podąża transport złota, na który czyhają rewolucjoniści, a który próbują ochronić siły lojalne wobec cesarza. Oczywiście Trane i Erin lądują w samym środku zamieszania...",
+"overviewEn": "After the American Civil War, mercenaries travel to Mexico to fight in their revolution for money. The former soldier and gentleman Benjamin Trane meets the gunman and killer Joe Erin and his men, and together they are hired by the Emperor Maximillian and the Marquis Henri de Labordere to escort the Countess Marie Duvarre to the harbor of Vera Cruz.",
+"popularity": 2.84,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 13355,
+"tmdb": 6.7
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Vera Cruz",
+"titleEn": null,
+"tmdbId": 12766,
+"trailerKey": "rUIVb32Qf9M"
 },
 "appletv:movie:1280115:sub": {
 "access": "sub",
@@ -15106,6 +15145,45 @@
 "tmdbId": 2322,
 "trailerKey": "VNy4zC-wy_M"
 },
+"appletv:movie:2383:free": {
+"access": "free",
+"backdropPath": "/3wcDKBiMnCEZBIg5ADN1dZ7L44i.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:2383:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1885 roku, wysoko w niedostępnych górach Brytyjskiej Kolumbii, niedźwiedzica, próbując zdobyć miód z gniazda dzikich pszczół, ginie pod nagle oberwanym głazem. Jej młode zostaje zupełnie samo w świecie pełnym niebezpieczeństw.",
+"overviewEn": "An orphan bear cub hooks up with an adult male as they try to dodge human hunters.",
+"popularity": 3.23,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 20886,
+"tmdb": 7.1
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Niedźwiadek",
+"titleEn": "The Bear",
+"tmdbId": 2383,
+"trailerKey": "S0tX2wKi6O0"
+},
 "appletv:movie:24272:sub": {
 "access": "sub",
 "backdropPath": "/now66piqxrMuwM0dS0gp3wEewAM.jpg",
@@ -15334,6 +15412,43 @@
 "titleEn": "Salting the Battlefield",
 "tmdbId": 260339,
 "trailerKey": "HO_gxK5SsUA"
+},
+"appletv:movie:26171:free": {
+"access": "free",
+"backdropPath": "/bJo0O0swYl7Dc51PR6AGWBXBdiY.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:26171:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Frank przez całe życie ciężko pracował, by zapewnić szczęśliwe życie rodzinie. Po śmierci żony odkrywa, że właściwie nie zna dorosłych już dzieci. Wyrusza w podróż, podczas której chce odwiedzić każde z nich i jak najwięcej się o nim dowiedzieć. Ku jego zaskoczeniu okazuje się, że David, Amy, Robert i Rosie wcale nie mają się tak dobrze, jak sądził.",
+"overviewEn": "Eight months after the death of his wife, Frank Goode looks forward to a reunion with his four adult children. When all of them cancel their visits at the last minute, Frank, against the advice of his doctor, sets out on a road trip to reconnect with his offspring. As he visits each one in turn, Frank finds that his children's lives are not quite as picture-perfect as they've made them out to be.",
+"popularity": 4.16,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 68481,
+"tmdb": 6.8
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Wszyscy mają się dobrze",
+"titleEn": "Everybody's Fine",
+"tmdbId": 26171,
+"trailerKey": "eVdPzkJiYo4"
 },
 "appletv:movie:262:sub": {
 "access": "sub",
@@ -37836,6 +37951,44 @@
 "tmdbId": 1148046,
 "trailerKey": null
 },
+"canalplus:movie:1149137:free": {
+"access": "free",
+"backdropPath": "/Ag1XghiFAN9K6e3PcSLdl0nWJTV.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1149137:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
+"overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
+"popularity": 0.65,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 354,
+"tmdb": 6.3
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "O psie, który jeździł koleją",
+"titleEn": "Lampo, the Travelling Dog",
+"tmdbId": 1149137,
+"trailerKey": "YqUeJbVajhU"
+},
 "canalplus:movie:1151265:paid": {
 "access": "paid",
 "backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
@@ -43317,6 +43470,44 @@
 "tmdbId": 1239131,
 "trailerKey": "RpCQjLVU9aQ"
 },
+"canalplus:movie:1239288:sub": {
+"access": "sub",
+"backdropPath": "/af7mgiKiFRdlsv01F18AP5rHEz6.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1239288:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "When an aspiring actress in a military role-playing facility falls in love with a soldier cast as an insurgent, their unsimulated emotions threaten to derail the performance.",
+"overviewEn": "When an aspiring actress in a military role-playing facility falls in love with a soldier cast as an insurgent, their unsimulated emotions threaten to derail the performance.",
+"popularity": 1.5,
+"ratings": {
+"imdb": 5.6,
+"imdbVotes": 1483,
+"tmdb": 5.7
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Atropia",
+"titleEn": null,
+"tmdbId": 1239288,
+"trailerKey": "LKL6cl2MlB0"
+},
 "canalplus:movie:123945:free": {
 "access": "free",
 "backdropPath": "/eIJrTFganHcbnsEwrXSWYPcUQlg.jpg",
@@ -46000,7 +46191,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -46037,7 +46228,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -55695,7 +55886,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -55733,7 +55924,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -55857,6 +56048,80 @@
 "titleEn": "The Breadwinner",
 "tmdbId": 1440050,
 "trailerKey": "m76VzoDfQWQ"
+},
+"canalplus:movie:1440171:paid": {
+"access": "paid",
+"backdropPath": "/aVURAVMksgcpTWQEPJ2Nnu1XlXH.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1440171:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zniknięcie żony całkowicie załamuje Fernanda. Bez celu przyjmuje tożsamość innego mężczyzny i zostaje ogrodnikiem na portugalskiej posiadłości.",
+"overviewEn": "The disappearance of his wife leaves Fernando, a quiet geography teacher, completely devastated. Aimless, he assumes another man’s identity as a gardener on a Portuguese estate, where he forms an unexpected friendship with the owner, stepping into a new life that isn’t his own.",
+"popularity": 1.11,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 1779,
+"tmdb": 6.6
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Dom w Portugalii",
+"titleEn": "The Portuguese House",
+"tmdbId": 1440171,
+"trailerKey": "lfHoDwJL2F4"
+},
+"canalplus:movie:1440171:sub": {
+"access": "sub",
+"backdropPath": "/aVURAVMksgcpTWQEPJ2Nnu1XlXH.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1440171:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zniknięcie żony całkowicie załamuje Fernanda. Bez celu przyjmuje tożsamość innego mężczyzny i zostaje ogrodnikiem na portugalskiej posiadłości.",
+"overviewEn": "The disappearance of his wife leaves Fernando, a quiet geography teacher, completely devastated. Aimless, he assumes another man’s identity as a gardener on a Portuguese estate, where he forms an unexpected friendship with the owner, stepping into a new life that isn’t his own.",
+"popularity": 1.11,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 1779,
+"tmdb": 6.6
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Dom w Portugalii",
+"titleEn": "The Portuguese House",
+"tmdbId": 1440171,
+"trailerKey": "lfHoDwJL2F4"
 },
 "canalplus:movie:1440417:sub": {
 "access": "sub",
@@ -73651,6 +73916,84 @@
 "tmdbId": 25503,
 "trailerKey": "q4cw25jdsCA"
 },
+"canalplus:movie:25523:paid": {
+"access": "paid",
+"backdropPath": "/qhL6H6UmYQw0k2DZPtb2hREpw36.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:25523:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+14,
+35,
+10751
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Lord Farquaad został zjedzony przez smoczycę, ale jego duch powrócił. Zjawa jest tak samo zła i podła jak król przed pożarciem. Z pomocą Theloniousa porywa Fionę. Shrek i osioł wyruszają, aby ją ocalić. Pomaga im w tym smoczyca. Muszą się spieszyć, zanim Fiona spadnie na tratwie z wodospadu.",
+"overviewEn": "Lord Farquaad was eaten by the dragon, but his ghost has returned, and he's still evil. With the help of his henchman, Thelonious, he kidnaps Fiona. Shrek and the donkey set out to save her, with help from the dragon, before she goes over a waterfall on a raft.",
+"popularity": 2.65,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 6898,
+"tmdb": 5.9
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Shrek i duch Lorda Farquaada",
+"titleEn": "Shrek 3-D",
+"tmdbId": 25523,
+"trailerKey": "I41dp59dY3A"
+},
+"canalplus:movie:25523:sub": {
+"access": "sub",
+"backdropPath": "/qhL6H6UmYQw0k2DZPtb2hREpw36.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:25523:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+14,
+35,
+10751
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Lord Farquaad został zjedzony przez smoczycę, ale jego duch powrócił. Zjawa jest tak samo zła i podła jak król przed pożarciem. Z pomocą Theloniousa porywa Fionę. Shrek i osioł wyruszają, aby ją ocalić. Pomaga im w tym smoczyca. Muszą się spieszyć, zanim Fiona spadnie na tratwie z wodospadu.",
+"overviewEn": "Lord Farquaad was eaten by the dragon, but his ghost has returned, and he's still evil. With the help of his henchman, Thelonious, he kidnaps Fiona. Shrek and the donkey set out to save her, with help from the dragon, before she goes over a waterfall on a raft.",
+"popularity": 2.65,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 6898,
+"tmdb": 5.9
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Shrek i duch Lorda Farquaada",
+"titleEn": "Shrek 3-D",
+"tmdbId": 25523,
+"trailerKey": "I41dp59dY3A"
+},
 "canalplus:movie:256913:paid": {
 "access": "paid",
 "backdropPath": "/2VucpMBvY5khDzwN5rqml9OwE77.jpg",
@@ -83438,6 +83781,82 @@
 "titleEn": "Best of the Best 4: Without Warning",
 "tmdbId": 36567,
 "trailerKey": "inTiWn-3V2s"
+},
+"canalplus:movie:3685:paid": {
+"access": "paid",
+"backdropPath": "/1f9kaPcMAHGZmy3F81Z0d041UXX.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:3685:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ekranizacja najsłynniejszej powieści Karola Maya, której akcja rozgrywa się w malowniczych sceneriach Dzikiego Zachodu. Winnetou jest młodym, szlachetnym wodzem indiańskiego plemienia Apaczów, a także świetnym tropicielem i strzelcem posługującym się srebrną strzelbą. Jego przyjacielem i towarzyszem licznych przygód jest Old Shatterhand - biały traper, z którym Winnetou zawarł przymierze krwi. Razem z nim, a także innymi niezwykłymi towarzyszami, Winnetou wyrusza na wyprawy pełne niebezpiecznych przygód, dzięki którym poznamy czym jest godność, odwaga i braterstwo ludzi różnych ras.",
+"overviewEn": "The construction of the Great Western Railroad creates heavy conflict between the railway company and neighboring Indian tribes. Worse, criminal gang leader Santer sets his eyes on a gold mine located on holy Indian land and influences the construction supervisor to re-rout the planned railroad straight through Apache land. Old Shatterhand, who works as a measurement technician, discovers the evil plan and searches contact with the Apaches in an effort to avert war.",
+"popularity": 2.61,
+"ratings": {
+"imdb": 6.8,
+"imdbVotes": 5290,
+"tmdb": 6.8
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Winnetou: Złoto Apaczów",
+"titleEn": "Apache Gold",
+"tmdbId": 3685,
+"trailerKey": null
+},
+"canalplus:movie:3685:sub": {
+"access": "sub",
+"backdropPath": "/1f9kaPcMAHGZmy3F81Z0d041UXX.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:3685:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Ekranizacja najsłynniejszej powieści Karola Maya, której akcja rozgrywa się w malowniczych sceneriach Dzikiego Zachodu. Winnetou jest młodym, szlachetnym wodzem indiańskiego plemienia Apaczów, a także świetnym tropicielem i strzelcem posługującym się srebrną strzelbą. Jego przyjacielem i towarzyszem licznych przygód jest Old Shatterhand - biały traper, z którym Winnetou zawarł przymierze krwi. Razem z nim, a także innymi niezwykłymi towarzyszami, Winnetou wyrusza na wyprawy pełne niebezpiecznych przygód, dzięki którym poznamy czym jest godność, odwaga i braterstwo ludzi różnych ras.",
+"overviewEn": "The construction of the Great Western Railroad creates heavy conflict between the railway company and neighboring Indian tribes. Worse, criminal gang leader Santer sets his eyes on a gold mine located on holy Indian land and influences the construction supervisor to re-rout the planned railroad straight through Apache land. Old Shatterhand, who works as a measurement technician, discovers the evil plan and searches contact with the Apaches in an effort to avert war.",
+"popularity": 2.61,
+"ratings": {
+"imdb": 6.8,
+"imdbVotes": 5290,
+"tmdb": 6.8
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Winnetou: Złoto Apaczów",
+"titleEn": "Apache Gold",
+"tmdbId": 3685,
+"trailerKey": null
 },
 "canalplus:movie:368840:paid": {
 "access": "paid",
@@ -94384,6 +94803,43 @@
 "tmdbId": 48466,
 "trailerKey": null
 },
+"canalplus:movie:484718:paid": {
+"access": "paid",
+"backdropPath": "/vKzbIoHhk1z9DWYi8kyFe9Gg0HF.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:484718:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Akeem dowiaduje się, że ma w Ameryce syna i natychmiast tam wraca, by poznać swojego potomka, a zarazem następcę tronu Zamundy.",
+"overviewEn": "Prince Akeem Joffer is set to become King of Zamunda when he discovers he has a son he never knew about in America – a street savvy Queens native named Lavelle. Honoring his royal father's dying wish to groom this son as the crown prince, Akeem and Semmi set off to America once again.",
+"popularity": 4.77,
+"ratings": {
+"imdb": 5.3,
+"imdbVotes": 82744,
+"tmdb": 6.3
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Książę w Nowym Jorku 2",
+"titleEn": "Coming 2 America",
+"tmdbId": 484718,
+"trailerKey": "x5lrkdvEZGg"
+},
 "canalplus:movie:485346:sub": {
 "access": "sub",
 "backdropPath": "/tGoVI5VJpwuDupaqeN3guWuoAke.jpg",
@@ -99999,6 +100455,44 @@
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "canalplus:movie:5636:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Wódz Apaczów Winnetou i jego biały brat Old Shatterhand wędrują przez prerię w poszukiwaniu mitycznego Srebrnego Jeziora. Nie wiedzą jednak, że podąża tam również ze swymi kompanami okrutny łotr, pułkownik Brinkley, który chce odnaleźć pradawny indiański skarb. Pułkownik ma w posiadaniu połowę mapy, którą zdobył zabijając Engela. Żeby dotrzeć do skarbu, musi mieć drugą połowę, która jest w posiadaniu pana Pattersona i jego pięknej córki Ellen. Winnetou i jego przyjaciel, próbują dotrzeć do nich jako pierwsi, ale pułkownik uprzedza ich działania.",
+"overviewEn": "Fred Engel's father is murdered by Colonel Brinkley in order to acquire a treasure map, however the Colonel only acquires half of it, the other half as held by Mrs. Butler. Discovering the scene of the crime, Old Shatterhand and Winnetou help Fred bring his father's murderer to justice and locate the treasure of Silver Lake.",
+"popularity": 1.94,
+"ratings": {
+"imdb": 6.8,
+"imdbVotes": 4146,
+"tmdb": 7.1
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Winnetou: Skarb w Srebrnym Jeziorze",
+"titleEn": "Treasure of Silver Lake",
+"tmdbId": 5636,
+"trailerKey": "2ABAq6xugQs"
+},
+"canalplus:movie:5636:sub": {
+"access": "sub",
+"backdropPath": "/rNqagxqo0c4FF4no7mlArTKlf24.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:5636:sub",
 "mediaType": "movie",
 "meta": {
 "allEpisodes": false,
@@ -109985,6 +110479,82 @@
 "tmdbId": 72869,
 "trailerKey": null
 },
+"canalplus:movie:72993:paid": {
+"access": "paid",
+"backdropPath": "/g9UJ5gkz4ruAPDQJSy0jsgh5mZj.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:72993:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Młoda kobieta, Fragancia Fernandez (Alicia Vikander), jest podejrzana o zabójstwo syna bogatego przedsiębiorcy, Richarda Perssona (Bill Skarsgård). Na posterunku przesłuchuje ją inspektor Samnerud (Tomas von Brömssen), który ma wątpliwości co do winy dziewczyny. Okazuje się, że kobieta bardzo dobrze znała ofiarę. Kiedy policjant nalega, by Fragancia przybliżyła mu związek jaki łączył ją z zamordowanym, ta postanawia opowiedzieć inspektorowi historię swojego życia, w której przedstawia skomplikowane relacje pomiędzy nią, Richardem, przyjacielem hokeistą (Björn Gustafsson) oraz jej rodziną.",
+"overviewEn": "Fragancia is arrested for the attempted murder of Richard Persson, the son of a powerful factory owner. During the interrogation her amazing and remarkable life story is revealed. We follow her through her impoverished childhood, her adolescence where she meets the great love of her life, ice hockey star Petterson-Jonsson and the lead up to the fatal night where the story begins.",
+"popularity": 1.17,
+"ratings": {
+"imdb": 5.9,
+"imdbVotes": 3093,
+"tmdb": 5.4
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Klejnoty koronne",
+"titleEn": "The Crown Jewels",
+"tmdbId": 72993,
+"trailerKey": "CeYCfuCDwcA"
+},
+"canalplus:movie:72993:sub": {
+"access": "sub",
+"backdropPath": "/g9UJ5gkz4ruAPDQJSy0jsgh5mZj.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:72993:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Młoda kobieta, Fragancia Fernandez (Alicia Vikander), jest podejrzana o zabójstwo syna bogatego przedsiębiorcy, Richarda Perssona (Bill Skarsgård). Na posterunku przesłuchuje ją inspektor Samnerud (Tomas von Brömssen), który ma wątpliwości co do winy dziewczyny. Okazuje się, że kobieta bardzo dobrze znała ofiarę. Kiedy policjant nalega, by Fragancia przybliżyła mu związek jaki łączył ją z zamordowanym, ta postanawia opowiedzieć inspektorowi historię swojego życia, w której przedstawia skomplikowane relacje pomiędzy nią, Richardem, przyjacielem hokeistą (Björn Gustafsson) oraz jej rodziną.",
+"overviewEn": "Fragancia is arrested for the attempted murder of Richard Persson, the son of a powerful factory owner. During the interrogation her amazing and remarkable life story is revealed. We follow her through her impoverished childhood, her adolescence where she meets the great love of her life, ice hockey star Petterson-Jonsson and the lead up to the fatal night where the story begins.",
+"popularity": 1.17,
+"ratings": {
+"imdb": 5.9,
+"imdbVotes": 3093,
+"tmdb": 5.4
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Klejnoty koronne",
+"titleEn": "The Crown Jewels",
+"tmdbId": 72993,
+"trailerKey": "CeYCfuCDwcA"
+},
 "canalplus:movie:730047:sub": {
 "access": "sub",
 "backdropPath": "/cfDQh8STZvzXtyr1iyb4cXzkLju.jpg",
@@ -110009,11 +110579,11 @@
 "origin": "diff",
 "overview": "Główny bohater, Cyrano de Bergerac, człowiek wyprzedzający swoje czasy, wzbudza zachwyty biegłością, z jaką posługuje się zarówno słowem, jak i szpadą. Jest jednak przekonany, że jego powierzchowność czyni go niegodnym olśniewającej Roxanne. Zamiast szczerze wyznać miłość przyjaciółce, milczy. Ta zaś, nieświadoma jego uczuć, zakochuje się w młodym żołnierzu Christianie.",
 "overviewEn": "A man ahead of his time, Cyrano de Bergerac dazzles whether with ferocious wordplay at a verbal joust or with brilliant swordplay in a duel. But, convinced that his appearance renders him unworthy of the love of a devoted friend, the luminous Roxanne, Cyrano has yet to declare his feelings for her—and Roxanne has fallen in love, at first sight, with Christian.",
-"popularity": 2.26,
+"popularity": 2.65,
 "ratings": {
 "imdb": 6.4,
 "imdbVotes": 16652,
-"tmdb": 6.3
+"tmdb": 6.4
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -128066,7 +128636,7 @@
 "origin": "diff",
 "overview": "Madison, menedżerka dużego domu towarowego, wpada na odważny pomysł: zamiast tradycyjnego, starszego Mikołaja chce zatrudnić młodego, stylowego Świętego, który przyciągnie klientów i odświeży świąteczny wizerunek sklepu. Problem w tym, że żaden kandydat nie spełnia jej oczekiwań… aż jej najlepszy przyjaciel Ethan postanawia wcielić się w Mikołaja, o jakim Madison marzy. Między przymiarkami kostiumów, sesjami zdjęciowymi i przedświątecznym chaosem zaczyna rodzić się coś więcej niż przyjaźń.",
 "overviewEn": "When department store executive Madison is charged with coming up with a fresh idea for the holiday season, she decides that instead of a classic Santa, this year they would hire a young Santa with lots of fashionable style.",
-"popularity": 0.76,
+"popularity": 0.61,
 "ratings": {
 "imdb": 5.7,
 "imdbVotes": 404
@@ -131068,6 +131638,45 @@
 "titleEn": "The Blue Trail",
 "tmdbId": 1172265,
 "trailerKey": "mY0ltgbsjU8"
+},
+"cda:movie:1178451:paid": {
+"access": "paid",
+"backdropPath": "/5qhMUHDhXWyn7e4TwPorUECPEQC.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1178451:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pawlak i Kargul - bohaterowie kultowej trylogii ,,Sami swoi\", przed trafieniem na Ziemie Odzyskane byli sąsiadami we wsi na Podolu. I już wtedy było to wybuchowe sąsiedztwo. „Sami swoi. Początek” opowie o początkach ich relacji.",
+"overviewEn": "Pawlak and Kargul – the protagonists of the cult-favourite trilogy “Our Folks” – had been neighbours in a village in Podolia before they ended up in the Recovered Territories. Even then, it was one explosive neighbourhood.",
+"popularity": 0.52,
+"ratings": {
+"imdb": 5.3,
+"imdbVotes": 684,
+"tmdb": 5.7
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Sami swoi. Początek",
+"titleEn": "Our Folks: The Beginning",
+"tmdbId": 1178451,
+"trailerKey": "XSMc2Gm0hU8"
 },
 "cda:movie:1179085:sub": {
 "access": "sub",
@@ -173331,6 +173940,45 @@
 "tmdbId": 1051891,
 "trailerKey": "uY93F2EAHD8"
 },
+"hbomax:movie:1051891:sub": {
+"access": "sub",
+"backdropPath": "/wkPPRIducGfsbaUPsWfw0MCQdX7.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:1051891:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+12,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy 93-letnia Thelma Post zostaje oszukana przez oszusta telefonicznego podającego się za jej wnuka, wyrusza w zdradziecką podróż przez miasto, aby odzyskać to, co zostało jej odebrane.",
+"overviewEn": "When 93-year-old Thelma Post gets duped by a phone scammer pretending to be her grandson, she sets out on a treacherous quest across the city to reclaim what was taken from her.",
+"popularity": 3.98,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 30831,
+"tmdb": 6.8
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Thelma",
+"titleEn": null,
+"tmdbId": 1051891,
+"trailerKey": "uY93F2EAHD8"
+},
 "hbomax:movie:1056444:paid": {
 "access": "paid",
 "backdropPath": "/ikSh3tZGbCp3ZMwHFCBdBwEmClb.jpg",
@@ -175330,6 +175978,44 @@
 "titleEn": null,
 "tmdbId": 1238670,
 "trailerKey": null
+},
+"hbomax:movie:1239288:sub": {
+"access": "sub",
+"backdropPath": "/af7mgiKiFRdlsv01F18AP5rHEz6.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:1239288:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "When an aspiring actress in a military role-playing facility falls in love with a soldier cast as an insurgent, their unsimulated emotions threaten to derail the performance.",
+"overviewEn": "When an aspiring actress in a military role-playing facility falls in love with a soldier cast as an insurgent, their unsimulated emotions threaten to derail the performance.",
+"popularity": 1.5,
+"ratings": {
+"imdb": 5.6,
+"imdbVotes": 1483,
+"tmdb": 5.7
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Atropia",
+"titleEn": null,
+"tmdbId": 1239288,
+"trailerKey": "LKL6cl2MlB0"
 },
 "hbomax:movie:12405:paid": {
 "access": "paid",
@@ -178381,6 +179067,43 @@
 "tmdbId": 1440050,
 "trailerKey": "m76VzoDfQWQ"
 },
+"hbomax:movie:1440171:paid": {
+"access": "paid",
+"backdropPath": "/aVURAVMksgcpTWQEPJ2Nnu1XlXH.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:1440171:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zniknięcie żony całkowicie załamuje Fernanda. Bez celu przyjmuje tożsamość innego mężczyzny i zostaje ogrodnikiem na portugalskiej posiadłości.",
+"overviewEn": "The disappearance of his wife leaves Fernando, a quiet geography teacher, completely devastated. Aimless, he assumes another man’s identity as a gardener on a Portuguese estate, where he forms an unexpected friendship with the owner, stepping into a new life that isn’t his own.",
+"popularity": 1.11,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 1779,
+"tmdb": 6.6
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Dom w Portugalii",
+"titleEn": "The Portuguese House",
+"tmdbId": 1440171,
+"trailerKey": "lfHoDwJL2F4"
+},
 "hbomax:movie:1443576:paid": {
 "access": "paid",
 "backdropPath": "/jVwvhKpw6a7c7JmHhMykKAn7buQ.jpg",
@@ -181399,6 +182122,45 @@
 "titleEn": "Merry Madagascar",
 "tmdbId": 25472,
 "trailerKey": "SvjEHkYm4cY"
+},
+"hbomax:movie:25523:paid": {
+"access": "paid",
+"backdropPath": "/qhL6H6UmYQw0k2DZPtb2hREpw36.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:25523:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+14,
+35,
+10751
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Lord Farquaad został zjedzony przez smoczycę, ale jego duch powrócił. Zjawa jest tak samo zła i podła jak król przed pożarciem. Z pomocą Theloniousa porywa Fionę. Shrek i osioł wyruszają, aby ją ocalić. Pomaga im w tym smoczyca. Muszą się spieszyć, zanim Fiona spadnie na tratwie z wodospadu.",
+"overviewEn": "Lord Farquaad was eaten by the dragon, but his ghost has returned, and he's still evil. With the help of his henchman, Thelonious, he kidnaps Fiona. Shrek and the donkey set out to save her, with help from the dragon, before she goes over a waterfall on a raft.",
+"popularity": 2.65,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 6898,
+"tmdb": 5.9
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Shrek i duch Lorda Farquaada",
+"titleEn": "Shrek 3-D",
+"tmdbId": 25523,
+"trailerKey": "I41dp59dY3A"
 },
 "hbomax:movie:257094:paid": {
 "access": "paid",
@@ -184990,6 +185752,82 @@
 "titleEn": "The Tender Bar",
 "tmdbId": 727293,
 "trailerKey": "5-DS9vtLeEs"
+},
+"hbomax:movie:730047:paid": {
+"access": "paid",
+"backdropPath": "/cfDQh8STZvzXtyr1iyb4cXzkLju.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:730047:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Główny bohater, Cyrano de Bergerac, człowiek wyprzedzający swoje czasy, wzbudza zachwyty biegłością, z jaką posługuje się zarówno słowem, jak i szpadą. Jest jednak przekonany, że jego powierzchowność czyni go niegodnym olśniewającej Roxanne. Zamiast szczerze wyznać miłość przyjaciółce, milczy. Ta zaś, nieświadoma jego uczuć, zakochuje się w młodym żołnierzu Christianie.",
+"overviewEn": "A man ahead of his time, Cyrano de Bergerac dazzles whether with ferocious wordplay at a verbal joust or with brilliant swordplay in a duel. But, convinced that his appearance renders him unworthy of the love of a devoted friend, the luminous Roxanne, Cyrano has yet to declare his feelings for her—and Roxanne has fallen in love, at first sight, with Christian.",
+"popularity": 2.65,
+"ratings": {
+"imdb": 6.4,
+"imdbVotes": 16652,
+"tmdb": 6.4
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Cyrano",
+"titleEn": null,
+"tmdbId": 730047,
+"trailerKey": "rrKyhC4ofaQ"
+},
+"hbomax:movie:730047:sub": {
+"access": "sub",
+"backdropPath": "/cfDQh8STZvzXtyr1iyb4cXzkLju.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:movie:730047:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Główny bohater, Cyrano de Bergerac, człowiek wyprzedzający swoje czasy, wzbudza zachwyty biegłością, z jaką posługuje się zarówno słowem, jak i szpadą. Jest jednak przekonany, że jego powierzchowność czyni go niegodnym olśniewającej Roxanne. Zamiast szczerze wyznać miłość przyjaciółce, milczy. Ta zaś, nieświadoma jego uczuć, zakochuje się w młodym żołnierzu Christianie.",
+"overviewEn": "A man ahead of his time, Cyrano de Bergerac dazzles whether with ferocious wordplay at a verbal joust or with brilliant swordplay in a duel. But, convinced that his appearance renders him unworthy of the love of a devoted friend, the luminous Roxanne, Cyrano has yet to declare his feelings for her—and Roxanne has fallen in love, at first sight, with Christian.",
+"popularity": 2.65,
+"ratings": {
+"imdb": 6.4,
+"imdbVotes": 16652,
+"tmdb": 6.4
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Cyrano",
+"titleEn": null,
+"tmdbId": 730047,
+"trailerKey": "rrKyhC4ofaQ"
 },
 "hbomax:movie:743960:paid": {
 "access": "paid",
@@ -189155,7 +189993,7 @@
 "overviewEn": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
 "popularity": 519.29,
 "ratings": {
-"tmdb": 7.4
+"tmdb": 7.3
 },
 "serviceKey": "hbomax",
 "source": "tmdb",
@@ -189191,7 +190029,7 @@
 "overviewEn": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
 "popularity": 519.29,
 "ratings": {
-"tmdb": 7.4
+"tmdb": 7.3
 },
 "serviceKey": "hbomax",
 "source": "tmdb",
@@ -189227,7 +190065,7 @@
 "overviewEn": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
 "popularity": 519.29,
 "ratings": {
-"tmdb": 7.4
+"tmdb": 7.3
 },
 "serviceKey": "hbomax",
 "source": "tmdb",
@@ -190889,120 +191727,6 @@
 "serviceKey": "hbomax",
 "source": "tmdb",
 "status": "live",
-"title": "Człowieku, to jest Floryda",
-"titleEn": "It's Florida, Man.",
-"tmdbId": 273801,
-"trailerKey": "TAkBkyTA5Eo"
-},
-"hbomax:tv:273801:s3e4:sub": {
-"access": "sub",
-"backdropPath": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
-"confirmedAt": "2026-12-26T11:38:46Z",
-"date": "2026-12-26",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "hbomax:tv:273801:s3e4:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 4,
-"episodeTo": 4,
-"genres": [
-35,
-18
-],
-"kind": "series",
-"season": 3,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Serial komediowy przedstawia najdziwniejsze historie ze Słonecznego Stanu – odtworzone przez ulubionych aktorów Hollywood.",
-"overviewEn": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
-"popularity": 16.13,
-"ratings": {
-"imdb": 6.4,
-"imdbVotes": 2728,
-"tmdb": 5.5
-},
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "live",
-"title": "Człowieku, to jest Floryda",
-"titleEn": "It's Florida, Man.",
-"tmdbId": 273801,
-"trailerKey": "TAkBkyTA5Eo"
-},
-"hbomax:tv:273801:s3e5:sub": {
-"access": "sub",
-"backdropPath": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
-"confirmedAt": null,
-"date": "2027-01-02",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "hbomax:tv:273801:s3e5:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 5,
-"episodeTo": 5,
-"genres": [
-35,
-18
-],
-"kind": "series",
-"season": 3,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Serial komediowy przedstawia najdziwniejsze historie ze Słonecznego Stanu – odtworzone przez ulubionych aktorów Hollywood.",
-"overviewEn": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
-"popularity": 16.13,
-"ratings": {
-"imdb": 6.4,
-"imdbVotes": 2728,
-"tmdb": 5.5
-},
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "announced",
-"title": "Człowieku, to jest Floryda",
-"titleEn": "It's Florida, Man.",
-"tmdbId": 273801,
-"trailerKey": "TAkBkyTA5Eo"
-},
-"hbomax:tv:273801:s3e6:sub": {
-"access": "sub",
-"backdropPath": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
-"confirmedAt": null,
-"date": "2027-01-09",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "hbomax:tv:273801:s3e6:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 6,
-"episodeTo": 6,
-"genres": [
-35,
-18
-],
-"kind": "series",
-"season": 3,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Serial komediowy przedstawia najdziwniejsze historie ze Słonecznego Stanu – odtworzone przez ulubionych aktorów Hollywood.",
-"overviewEn": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
-"popularity": 16.13,
-"ratings": {
-"imdb": 6.4,
-"imdbVotes": 2728,
-"tmdb": 5.5
-},
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "announced",
 "title": "Człowieku, to jest Floryda",
 "titleEn": "It's Florida, Man.",
 "tmdbId": 273801,
@@ -195503,84 +196227,6 @@
 "tmdbId": 60278,
 "trailerKey": null
 },
-"hbomax:tv:61833:s19e1:sub": {
-"access": "sub",
-"backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
-"confirmedAt": null,
-"date": "2026-12-31",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "hbomax:tv:61833:s19e1:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 1,
-"episodeTo": 1,
-"genres": [
-99,
-10764,
-10759
-],
-"kind": "doc_series",
-"season": 19,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
-"overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-"popularity": 14.63,
-"ratings": {
-"imdb": 8.2,
-"imdbVotes": 4821,
-"tmdb": 8.1
-},
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "announced",
-"title": "Wyprawa w nieznane",
-"titleEn": "Expedition Unknown",
-"tmdbId": 61833,
-"trailerKey": "zTb3LwEicng"
-},
-"hbomax:tv:61833:s19e2:sub": {
-"access": "sub",
-"backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
-"confirmedAt": null,
-"date": "2027-01-07",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "hbomax:tv:61833:s19e2:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 2,
-"episodeTo": 2,
-"genres": [
-99,
-10764,
-10759
-],
-"kind": "doc_series",
-"season": 19,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
-"overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-"popularity": 14.63,
-"ratings": {
-"imdb": 8.2,
-"imdbVotes": 4821,
-"tmdb": 8.1
-},
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "announced",
-"title": "Wyprawa w nieznane",
-"titleEn": "Expedition Unknown",
-"tmdbId": 61833,
-"trailerKey": "zTb3LwEicng"
-},
 "hbomax:tv:62543:s18e2:sub": {
 "access": "sub",
 "backdropPath": "/zAKM6hRSA4gigcrseamge38kVCX.jpg",
@@ -197488,6 +198134,44 @@
 "titleEn": "Miraculous World: London, at the Edge of Time",
 "tmdbId": 1147416,
 "trailerKey": "iFN9DouWuYY"
+},
+"netflix:movie:1149137:free": {
+"access": "free",
+"backdropPath": "/Ag1XghiFAN9K6e3PcSLdl0nWJTV.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:1149137:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
+"overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
+"popularity": 0.65,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 354,
+"tmdb": 6.3
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "O psie, który jeździł koleją",
+"titleEn": "Lampo, the Travelling Dog",
+"tmdbId": 1149137,
+"trailerKey": "YqUeJbVajhU"
 },
 "netflix:movie:1158642:sub": {
 "access": "sub",
@@ -200705,7 +201389,7 @@
 "netflix:movie:1579433:sub": {
 "access": "sub",
 "backdropPath": "/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
-"confirmedAt": "2026-12-26T11:38:46Z",
+"confirmedAt": "2026-12-26T19:24:10Z",
 "date": "2026-12-25",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -201860,6 +202544,44 @@
 "tmdbId": 1677118,
 "trailerKey": "3dtdVsfN9zs"
 },
+"netflix:movie:1704200:sub": {
+"access": "sub",
+"backdropPath": "/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-24",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:1704200:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+80,
+9648
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+"overviewEn": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+"popularity": 13.69,
+"ratings": {
+"imdb": 7.5,
+"imdbVotes": 1644
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "ഹെയ്ൽ മേരി",
+"titleEn": "Hail Mary",
+"tmdbId": 1704200,
+"trailerKey": null
+},
 "netflix:movie:1709391:sub": {
 "access": "sub",
 "backdropPath": "/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
@@ -202385,7 +203107,7 @@
 "netflix:movie:1772549:sub": {
 "access": "sub",
 "backdropPath": "/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg",
-"confirmedAt": "2026-12-26T11:38:46Z",
+"confirmedAt": "2026-12-26T19:24:10Z",
 "date": "2026-12-23",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -211215,6 +211937,44 @@
 "tmdbId": 72559,
 "trailerKey": "2vAo4rJPqQ4"
 },
+"netflix:movie:72993:paid": {
+"access": "paid",
+"backdropPath": "/g9UJ5gkz4ruAPDQJSy0jsgh5mZj.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:72993:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Młoda kobieta, Fragancia Fernandez (Alicia Vikander), jest podejrzana o zabójstwo syna bogatego przedsiębiorcy, Richarda Perssona (Bill Skarsgård). Na posterunku przesłuchuje ją inspektor Samnerud (Tomas von Brömssen), który ma wątpliwości co do winy dziewczyny. Okazuje się, że kobieta bardzo dobrze znała ofiarę. Kiedy policjant nalega, by Fragancia przybliżyła mu związek jaki łączył ją z zamordowanym, ta postanawia opowiedzieć inspektorowi historię swojego życia, w której przedstawia skomplikowane relacje pomiędzy nią, Richardem, przyjacielem hokeistą (Björn Gustafsson) oraz jej rodziną.",
+"overviewEn": "Fragancia is arrested for the attempted murder of Richard Persson, the son of a powerful factory owner. During the interrogation her amazing and remarkable life story is revealed. We follow her through her impoverished childhood, her adolescence where she meets the great love of her life, ice hockey star Petterson-Jonsson and the lead up to the fatal night where the story begins.",
+"popularity": 1.17,
+"ratings": {
+"imdb": 5.9,
+"imdbVotes": 3093,
+"tmdb": 5.4
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Klejnoty koronne",
+"titleEn": "The Crown Jewels",
+"tmdbId": 72993,
+"trailerKey": "CeYCfuCDwcA"
+},
 "netflix:movie:73583:sub": {
 "access": "sub",
 "backdropPath": "/uDzelyg1xCMYMzLHj2SvOx69GdG.jpg",
@@ -216260,45 +217020,6 @@
 "titleEn": "Too Hot to Handle: Germany",
 "tmdbId": 219053,
 "trailerKey": "mXUcnZkw_kM"
-},
-"netflix:tv:224021:s2:sub": {
-"access": "sub",
-"backdropPath": "/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
-"confirmedAt": null,
-"date": "2026-12-27",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "netflix:tv:224021:s2:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": true,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-18,
-80,
-9648
-],
-"kind": "series",
-"season": 2,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Objęta wewnętrznym dochodzeniem policjantka ze Sztokholmu jedzie na narty, sby odpocząć, ale zaginięcie młodej dziewczyny zmusza ją do powrotu do pracy.",
-"overviewEn": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
-"popularity": 9.15,
-"ratings": {
-"imdb": 6.7,
-"imdbVotes": 16304,
-"tmdb": 6.7
-},
-"serviceKey": "netflix",
-"source": "tmdb",
-"status": "announced",
-"title": "Morderstwa w Åre",
-"titleEn": "The Åre Murders",
-"tmdbId": 224021,
-"trailerKey": "BY7ChjDm0GY"
 },
 "netflix:tv:224330:s4e1:sub": {
 "access": "sub",
@@ -225711,76 +226432,6 @@
 "tmdbId": 321421,
 "trailerKey": null
 },
-"netflix:tv:321421:s1e894:sub": {
-"access": "sub",
-"backdropPath": "/9BTe8tU3OSA29Gn5487bVEGK44b.jpg",
-"confirmedAt": "2026-12-24T12:23:53Z",
-"date": "2026-12-24",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "netflix:tv:321421:s1e894:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 894,
-"episodeTo": 894,
-"genres": [
-10767,
-35,
-99
-],
-"kind": "doc_series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "There’s a reason the History Channel has produced hundreds of documentaries about Hitler but only a few about Dwight D. Eisenhower. Bad guys (and gals) are eternally fascinating. Behind the Bastards dives in past the Cliffs Notes of the worst humans in history and exposes the bizarre realities of their lives. Listeners will learn about the young adult novels that helped Hitler form his monstrous ideology, the founder of Blackwater’s insane quest to build his own Air Force, the bizarre lives of the sons and daughters of dictators and Saddam Hussein’s side career as a trashy romance novelist.",
-"overviewEn": "There’s a reason the History Channel has produced hundreds of documentaries about Hitler but only a few about Dwight D. Eisenhower. Bad guys (and gals) are eternally fascinating. Behind the Bastards dives in past the Cliffs Notes of the worst humans in history and exposes the bizarre realities of their lives. Listeners will learn about the young adult novels that helped Hitler form his monstrous ideology, the founder of Blackwater’s insane quest to build his own Air Force, the bizarre lives of the sons and daughters of dictators and Saddam Hussein’s side career as a trashy romance novelist.",
-"popularity": 14.77,
-"ratings": null,
-"serviceKey": "netflix",
-"source": "tmdb",
-"status": "live",
-"title": "Behind the Bastards",
-"titleEn": null,
-"tmdbId": 321421,
-"trailerKey": null
-},
-"netflix:tv:321421:s1e895:sub": {
-"access": "sub",
-"backdropPath": "/9BTe8tU3OSA29Gn5487bVEGK44b.jpg",
-"confirmedAt": null,
-"date": "2026-12-29",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "netflix:tv:321421:s1e895:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 895,
-"episodeTo": 895,
-"genres": [
-10767,
-35,
-99
-],
-"kind": "doc_series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "There’s a reason the History Channel has produced hundreds of documentaries about Hitler but only a few about Dwight D. Eisenhower. Bad guys (and gals) are eternally fascinating. Behind the Bastards dives in past the Cliffs Notes of the worst humans in history and exposes the bizarre realities of their lives. Listeners will learn about the young adult novels that helped Hitler form his monstrous ideology, the founder of Blackwater’s insane quest to build his own Air Force, the bizarre lives of the sons and daughters of dictators and Saddam Hussein’s side career as a trashy romance novelist.",
-"overviewEn": "There’s a reason the History Channel has produced hundreds of documentaries about Hitler but only a few about Dwight D. Eisenhower. Bad guys (and gals) are eternally fascinating. Behind the Bastards dives in past the Cliffs Notes of the worst humans in history and exposes the bizarre realities of their lives. Listeners will learn about the young adult novels that helped Hitler form his monstrous ideology, the founder of Blackwater’s insane quest to build his own Air Force, the bizarre lives of the sons and daughters of dictators and Saddam Hussein’s side career as a trashy romance novelist.",
-"popularity": 14.77,
-"ratings": null,
-"serviceKey": "netflix",
-"source": "tmdb",
-"status": "announced",
-"title": "Behind the Bastards",
-"titleEn": null,
-"tmdbId": 321421,
-"trailerKey": null
-},
 "netflix:tv:322640:s5e21:sub": {
 "access": "sub",
 "backdropPath": "/jxWOkskps7VMFCTs0wX8P7ZihFQ.jpg",
@@ -232110,7 +232761,7 @@
 },
 "netflix:tv:344510:s1e7:sub": {
 "access": "sub",
-"backdropPath": "/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+"backdropPath": "/cpUPXsazI0qThSRNopm0QA8726V.jpg",
 "confirmedAt": "2026-12-25T12:09:24Z",
 "date": "2026-12-25",
 "dateConfirmed": true,
@@ -232146,7 +232797,7 @@
 },
 "netflix:tv:344510:sub": {
 "access": "sub",
-"backdropPath": "/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+"backdropPath": "/cpUPXsazI0qThSRNopm0QA8726V.jpg",
 "confirmedAt": "2026-12-23T20:38:45Z",
 "date": "2026-12-23",
 "dateConfirmed": true,
@@ -236131,6 +236782,82 @@
 "tmdbId": 1024546,
 "trailerKey": "9pwnB3zLAFw"
 },
+"player:movie:1031355:free": {
+"access": "free",
+"backdropPath": "/hmDNLdhmYb5oii6yhijPV39QRqf.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1031355:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+35,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Madison, menedżerka dużego domu towarowego, wpada na odważny pomysł: zamiast tradycyjnego, starszego Mikołaja chce zatrudnić młodego, stylowego Świętego, który przyciągnie klientów i odświeży świąteczny wizerunek sklepu. Problem w tym, że żaden kandydat nie spełnia jej oczekiwań… aż jej najlepszy przyjaciel Ethan postanawia wcielić się w Mikołaja, o jakim Madison marzy. Między przymiarkami kostiumów, sesjami zdjęciowymi i przedświątecznym chaosem zaczyna rodzić się coś więcej niż przyjaźń.",
+"overviewEn": "When department store executive Madison is charged with coming up with a fresh idea for the holiday season, she decides that instead of a classic Santa, this year they would hire a young Santa with lots of fashionable style.",
+"popularity": 0.61,
+"ratings": {
+"imdb": 5.7,
+"imdbVotes": 404
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Stylowy Święty Mikołaj",
+"titleEn": "Santa's Got Style",
+"tmdbId": 1031355,
+"trailerKey": "ncThEHNhvXs"
+},
+"player:movie:1031355:sub": {
+"access": "sub",
+"backdropPath": "/hmDNLdhmYb5oii6yhijPV39QRqf.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1031355:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+35,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Madison, menedżerka dużego domu towarowego, wpada na odważny pomysł: zamiast tradycyjnego, starszego Mikołaja chce zatrudnić młodego, stylowego Świętego, który przyciągnie klientów i odświeży świąteczny wizerunek sklepu. Problem w tym, że żaden kandydat nie spełnia jej oczekiwań… aż jej najlepszy przyjaciel Ethan postanawia wcielić się w Mikołaja, o jakim Madison marzy. Między przymiarkami kostiumów, sesjami zdjęciowymi i przedświątecznym chaosem zaczyna rodzić się coś więcej niż przyjaźń.",
+"overviewEn": "When department store executive Madison is charged with coming up with a fresh idea for the holiday season, she decides that instead of a classic Santa, this year they would hire a young Santa with lots of fashionable style.",
+"popularity": 0.61,
+"ratings": {
+"imdb": 5.7,
+"imdbVotes": 404
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Stylowy Święty Mikołaj",
+"titleEn": "Santa's Got Style",
+"tmdbId": 1031355,
+"trailerKey": "ncThEHNhvXs"
+},
 "player:movie:1035803:sub": {
 "access": "sub",
 "backdropPath": "/7W2z7wASYrXVX0EKt3hXwBmNzCL.jpg",
@@ -238431,6 +239158,44 @@
 "titleEn": null,
 "tmdbId": 1144911,
 "trailerKey": "eF2QyBqyleQ"
+},
+"player:movie:1149137:free": {
+"access": "free",
+"backdropPath": "/Ag1XghiFAN9K6e3PcSLdl0nWJTV.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1149137:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
+"overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
+"popularity": 0.65,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 354,
+"tmdb": 6.3
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "O psie, który jeździł koleją",
+"titleEn": "Lampo, the Travelling Dog",
+"tmdbId": 1149137,
+"trailerKey": "YqUeJbVajhU"
 },
 "player:movie:1151265:paid": {
 "access": "paid",
@@ -245433,7 +246198,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -245471,7 +246236,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -249130,6 +249895,45 @@
 "tmdbId": 2270,
 "trailerKey": "DbfLk8tfkQQ"
 },
+"player:movie:22787:sub": {
+"access": "sub",
+"backdropPath": "/18uabdgGRxX4bJr3i6Zon7EXGlA.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:22787:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+9648
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Wiatr wieje z prędkością 160 km/h. Temperatura spada do -50C. Natura nie sprzyja przetrwaniu ekipy przebywającej w stacji badawczej Amundsen-Scott na Antarktydzie. Jest wśród nich również tajemniczy zabójca, który popełnia pierwsze morderstwo na tym najbardziej nieprzystępnym kontynencie; i który z pewnością zabije ponownie. Gwiazda \"Underworld\", Kate Beckinsale, wcieliła się w rolę szeryfa, który nie tylko ma rozwiązać szokującą tajemnicę, ale i wygrać wyścig z czasem i zbliżającym się mordercą, zanim na 6 miesięcy wszystko spowiją zimowe ciemności. W filmie jedną z kluczowych ról odgrywa niesamowity, smagany wiatrem i skuty lodem krajobraz lodowcowy. W ten lub inny sposób zapiera dech w piersiach.",
+"overviewEn": "The only U.S. Marshal assigned to Antarctica, Carrie Stetko will soon leave the harsh environment behind for good – in three days, the sun will set and the Amundsen-Scott Research Station will shut down for the long winter. When a body is discovered out on the open ice, Carrie's investigation into the continent's first homicide plunges her deep into a mystery that may cost her her own life.",
+"popularity": 4.51,
+"ratings": {
+"imdb": 5.5,
+"imdbVotes": 42940,
+"tmdb": 5.6
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Zamieć",
+"titleEn": "Whiteout",
+"tmdbId": 22787,
+"trailerKey": "GqxjF9qR5Cg"
+},
 "player:movie:244534:paid": {
 "access": "paid",
 "backdropPath": "/uNau8T09oIHIyBxilMtPg8lQkPk.jpg",
@@ -249283,6 +250087,84 @@
 "titleEn": "Ghost",
 "tmdbId": 251,
 "trailerKey": "S5chCgGiTsw"
+},
+"player:movie:253235:paid": {
+"access": "paid",
+"backdropPath": "/eL3OXDtu0L09lNvuPqVjFVw19Z9.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:253235:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po śmierci żony Oren Little staje się zgorzkniałym, zamkniętym w sobie człowiekiem, stroniącym od kontaktów z innymi. Jednak pewnego dnia na prośbę syna zmuszony jest przyjąć pod swój dach 9-letnią wnuczkę. Rezolutna dziewczynka niespodziewanie wnosi w jego życie odrobinę radości. Dzięki niej Oren zaprzyjaźnia się z mieszkającą po sąsiedzku Leah, która także czuje się samotna po śmierci ukochanej osoby. Czy na emeryturze jest jeszcze miejsce na miłość?",
+"overviewEn": "Nobody likes self-centered realtor Oren Little, and he prefers it that way. He's deliberately mean to anyone who crosses his path and wants nothing more than to sell one final house and retire. His life turns upside-down when his estranged son drops off a granddaughter he never knew existed. Suddenly left in charge of her and with no idea how to take care of a child, he pawns the girl off on his neighbor, Leah -- but he eventually learns how to open his heart.",
+"popularity": 2.08,
+"ratings": {
+"imdb": 5.9,
+"imdbVotes": 17241,
+"tmdb": 6.0
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Razem czy osobno?",
+"titleEn": "And So It Goes",
+"tmdbId": 253235,
+"trailerKey": "hX5pXdUw8Is"
+},
+"player:movie:253235:sub": {
+"access": "sub",
+"backdropPath": "/eL3OXDtu0L09lNvuPqVjFVw19Z9.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:253235:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po śmierci żony Oren Little staje się zgorzkniałym, zamkniętym w sobie człowiekiem, stroniącym od kontaktów z innymi. Jednak pewnego dnia na prośbę syna zmuszony jest przyjąć pod swój dach 9-letnią wnuczkę. Rezolutna dziewczynka niespodziewanie wnosi w jego życie odrobinę radości. Dzięki niej Oren zaprzyjaźnia się z mieszkającą po sąsiedzku Leah, która także czuje się samotna po śmierci ukochanej osoby. Czy na emeryturze jest jeszcze miejsce na miłość?",
+"overviewEn": "Nobody likes self-centered realtor Oren Little, and he prefers it that way. He's deliberately mean to anyone who crosses his path and wants nothing more than to sell one final house and retire. His life turns upside-down when his estranged son drops off a granddaughter he never knew existed. Suddenly left in charge of her and with no idea how to take care of a child, he pawns the girl off on his neighbor, Leah -- but he eventually learns how to open his heart.",
+"popularity": 2.08,
+"ratings": {
+"imdb": 5.9,
+"imdbVotes": 17241,
+"tmdb": 6.0
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Razem czy osobno?",
+"titleEn": "And So It Goes",
+"tmdbId": 253235,
+"trailerKey": "hX5pXdUw8Is"
 },
 "player:movie:257211:sub": {
 "access": "sub",
@@ -249898,8 +250780,8 @@
 "player:movie:31132:paid": {
 "access": "paid",
 "backdropPath": "/vmGWKadwri2y67t4truG1nPVd6v.jpg",
-"confirmedAt": "2026-11-06T20:52:16Z",
-"date": "2026-11-06",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "player:movie:31132:paid",
@@ -249920,11 +250802,50 @@
 "origin": "diff",
 "overview": "Jak pech to pech! Warszawski taksówkarz Jurek Kiler zostaje rozpoznany przez komisarza Rybę jako najniebezpieczniejszy płatny morderca i ląduje za kratkami. Z więzienia wyfruwa jeszcze szybciej, gdyż potrzebuje go - jako specjalistę od brudnej roboty - szef stołecznej mafii, Siara. Jak pech to pech! Każdy chce żyć, więc z gruntu uczciwy Kiler przyjmuje zlecenie na usunięcie niewygodnego wspólnika. Na wszelki wypadek przyjmuje kontrakt i na Siarę. Wystarczy jednak parę zręcznych ruchów, miła dziewczyna u boku i... Jak pech to pech! Jaki pech? Ta gotówka to samo szczęście w nieszczęściu.",
 "overviewEn": "An innocent cab driver is mistaken for a contract killer and imprisoned. Soon, he is sprung by a mob boss who needs a \"killer\" for a few more jobs.",
-"popularity": 0.99,
+"popularity": 2.05,
 "ratings": {
 "imdb": 7.5,
 "imdbVotes": 8943,
-"tmdb": 7.6
+"tmdb": 7.7
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Kiler",
+"titleEn": "Killer",
+"tmdbId": 31132,
+"trailerKey": "pCIQ2qq00r8"
+},
+"player:movie:31132:sub": {
+"access": "sub",
+"backdropPath": "/vmGWKadwri2y67t4truG1nPVd6v.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:31132:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+28,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Jak pech to pech! Warszawski taksówkarz Jurek Kiler zostaje rozpoznany przez komisarza Rybę jako najniebezpieczniejszy płatny morderca i ląduje za kratkami. Z więzienia wyfruwa jeszcze szybciej, gdyż potrzebuje go - jako specjalistę od brudnej roboty - szef stołecznej mafii, Siara. Jak pech to pech! Każdy chce żyć, więc z gruntu uczciwy Kiler przyjmuje zlecenie na usunięcie niewygodnego wspólnika. Na wszelki wypadek przyjmuje kontrakt i na Siarę. Wystarczy jednak parę zręcznych ruchów, miła dziewczyna u boku i... Jak pech to pech! Jaki pech? Ta gotówka to samo szczęście w nieszczęściu.",
+"overviewEn": "An innocent cab driver is mistaken for a contract killer and imprisoned. Soon, he is sprung by a mob boss who needs a \"killer\" for a few more jobs.",
+"popularity": 2.05,
+"ratings": {
+"imdb": 7.5,
+"imdbVotes": 8943,
+"tmdb": 7.7
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -250816,6 +251737,43 @@
 "titleEn": "Top Dog",
 "tmdbId": 36278,
 "trailerKey": "fzPErq8puf8"
+},
+"player:movie:36392:sub": {
+"access": "sub",
+"backdropPath": "/wGV8w2PHOqS4p14JJewqyBKTt9K.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:36392:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po emocjach związanych z egzaminami wstępnymi na wydział pedagogiki, Katarzyna Solska wraca do rodzinnej wsi. I tu czeka ją niespodzianka - rodzina bez jej wiedzy rozpoczęła przygotowania do zaręczyn z bogatym sąsiadem Kolasą. Dziewczyna wpada w rozpacz, próbuje się sprzeciwić decyzji rodziców, ale zostaje zamknięta w swoim pokoju. W dniu wizyty narzeczonego ucieka przez okno i z poczty dzwoni na uczelnię. Otrzymuje mylną informację i jest przekonana, że nie została przyjęta na studia. Zrezygnowana wraca do domu i zgadza się na ślub. Tymczasem w przeddzień wesela listonosz przynosi zawiadomienie o przyjęciu na uniwersytet.",
+"overviewEn": "Following the stress of her entrance exams for the Faculty of Pedagogy, Katarzyna Solska returns to her home village. There, a surprise awaits her: without her knowledge, her family has begun preparations for her engagement to a wealthy neighbor, Kolasa.",
+"popularity": 2.22,
+"ratings": {
+"imdb": 6.7,
+"imdbVotes": 2353,
+"tmdb": 7.3
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Kogel-mogel",
+"titleEn": "Egg Nogg",
+"tmdbId": 36392,
+"trailerKey": null
 },
 "player:movie:36406:paid": {
 "access": "paid",
@@ -272338,84 +273296,6 @@
 "tmdbId": 61591,
 "trailerKey": null
 },
-"player:tv:61833:s19e1:sub": {
-"access": "sub",
-"backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
-"confirmedAt": null,
-"date": "2026-12-30",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "player:tv:61833:s19e1:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 1,
-"episodeTo": 1,
-"genres": [
-99,
-10764,
-10759
-],
-"kind": "doc_series",
-"season": 19,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
-"overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-"popularity": 14.63,
-"ratings": {
-"imdb": 8.2,
-"imdbVotes": 4821,
-"tmdb": 8.1
-},
-"serviceKey": "player",
-"source": "tmdb",
-"status": "announced",
-"title": "Wyprawa w nieznane",
-"titleEn": "Expedition Unknown",
-"tmdbId": 61833,
-"trailerKey": "zTb3LwEicng"
-},
-"player:tv:61833:s19e2:sub": {
-"access": "sub",
-"backdropPath": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
-"confirmedAt": null,
-"date": "2027-01-06",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "player:tv:61833:s19e2:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 2,
-"episodeTo": 2,
-"genres": [
-99,
-10764,
-10759
-],
-"kind": "doc_series",
-"season": 19,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
-"overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-"popularity": 14.63,
-"ratings": {
-"imdb": 8.2,
-"imdbVotes": 4821,
-"tmdb": 8.1
-},
-"serviceKey": "player",
-"source": "tmdb",
-"status": "announced",
-"title": "Wyprawa w nieznane",
-"titleEn": "Expedition Unknown",
-"tmdbId": 61833,
-"trailerKey": "zTb3LwEicng"
-},
 "player:tv:62505:s7e1:sub": {
 "access": "sub",
 "backdropPath": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
@@ -279775,6 +280655,44 @@
 "tmdbId": 1141163,
 "trailerKey": "J67QAvwqsig"
 },
+"polsatboxgo:movie:1149137:free": {
+"access": "free",
+"backdropPath": "/Ag1XghiFAN9K6e3PcSLdl0nWJTV.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1149137:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
+"overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
+"popularity": 0.65,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 354,
+"tmdb": 6.3
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "O psie, który jeździł koleją",
+"titleEn": "Lampo, the Travelling Dog",
+"tmdbId": 1149137,
+"trailerKey": "YqUeJbVajhU"
+},
 "polsatboxgo:movie:1151265:paid": {
 "access": "paid",
 "backdropPath": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
@@ -282598,6 +283516,44 @@
 "tmdbId": 1238670,
 "trailerKey": null
 },
+"polsatboxgo:movie:1239288:sub": {
+"access": "sub",
+"backdropPath": "/af7mgiKiFRdlsv01F18AP5rHEz6.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1239288:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "When an aspiring actress in a military role-playing facility falls in love with a soldier cast as an insurgent, their unsimulated emotions threaten to derail the performance.",
+"overviewEn": "When an aspiring actress in a military role-playing facility falls in love with a soldier cast as an insurgent, their unsimulated emotions threaten to derail the performance.",
+"popularity": 1.5,
+"ratings": {
+"imdb": 5.6,
+"imdbVotes": 1483,
+"tmdb": 5.7
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Atropia",
+"titleEn": null,
+"tmdbId": 1239288,
+"trailerKey": "LKL6cl2MlB0"
+},
 "polsatboxgo:movie:12405:paid": {
 "access": "paid",
 "backdropPath": "/1wZoVT9RJsZmNjg8CecXqSgFUd9.jpg",
@@ -283762,7 +284718,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -283799,7 +284755,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -289280,7 +290236,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -289318,7 +290274,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -289364,6 +290320,43 @@
 "titleEn": "The Breadwinner",
 "tmdbId": 1440050,
 "trailerKey": "m76VzoDfQWQ"
+},
+"polsatboxgo:movie:1440171:paid": {
+"access": "paid",
+"backdropPath": "/aVURAVMksgcpTWQEPJ2Nnu1XlXH.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1440171:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Zniknięcie żony całkowicie załamuje Fernanda. Bez celu przyjmuje tożsamość innego mężczyzny i zostaje ogrodnikiem na portugalskiej posiadłości.",
+"overviewEn": "The disappearance of his wife leaves Fernando, a quiet geography teacher, completely devastated. Aimless, he assumes another man’s identity as a gardener on a Portuguese estate, where he forms an unexpected friendship with the owner, stepping into a new life that isn’t his own.",
+"popularity": 1.11,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 1779,
+"tmdb": 6.6
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Dom w Portugalii",
+"titleEn": "The Portuguese House",
+"tmdbId": 1440171,
+"trailerKey": "lfHoDwJL2F4"
 },
 "polsatboxgo:movie:1443576:paid": {
 "access": "paid",
@@ -291109,7 +292102,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 2885,
-"tmdb": 8.2
+"tmdb": 7.9
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -291147,7 +292140,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 2885,
-"tmdb": 8.2
+"tmdb": 7.9
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -325284,6 +326277,39 @@
 "tmdbId": 88957,
 "trailerKey": null
 },
+"polsatboxgo:tv:88957:s20e256:sub": {
+"access": "sub",
+"backdropPath": "/5Bp2lAplKiaq05QzCl5DPvr9vZz.jpg",
+"confirmedAt": null,
+"date": "2026-12-27",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:88957:s20e256:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 256,
+"episodeTo": 256,
+"genres": [
+99
+],
+"kind": "doc_series",
+"season": 20,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Serial dokumentalny Ireny oraz Jerzego Morawskich, czołowych polskich reportażystów, pokazujący życie bieszczadzkich drwali. Smolarze, drwale - ludzie niepokorni i twardzi. Czasem szukają azylu przed sądami, nieudanymi związkami lub alimentami. W surowych wciąż jeszcze Bieszczadach znajdują schronienie. By nie umrzeć z zimna, żalu czy rozpaczy niekiedy zatracają się w alkoholu, ale przede wszystkim wykonują niebezpieczny i wyczerpujący zawód. Bajeczny świat męskiego życia na łonie natury, z dala od cywilizacji - czy to naiwna wiara w legendę czy odbycie pokuty za dotychczasowe grzechy życia?",
+"overviewEn": null,
+"popularity": 1.27,
+"ratings": null,
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Drwale i inne opowieści Bieszczadu",
+"titleEn": null,
+"tmdbId": 88957,
+"trailerKey": null
+},
 "polsatboxgo:tv:89380:sub": {
 "access": "sub",
 "backdropPath": "/b4O9keOqmQX53dg66IRt40Oxuab.jpg",
@@ -327929,6 +328955,39 @@
 "tmdbId": 1109195,
 "trailerKey": null
 },
+"prime:movie:1110726:sub": {
+"access": "sub",
+"backdropPath": "/9ird5zca7WSD7U0XEj1wMBX2jW5.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1110726:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "In a Buenos Aires hospital, Dr. Esteban Rubinstein tackles general medicine from an extramoral viewpoint. Basing himself on Friedrich Nietzsche’s philosophical oeuvre, in his office he builds with his patients a space of reflection on the body, health and sickness.",
+"overviewEn": "In a Buenos Aires hospital, Dr. Esteban Rubinstein tackles general medicine from an extramoral viewpoint. Basing himself on Friedrich Nietzsche’s philosophical oeuvre, in his office he builds with his patients a space of reflection on the body, health and sickness.",
+"popularity": 0.47,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Los médicos de Nietzsche",
+"titleEn": "Nietzsche’s Doctors",
+"tmdbId": 1110726,
+"trailerKey": null
+},
 "prime:movie:1117898:paid": {
 "access": "paid",
 "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
@@ -329244,10 +330303,11 @@
 "origin": "diff",
 "overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
 "overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
-"popularity": 0.87,
+"popularity": 0.65,
 "ratings": {
 "imdb": 5.8,
-"imdbVotes": 354
+"imdbVotes": 354,
+"tmdb": 6.3
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -329281,10 +330341,11 @@
 "origin": "diff",
 "overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
 "overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
-"popularity": 0.87,
+"popularity": 0.65,
 "ratings": {
 "imdb": 5.8,
-"imdbVotes": 354
+"imdbVotes": 354,
+"tmdb": 6.3
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -330975,6 +332036,39 @@
 "titleEn": "Killing Faith",
 "tmdbId": 1200320,
 "trailerKey": "XMnm5bpyI7o"
+},
+"prime:movie:1204600:paid": {
+"access": "paid",
+"backdropPath": "/omd5Z1E7o26je1ACco9bXxXjTGG.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1204600:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "In 1971, a group of Argentine soccer players traveled to Mexico to represent their country for the first time in a World Cup. After the false promises of a businessman, when they arrive at their destination they discover that they are alone, without boots, without shirts and without a technical director. By dint of goals and personality they became the favorites of the Mexican public and today make up one of the main and forgotten pages in the history of Argentine football.",
+"overviewEn": "In 1971, a group of Argentine soccer players traveled to Mexico to represent their country for the first time in a World Cup. After the false promises of a businessman, when they arrive at their destination they discover that they are alone, without boots, without shirts and without a technical director. By dint of goals and personality they became the favorites of the Mexican public and today make up one of the main and forgotten pages in the history of Argentine football.",
+"popularity": 0.36,
+"ratings": null,
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "México 71",
+"titleEn": null,
+"tmdbId": 1204600,
+"trailerKey": null
 },
 "prime:movie:120467:paid": {
 "access": "paid",
@@ -333313,7 +334407,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -333350,7 +334444,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -333471,6 +334565,45 @@
 "titleEn": "Inventory",
 "tmdbId": 127643,
 "trailerKey": null
+},
+"prime:movie:12766:free": {
+"access": "free",
+"backdropPath": "/oftyzHLMpnpOHe5gV5Vvf0tu7o6.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:12766:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37,
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Trane i Erin po zakończeniu wojny secesyjnej szukają zatrudnienia. Wynajmują się do ochrony cesarza Meksyku, Maksymiliana, który zabiera kobiety ze swego dworu do Vera Cruz. Tymczasem okazuje się również, że do Vera Cruz podąża transport złota, na który czyhają rewolucjoniści, a który próbują ochronić siły lojalne wobec cesarza. Oczywiście Trane i Erin lądują w samym środku zamieszania...",
+"overviewEn": "After the American Civil War, mercenaries travel to Mexico to fight in their revolution for money. The former soldier and gentleman Benjamin Trane meets the gunman and killer Joe Erin and his men, and together they are hired by the Emperor Maximillian and the Marquis Henri de Labordere to escort the Countess Marie Duvarre to the harbor of Vera Cruz.",
+"popularity": 2.84,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 13355,
+"tmdb": 6.7
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Vera Cruz",
+"titleEn": null,
+"tmdbId": 12766,
+"trailerKey": "rUIVb32Qf9M"
 },
 "prime:movie:12775:paid": {
 "access": "paid",
@@ -338179,7 +339312,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -338217,7 +339350,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -340219,14 +341352,14 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Henry „Fitz” Fitzgerald przez lata żył w ukryciu, z dala od cywilizacji, skrywając przeszłość, o której wie niewielu. Kiedy jednak potężna zagraniczna korporacja wkracza do jego rodzinnego miasta, by przejąć ziemię sąsiadów dla ogromnego zysku, Fitz musi ujawnić swoją prawdziwą tożsamość: jest byłym żołnierzem sił specjalnych i konstruktorem zaawansowanej broni. Wyposażony w eksperymentalne technologie, zabójcze umiejętności bojowe oraz niezachwiany kodeks sprawiedliwości, Fitz wypowiada jednoosobową wojnę przeciwnikowi, który zupełnie nie spodziewał się takiego przeciwnika.",
 "overviewEn": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
 "popularity": 55.45,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 2885,
-"tmdb": 8.2
+"tmdb": 7.9
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -340264,7 +341397,7 @@
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 2885,
-"tmdb": 8.2
+"tmdb": 7.9
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -346034,6 +347167,44 @@
 "titleEn": "Sneakers",
 "tmdbId": 2322,
 "trailerKey": "VNy4zC-wy_M"
+},
+"prime:movie:238822:paid": {
+"access": "paid",
+"backdropPath": "/5ei6SGnytZf6WguAGHEoFJ76LaF.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:238822:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18,
+37
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Earlene arrives at Venice Beach after running away from an estranged lover, only to become fast friends with an Australian skater who is also lost. Together, they set out into the desert to find themselves.",
+"overviewEn": "Earlene arrives at Venice Beach after running away from an estranged lover, only to become fast friends with an Australian skater who is also lost. Together, they set out into the desert to find themselves.",
+"popularity": 0.35,
+"ratings": {
+"imdb": 5.2,
+"imdbVotes": 165
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Bruno & Earlene Go to Vegas",
+"titleEn": null,
+"tmdbId": 238822,
+"trailerKey": "ZzwxKglb7yc"
 },
 "prime:movie:24272:sub": {
 "access": "sub",
@@ -353371,6 +354542,43 @@
 "tmdbId": 426631,
 "trailerKey": null
 },
+"prime:movie:426977:paid": {
+"access": "paid",
+"backdropPath": "/5THnwUJW43HMIoOMeuHp5cHZnOI.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:426977:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tom Masterick, a dock worker, is wrongfully convicted of a murder charge. His death sentence is commuted to a long prison term. When released as an old man, he vows to find the real killer.",
+"overviewEn": "Tom Masterick, a dock worker, is wrongfully convicted of a murder charge. His death sentence is commuted to a long prison term. When released as an old man, he vows to find the real killer.",
+"popularity": 0.62,
+"ratings": {
+"imdb": 6.8,
+"imdbVotes": 356
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Murder in Reverse",
+"titleEn": null,
+"tmdbId": 426977,
+"trailerKey": null
+},
 "prime:movie:427641:sub": {
 "access": "sub",
 "backdropPath": "/vm8mhrjk5nQ562UQ0KbUzi0yOHr.jpg",
@@ -354394,6 +355602,44 @@
 "title": "Brzydki sekret mamusi",
 "titleEn": "Mommy's Little Boy",
 "tmdbId": 448090,
+"trailerKey": null
+},
+"prime:movie:448160:paid": {
+"access": "paid",
+"backdropPath": "/b34eTZxZN3gdlDwLyD8SyD4ciP8.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:448160:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Delfina is a beautiful woman of 45 years who enjoys a good economic spend and shares her life with her faithful husband and her teenage daughter. Through an intimate friend, Delfina meets Kamil, a supposed high-ranking businessman.",
+"overviewEn": "Delfina is a beautiful woman of 45 years who enjoys a good economic spend and shares her life with her faithful husband and her teenage daughter. Through an intimate friend, Delfina meets Kamil, a supposed high-ranking businessman.",
+"popularity": 0.78,
+"ratings": {
+"imdb": 4.4,
+"imdbVotes": 221,
+"tmdb": 5.0
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Placer y martirio",
+"titleEn": "Martyrdom and Pleasure",
+"tmdbId": 448160,
 "trailerKey": null
 },
 "prime:movie:4484:paid": {
@@ -357378,6 +358624,44 @@
 "titleEn": "Death Race 2",
 "tmdbId": 51620,
 "trailerKey": "e9L88V0yh1U"
+},
+"prime:movie:517088:free": {
+"access": "free",
+"backdropPath": "/4wfA61Mi6E8GncUn8ze4w0jz0Za.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:517088:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W trakcie tygodniowego cyklu produkcyjnego serialu Kocham Lucy – od poniedziałkowej próby czytanej po piątkowe nagranie z publicznością – Lucille Ball (Nicole Kidman) i Desi Arnaz  mierzą się z kryzysami w życiu osobistymi i zawodowym, które zagrażają ich serialowi, karierom i małżeństwu. Rozgrywający się za kulisami dramat prezentuje Aaron Sorkin.",
+"overviewEn": "Lucille Ball and Desi Arnaz face a crisis that could end their careers and another that could end their marriage.",
+"popularity": 2.01,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 47889,
+"tmdb": 6.5
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Lucy i Desi",
+"titleEn": "Being the Ricardos",
+"tmdbId": 517088,
+"trailerKey": "WvrjCdtB0zM"
 },
 "prime:movie:5174:sub": {
 "access": "sub",
@@ -372329,45 +373613,6 @@
 "tmdbId": 238108,
 "trailerKey": null
 },
-"prime:tv:240936:s4e1:paid": {
-"access": "paid",
-"backdropPath": "/jUeSz7rVb8vqbrPVz2n8mG4s3ol.jpg",
-"confirmedAt": null,
-"date": "2027-01-06",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "prime:tv:240936:s4e1:paid",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 1,
-"episodeTo": 1,
-"genres": [
-18,
-80,
-9648
-],
-"kind": "series",
-"season": 4,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Przebojowa, ale niedoświadczona policjantka musi stawić czoła niewydolności systemu sprawiedliwości i znaleźć dowody na niewinność ojca-polityka, jednocześnie służąc społeczności rodzinnego miasta Surrey.",
-"overviewEn": "A star rookie police officer must grapple with the limits of the justice system as she fights to exonerate her politician father and serve her diverse hometown of Surrey.",
-"popularity": 8.28,
-"ratings": {
-"imdb": 6.4,
-"imdbVotes": 1521,
-"tmdb": 5.4
-},
-"serviceKey": "prime",
-"source": "tmdb",
-"status": "announced",
-"title": "Allegiance",
-"titleEn": null,
-"tmdbId": 240936,
-"trailerKey": "wXU0w_JsA4c"
-},
 "prime:tv:241584:s4e1:sub": {
 "access": "sub",
 "backdropPath": "/jJYsoPMMQRzfXV73ZpGlPkcXqJP.jpg",
@@ -372807,7 +374052,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24093,
-"tmdb": 7.3
+"tmdb": 7.2
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -372844,7 +374089,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24093,
-"tmdb": 7.3
+"tmdb": 7.2
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -372881,7 +374126,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24093,
-"tmdb": 7.3
+"tmdb": 7.2
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -372918,7 +374163,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24093,
-"tmdb": 7.3
+"tmdb": 7.2
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -372955,7 +374200,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24093,
-"tmdb": 7.3
+"tmdb": 7.2
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -383031,6 +384276,44 @@
 "tmdbId": 1145899,
 "trailerKey": "pXGuY9qcSe0"
 },
+"rakuten:movie:1149137:free": {
+"access": "free",
+"backdropPath": "/Ag1XghiFAN9K6e3PcSLdl0nWJTV.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:1149137:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
+"overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
+"popularity": 0.65,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 354,
+"tmdb": 6.3
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "O psie, który jeździł koleją",
+"titleEn": "Lampo, the Travelling Dog",
+"tmdbId": 1149137,
+"trailerKey": "YqUeJbVajhU"
+},
 "rakuten:movie:1152794:free": {
 "access": "free",
 "backdropPath": "/gGPqVhU1Vdu6OyAIvaWIJI1r8wi.jpg",
@@ -385313,7 +386596,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -385350,7 +386633,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -388896,7 +390179,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -388934,7 +390217,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -401748,6 +403031,44 @@
 "tmdbId": 1128377,
 "trailerKey": "S56o2SOFsIc"
 },
+"skyshowtime:movie:1149137:free": {
+"access": "free",
+"backdropPath": "/Ag1XghiFAN9K6e3PcSLdl0nWJTV.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "skyshowtime:movie:1149137:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
+"overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
+"popularity": 0.65,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 354,
+"tmdb": 6.3
+},
+"serviceKey": "skyshowtime",
+"source": "tmdb",
+"status": "live",
+"title": "O psie, który jeździł koleją",
+"titleEn": "Lampo, the Travelling Dog",
+"tmdbId": 1149137,
+"trailerKey": "YqUeJbVajhU"
+},
 "skyshowtime:movie:1155324:paid": {
 "access": "paid",
 "backdropPath": "/lUvZ5DbcmPBFuTxLFEnSbsscpOe.jpg",
@@ -402190,7 +403511,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -402227,7 +403548,7 @@
 "ratings": {
 "imdb": 4.7,
 "imdbVotes": 68285,
-"tmdb": 6.3
+"tmdb": 6.2
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -408484,45 +409805,6 @@
 "tmdbId": 218347,
 "trailerKey": "7-Zb6aYhAsk"
 },
-"skyshowtime:tv:240936:s4e1:sub": {
-"access": "sub",
-"backdropPath": "/jUeSz7rVb8vqbrPVz2n8mG4s3ol.jpg",
-"confirmedAt": null,
-"date": "2027-01-06",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "skyshowtime:tv:240936:s4e1:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 1,
-"episodeTo": 1,
-"genres": [
-18,
-80,
-9648
-],
-"kind": "series",
-"season": 4,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Przebojowa, ale niedoświadczona policjantka musi stawić czoła niewydolności systemu sprawiedliwości i znaleźć dowody na niewinność ojca-polityka, jednocześnie służąc społeczności rodzinnego miasta Surrey.",
-"overviewEn": "A star rookie police officer must grapple with the limits of the justice system as she fights to exonerate her politician father and serve her diverse hometown of Surrey.",
-"popularity": 8.28,
-"ratings": {
-"imdb": 6.4,
-"imdbVotes": 1521,
-"tmdb": 5.4
-},
-"serviceKey": "skyshowtime",
-"source": "tmdb",
-"status": "announced",
-"title": "Allegiance",
-"titleEn": null,
-"tmdbId": 240936,
-"trailerKey": "wXU0w_JsA4c"
-},
 "skyshowtime:tv:247718:paid": {
 "access": "paid",
 "backdropPath": "/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
@@ -410127,7 +411409,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1542,
-"tmdb": 8.4
+"tmdb": 8.2
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -410166,7 +411448,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1542,
-"tmdb": 8.4
+"tmdb": 8.2
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -410205,7 +411487,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1542,
-"tmdb": 8.4
+"tmdb": 8.2
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -410244,7 +411526,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1542,
-"tmdb": 8.4
+"tmdb": 8.2
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -410283,7 +411565,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1542,
-"tmdb": 8.4
+"tmdb": 8.2
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -412872,7 +414154,7 @@
 "origin": "diff",
 "overview": "Madison, menedżerka dużego domu towarowego, wpada na odważny pomysł: zamiast tradycyjnego, starszego Mikołaja chce zatrudnić młodego, stylowego Świętego, który przyciągnie klientów i odświeży świąteczny wizerunek sklepu. Problem w tym, że żaden kandydat nie spełnia jej oczekiwań… aż jej najlepszy przyjaciel Ethan postanawia wcielić się w Mikołaja, o jakim Madison marzy. Między przymiarkami kostiumów, sesjami zdjęciowymi i przedświątecznym chaosem zaczyna rodzić się coś więcej niż przyjaźń.",
 "overviewEn": "When department store executive Madison is charged with coming up with a fresh idea for the holiday season, she decides that instead of a classic Santa, this year they would hire a young Santa with lots of fashionable style.",
-"popularity": 0.76,
+"popularity": 0.61,
 "ratings": {
 "imdb": 5.7,
 "imdbVotes": 404
@@ -412910,7 +414192,7 @@
 "origin": "diff",
 "overview": "Madison, menedżerka dużego domu towarowego, wpada na odważny pomysł: zamiast tradycyjnego, starszego Mikołaja chce zatrudnić młodego, stylowego Świętego, który przyciągnie klientów i odświeży świąteczny wizerunek sklepu. Problem w tym, że żaden kandydat nie spełnia jej oczekiwań… aż jej najlepszy przyjaciel Ethan postanawia wcielić się w Mikołaja, o jakim Madison marzy. Między przymiarkami kostiumów, sesjami zdjęciowymi i przedświątecznym chaosem zaczyna rodzić się coś więcej niż przyjaźń.",
 "overviewEn": "When department store executive Madison is charged with coming up with a fresh idea for the holiday season, she decides that instead of a classic Santa, this year they would hire a young Santa with lots of fashionable style.",
-"popularity": 0.76,
+"popularity": 0.61,
 "ratings": {
 "imdb": 5.7,
 "imdbVotes": 404
@@ -415087,6 +416369,44 @@
 "titleEn": null,
 "tmdbId": 1145899,
 "trailerKey": "pXGuY9qcSe0"
+},
+"tvpvod:movie:1149137:free": {
+"access": "free",
+"backdropPath": "/Ag1XghiFAN9K6e3PcSLdl0nWJTV.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1149137:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Życie Zuzi, dziewczynki mającej problemy z sercem, zmienia się, kiedy wkracza w nie Lampo, niezwykły owczarek, który jeździ koleją. Pies podróżnik staje się przyjacielem Zuzi oraz gwiazdą Internetu. Jednak dyrektor, zazdrosny o sławę Lampo, chce pozbyć się psa ze swojej stacji.",
+"overviewEn": "The life of Zuzia, whose dad works on the railway, changes massively when Lampo, an extraordinary travelling dog, joins the family. The remarkable shepherd dog, whose train trips are an internet sensation, immediately becomes the best friend of the girl suffering from a heart condition.",
+"popularity": 0.65,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 354,
+"tmdb": 6.3
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "O psie, który jeździł koleją",
+"titleEn": "Lampo, the Travelling Dog",
+"tmdbId": 1149137,
+"trailerKey": "YqUeJbVajhU"
 },
 "tvpvod:movie:1151265:paid": {
 "access": "paid",
@@ -417994,6 +419314,84 @@
 "tmdbId": 1275007,
 "trailerKey": "FsZbScvIYcE"
 },
+"tvpvod:movie:12766:free": {
+"access": "free",
+"backdropPath": "/oftyzHLMpnpOHe5gV5Vvf0tu7o6.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:12766:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37,
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Trane i Erin po zakończeniu wojny secesyjnej szukają zatrudnienia. Wynajmują się do ochrony cesarza Meksyku, Maksymiliana, który zabiera kobiety ze swego dworu do Vera Cruz. Tymczasem okazuje się również, że do Vera Cruz podąża transport złota, na który czyhają rewolucjoniści, a który próbują ochronić siły lojalne wobec cesarza. Oczywiście Trane i Erin lądują w samym środku zamieszania...",
+"overviewEn": "After the American Civil War, mercenaries travel to Mexico to fight in their revolution for money. The former soldier and gentleman Benjamin Trane meets the gunman and killer Joe Erin and his men, and together they are hired by the Emperor Maximillian and the Marquis Henri de Labordere to escort the Countess Marie Duvarre to the harbor of Vera Cruz.",
+"popularity": 2.84,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 13355,
+"tmdb": 6.7
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Vera Cruz",
+"titleEn": null,
+"tmdbId": 12766,
+"trailerKey": "rUIVb32Qf9M"
+},
+"tvpvod:movie:12766:paid": {
+"access": "paid",
+"backdropPath": "/oftyzHLMpnpOHe5gV5Vvf0tu7o6.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:12766:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+37,
+12,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Trane i Erin po zakończeniu wojny secesyjnej szukają zatrudnienia. Wynajmują się do ochrony cesarza Meksyku, Maksymiliana, który zabiera kobiety ze swego dworu do Vera Cruz. Tymczasem okazuje się również, że do Vera Cruz podąża transport złota, na który czyhają rewolucjoniści, a który próbują ochronić siły lojalne wobec cesarza. Oczywiście Trane i Erin lądują w samym środku zamieszania...",
+"overviewEn": "After the American Civil War, mercenaries travel to Mexico to fight in their revolution for money. The former soldier and gentleman Benjamin Trane meets the gunman and killer Joe Erin and his men, and together they are hired by the Emperor Maximillian and the Marquis Henri de Labordere to escort the Countess Marie Duvarre to the harbor of Vera Cruz.",
+"popularity": 2.84,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 13355,
+"tmdb": 6.7
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Vera Cruz",
+"titleEn": null,
+"tmdbId": 12766,
+"trailerKey": "rUIVb32Qf9M"
+},
 "tvpvod:movie:1278178:free": {
 "access": "free",
 "backdropPath": null,
@@ -420684,7 +422082,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -420722,7 +422120,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 8157,
-"tmdb": 7.0
+"tmdb": 7.1
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
@@ -424995,6 +426393,123 @@
 "tmdbId": 231530,
 "trailerKey": "wOAB_3No_Eg"
 },
+"tvpvod:movie:2383:free": {
+"access": "free",
+"backdropPath": "/3wcDKBiMnCEZBIg5ADN1dZ7L44i.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:2383:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1885 roku, wysoko w niedostępnych górach Brytyjskiej Kolumbii, niedźwiedzica, próbując zdobyć miód z gniazda dzikich pszczół, ginie pod nagle oberwanym głazem. Jej młode zostaje zupełnie samo w świecie pełnym niebezpieczeństw.",
+"overviewEn": "An orphan bear cub hooks up with an adult male as they try to dodge human hunters.",
+"popularity": 3.23,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 20886,
+"tmdb": 7.1
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Niedźwiadek",
+"titleEn": "The Bear",
+"tmdbId": 2383,
+"trailerKey": "S0tX2wKi6O0"
+},
+"tvpvod:movie:2383:paid": {
+"access": "paid",
+"backdropPath": "/3wcDKBiMnCEZBIg5ADN1dZ7L44i.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:2383:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1885 roku, wysoko w niedostępnych górach Brytyjskiej Kolumbii, niedźwiedzica, próbując zdobyć miód z gniazda dzikich pszczół, ginie pod nagle oberwanym głazem. Jej młode zostaje zupełnie samo w świecie pełnym niebezpieczeństw.",
+"overviewEn": "An orphan bear cub hooks up with an adult male as they try to dodge human hunters.",
+"popularity": 3.23,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 20886,
+"tmdb": 7.1
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Niedźwiadek",
+"titleEn": "The Bear",
+"tmdbId": 2383,
+"trailerKey": "S0tX2wKi6O0"
+},
+"tvpvod:movie:2383:sub": {
+"access": "sub",
+"backdropPath": "/3wcDKBiMnCEZBIg5ADN1dZ7L44i.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:2383:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+18,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W 1885 roku, wysoko w niedostępnych górach Brytyjskiej Kolumbii, niedźwiedzica, próbując zdobyć miód z gniazda dzikich pszczół, ginie pod nagle oberwanym głazem. Jej młode zostaje zupełnie samo w świecie pełnym niebezpieczeństw.",
+"overviewEn": "An orphan bear cub hooks up with an adult male as they try to dodge human hunters.",
+"popularity": 3.23,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 20886,
+"tmdb": 7.1
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Niedźwiadek",
+"titleEn": "The Bear",
+"tmdbId": 2383,
+"trailerKey": "S0tX2wKi6O0"
+},
 "tvpvod:movie:238603:paid": {
 "access": "paid",
 "backdropPath": "/xqCU96foxW8w2dhaEhP3vr1Sx4R.jpg",
@@ -425264,6 +426779,80 @@
 "titleEn": "Maya the Bee Movie",
 "tmdbId": 261103,
 "trailerKey": "DQ4kPSkjOQg"
+},
+"tvpvod:movie:26171:free": {
+"access": "free",
+"backdropPath": "/bJo0O0swYl7Dc51PR6AGWBXBdiY.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:26171:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Frank przez całe życie ciężko pracował, by zapewnić szczęśliwe życie rodzinie. Po śmierci żony odkrywa, że właściwie nie zna dorosłych już dzieci. Wyrusza w podróż, podczas której chce odwiedzić każde z nich i jak najwięcej się o nim dowiedzieć. Ku jego zaskoczeniu okazuje się, że David, Amy, Robert i Rosie wcale nie mają się tak dobrze, jak sądził.",
+"overviewEn": "Eight months after the death of his wife, Frank Goode looks forward to a reunion with his four adult children. When all of them cancel their visits at the last minute, Frank, against the advice of his doctor, sets out on a road trip to reconnect with his offspring. As he visits each one in turn, Frank finds that his children's lives are not quite as picture-perfect as they've made them out to be.",
+"popularity": 4.16,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 68481,
+"tmdb": 6.8
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Wszyscy mają się dobrze",
+"titleEn": "Everybody's Fine",
+"tmdbId": 26171,
+"trailerKey": "eVdPzkJiYo4"
+},
+"tvpvod:movie:26171:paid": {
+"access": "paid",
+"backdropPath": "/bJo0O0swYl7Dc51PR6AGWBXBdiY.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:26171:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Frank przez całe życie ciężko pracował, by zapewnić szczęśliwe życie rodzinie. Po śmierci żony odkrywa, że właściwie nie zna dorosłych już dzieci. Wyrusza w podróż, podczas której chce odwiedzić każde z nich i jak najwięcej się o nim dowiedzieć. Ku jego zaskoczeniu okazuje się, że David, Amy, Robert i Rosie wcale nie mają się tak dobrze, jak sądził.",
+"overviewEn": "Eight months after the death of his wife, Frank Goode looks forward to a reunion with his four adult children. When all of them cancel their visits at the last minute, Frank, against the advice of his doctor, sets out on a road trip to reconnect with his offspring. As he visits each one in turn, Frank finds that his children's lives are not quite as picture-perfect as they've made them out to be.",
+"popularity": 4.16,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 68481,
+"tmdb": 6.8
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Wszyscy mają się dobrze",
+"titleEn": "Everybody's Fine",
+"tmdbId": 26171,
+"trailerKey": "eVdPzkJiYo4"
 },
 "tvpvod:movie:2639:paid": {
 "access": "paid",
@@ -430411,6 +432000,45 @@
 "tmdbId": 463116,
 "trailerKey": "HdBI-bQ353E"
 },
+"tvpvod:movie:467244:sub": {
+"access": "sub",
+"backdropPath": "/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:467244:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+36,
+10752
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Komendant obozu koncentracyjnego Auschwitz-Birkenau Rudolf Höss i jego żona Hedwiga próbują ułożyć sobie rodzinne życie w domu z ogrodem, który znajduje się tuż obok obozu.",
+"overviewEn": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp.",
+"popularity": 11.44,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 195796,
+"tmdb": 7.0
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Strefa interesów",
+"titleEn": "The Zone of Interest",
+"tmdbId": 467244,
+"trailerKey": "ttvohtksoG8"
+},
 "tvpvod:movie:467905:paid": {
 "access": "paid",
 "backdropPath": "/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
@@ -431824,6 +433452,44 @@
 "titleEn": "Scoop",
 "tmdbId": 512,
 "trailerKey": "kusH2XxStsM"
+},
+"tvpvod:movie:517088:free": {
+"access": "free",
+"backdropPath": "/4wfA61Mi6E8GncUn8ze4w0jz0Za.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:517088:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+36
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "W trakcie tygodniowego cyklu produkcyjnego serialu Kocham Lucy – od poniedziałkowej próby czytanej po piątkowe nagranie z publicznością – Lucille Ball (Nicole Kidman) i Desi Arnaz  mierzą się z kryzysami w życiu osobistymi i zawodowym, które zagrażają ich serialowi, karierom i małżeństwu. Rozgrywający się za kulisami dramat prezentuje Aaron Sorkin.",
+"overviewEn": "Lucille Ball and Desi Arnaz face a crisis that could end their careers and another that could end their marriage.",
+"popularity": 2.01,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 47889,
+"tmdb": 6.5
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Lucy i Desi",
+"titleEn": "Being the Ricardos",
+"tmdbId": 517088,
+"trailerKey": "WvrjCdtB0zM"
 },
 "tvpvod:movie:520725:paid": {
 "access": "paid",
@@ -435648,6 +437314,45 @@
 "tmdbId": 723968,
 "trailerKey": "YWneqpOOVME"
 },
+"tvpvod:movie:734278:free": {
+"access": "free",
+"backdropPath": "/NPAdoOzNrgSjMu24uu1WTowFQT.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:734278:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+10770,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Charity jest ambitną i pragmatyczną dziennikarką. Patrzy na świat przez pryzmat faktów. Jej zawodowe podejście oparte jest na dokładnym sprawdzaniu każdej informacji, co czyni ją idealną postacią do zbadania niesamowitej historii o Świętym Mikołaju. Erik Gallagher, tajemniczy milioner, wysuwa niezwykłą tezę – twierdzi, że wszystkie bożonarodzeniowe prezenty pochodzą bezpośrednio od samego Świętego Mikołaja. Dla sceptycznej Charity jest to doskonały temat na kolejny demaskatorski materiał reporterski.",
+"overviewEn": "Charity, an ambitious reporter, learns the true meaning of Christmas when she investigates Erik Gallagher, a beloved member of the town who insists all the gifts he provides every Christmas are from none-other than Santa himself.",
+"popularity": 1.1,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 1242,
+"tmdb": 6.1
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Uwierz w magię świąt",
+"titleEn": "Christmas Unwrapped",
+"tmdbId": 734278,
+"trailerKey": "9emrKSVcIHg"
+},
 "tvpvod:movie:744945:free": {
 "access": "free",
 "backdropPath": "/qkqgOsMnFDkioB6avkiqZYr8BI.jpg",
@@ -436143,6 +437848,43 @@
 "titleEn": "The Last Manhunt",
 "tmdbId": 754452,
 "trailerKey": "wvCw2FoTXwY"
+},
+"tvpvod:movie:757901:free": {
+"access": "free",
+"backdropPath": "/p9Hy5K7ednmXgmxGXbeBsxGpPTi.jpg",
+"confirmedAt": "2026-12-26T19:24:10Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:757901:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy z Muzeum Narodowego w Poznaniu znika perła kolekcji – \"Plaża w Pourville\" Claude’a Moneta, a o kradzież zostaje fałszywie oskarżona ciotka Julki – dzieci muszą odnaleźć obraz i odkryć tożsamość prawdziwego złodzieja. Zgrany duet rozpoczyna śledztwo, ale na horyzoncie pojawia się Felka, zwariowana 12-latka, a razem z nią kłopoty. Opowieść o zazdrości i zaufaniu przeplata się z rozwiązywaniem zagadki kryminalnej.",
+"overviewEn": "When a pearl in the collectionof the National Museum of Poznań, Claude Monet's \"Beach in Pourville\", disappears and Aunt Julki is falsely accused of the theft, two children must find the picture and identify the real thief.",
+"popularity": 0.68,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 129
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Tarapaty 2",
+"titleEn": "Triple Trouble",
+"tmdbId": 757901,
+"trailerKey": null
 },
 "tvpvod:movie:761548:paid": {
 "access": "paid",
