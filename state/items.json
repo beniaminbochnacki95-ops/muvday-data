@@ -2332,6 +2332,43 @@
 "tmdbId": 1177599,
 "trailerKey": "_RSeqw1ziC0"
 },
+"appletv:movie:1177634:paid": {
+"access": "paid",
+"backdropPath": "/61lIwkMsVSunWP3Cz7ks5STzBuW.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1177634:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "When the world starts regarding Gaurav as a loser, he sets off on a journey to prove everyone (and their mothers) wrong.",
+"overviewEn": "When the world starts regarding Gaurav as a loser, he sets off on a journey to prove everyone (and their mothers) wrong.",
+"popularity": 2.05,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 2802
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "तुमसे न हो पाएगा",
+"titleEn": "Tumse Na Ho Payega",
+"tmdbId": 1177634,
+"trailerKey": null
+},
 "appletv:movie:117:sub": {
 "access": "sub",
 "backdropPath": "/i1oWUGVDNBhGBykcCRBlX326udb.jpg",
@@ -4058,8 +4095,8 @@
 "appletv:movie:1273221:paid": {
 "access": "paid",
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-"confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"confirmedAt": null,
+"date": "2027-01-11",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "appletv:movie:1273221:paid",
@@ -4086,7 +4123,7 @@
 },
 "serviceKey": "appletv",
 "source": "tmdb",
-"status": "live",
+"status": "announced",
 "title": "Straszny film",
 "titleEn": "Scary Movie",
 "tmdbId": 1273221,
@@ -4659,6 +4696,42 @@
 "tmdbId": 1293232,
 "trailerKey": null
 },
+"appletv:movie:1293802:paid": {
+"access": "paid",
+"backdropPath": "/utrHFFHy7DbnxvqBisJxLq8of9N.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1293802:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Naomi Samuels, a successful physician finds herself publicly humiliated and suddenly unemployed. Naomi, reluctantly returns to her hometown to reconnect with the foster care siblings she's neglected for years. Hopeful to regain control of her life, Naomi and her siblings face a challenge which takes them all over the edge.",
+"overviewEn": "Naomi Samuels, a successful physician finds herself publicly humiliated and suddenly unemployed. Naomi, reluctantly returns to her hometown to reconnect with the foster care siblings she's neglected for years. Hopeful to regain control of her life, Naomi and her siblings face a challenge which takes them all over the edge.",
+"popularity": 0.5,
+"ratings": {
+"imdb": 6.6,
+"imdbVotes": 58
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "For What It's Worth",
+"titleEn": null,
+"tmdbId": 1293802,
+"trailerKey": "F2mkt1rhhks"
+},
 "appletv:movie:129533:sub": {
 "access": "sub",
 "backdropPath": "/kCQKdkfNc7Smox53QRalBO3Doe0.jpg",
@@ -5152,6 +5225,43 @@
 "titleEn": "Watchmen",
 "tmdbId": 13183,
 "trailerKey": "89xoXmHgG00"
+},
+"appletv:movie:1319960:paid": {
+"access": "paid",
+"backdropPath": "/6kDPPA772dAagSn9ItqMNsAxL3a.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1319960:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99,
+10402
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Over the last 30 years, with a rare repertoire that encompasses pop, rock, and opera, Andrea Bocelli and his golden voice have touched the hearts of millions of listeners around the world. Using last year’s magisterial concert at the Baths of Caracalla as its anchor, Andrea Bocelli: Because I Believe is an intimate portrait of one of the world’s greatest living singers.",
+"overviewEn": "Over the last 30 years, with a rare repertoire that encompasses pop, rock, and opera, Andrea Bocelli and his golden voice have touched the hearts of millions of listeners around the world. Using last year’s magisterial concert at the Baths of Caracalla as its anchor, Andrea Bocelli: Because I Believe is an intimate portrait of one of the world’s greatest living singers.",
+"popularity": 0.78,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 140
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Andrea Bocelli: Because I Believe",
+"titleEn": null,
+"tmdbId": 1319960,
+"trailerKey": "JoOTbH8VyQE"
 },
 "appletv:movie:1320422:paid": {
 "access": "paid",
@@ -11854,6 +11964,72 @@
 "titleEn": null,
 "tmdbId": 1771850,
 "trailerKey": "zANJtIR6FMI"
+},
+"appletv:movie:1772053:free": {
+"access": "free",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1772053:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "'We the Wine People' follows Virginia's winemakers, growers, and advocates as they transform a historic, challenging wine region into a story of land, resilience, collaboration, and American craft.",
+"overviewEn": "'We the Wine People' follows Virginia's winemakers, growers, and advocates as they transform a historic, challenging wine region into a story of land, resilience, collaboration, and American craft.",
+"popularity": 0.4,
+"ratings": null,
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "We the Wine People",
+"titleEn": null,
+"tmdbId": 1772053,
+"trailerKey": "uAhwyKEOy5I"
+},
+"appletv:movie:1772053:paid": {
+"access": "paid",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1772053:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "'We the Wine People' follows Virginia's winemakers, growers, and advocates as they transform a historic, challenging wine region into a story of land, resilience, collaboration, and American craft.",
+"overviewEn": "'We the Wine People' follows Virginia's winemakers, growers, and advocates as they transform a historic, challenging wine region into a story of land, resilience, collaboration, and American craft.",
+"popularity": 0.4,
+"ratings": null,
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "We the Wine People",
+"titleEn": null,
+"tmdbId": 1772053,
+"trailerKey": "uAhwyKEOy5I"
 },
 "appletv:movie:1775802:paid": {
 "access": "paid",
@@ -25114,7 +25290,7 @@
 "appletv:movie:969681:paid": {
 "access": "paid",
 "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -25144,7 +25320,7 @@
 },
 "serviceKey": "appletv",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Spider-Man: Całkiem nowy dzień",
 "titleEn": "Spider-Man: Brand New Day",
 "tmdbId": 969681,
@@ -25707,7 +25883,7 @@
 "appletv:tv:130853:s2e5:sub": {
 "access": "sub",
 "backdropPath": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -25736,7 +25912,7 @@
 },
 "serviceKey": "appletv",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Małpi biznes",
 "titleEn": "Bad Monkey",
 "tmdbId": 130853,
@@ -25793,6 +25969,44 @@
 "allEpisodes": false,
 "episodeFrom": 7,
 "episodeTo": 7,
+"genres": [
+35,
+80
+],
+"kind": "series",
+"season": 2,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Były detektyw, a obecnie kontroler w branży gastronomicznej na południowej Florydzie zostaje wciągnięty w świat pełen chciwości i korupcji, gdy turysta znajduje odcięte ramię podczas wędkowania. Pojawia się też małpa.",
+"overviewEn": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+"popularity": 118.57,
+"ratings": {
+"imdb": 7.4,
+"imdbVotes": 33267,
+"tmdb": 7.2
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "announced",
+"title": "Małpi biznes",
+"titleEn": "Bad Monkey",
+"tmdbId": 130853,
+"trailerKey": "RokJ4M2UjNc"
+},
+"appletv:tv:130853:s2e8:sub": {
+"access": "sub",
+"backdropPath": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+"confirmedAt": null,
+"date": "2027-01-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:tv:130853:s2e8:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 8,
+"episodeTo": 8,
 "genres": [
 35,
 80
@@ -26087,7 +26301,7 @@
 "appletv:tv:248830:s2e10:sub": {
 "access": "sub",
 "backdropPath": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -26116,7 +26330,7 @@
 },
 "serviceKey": "appletv",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Mistrz kija",
 "titleEn": "Stick",
 "tmdbId": 248830,
@@ -27661,6 +27875,80 @@
 "titleEn": "Largo Winch: The Price of Money",
 "tmdbId": 1000075,
 "trailerKey": "8bgZE7IJRM8"
+},
+"canalplus:movie:100042:paid": {
+"access": "paid",
+"backdropPath": "/rYaADjAB6trEToo452FfVMoAdgl.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:100042:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Harry i Lloyd wdarli się szturmem do kin dokładnie 20 lat temu. Podbili serca widzów niekonwencjonalnym podejściem do życia i inteligencją rozumianą inaczej. Teraz powracają, aby udowodnić, że czas wcale nie uczy pokory. Przyjaciele ponownie wyruszają w podróż. Tym razem ich celem jest odnalezienie nieślubnej córki Harry'ego, od której mogliby pozyskać dla niego nerkę do przeszczepu.",
+"overviewEn": "20 years since their first adventure, Lloyd and Harry go on a road trip to find Harry's newly discovered daughter, who was given up for adoption.",
+"popularity": 7.36,
+"ratings": {
+"imdb": 5.6,
+"imdbVotes": 156561,
+"tmdb": 5.6
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Głupi i głupszy bardziej",
+"titleEn": "Dumb and Dumber To",
+"tmdbId": 100042,
+"trailerKey": "dmNddThxi4c"
+},
+"canalplus:movie:100042:sub": {
+"access": "sub",
+"backdropPath": "/rYaADjAB6trEToo452FfVMoAdgl.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:100042:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Harry i Lloyd wdarli się szturmem do kin dokładnie 20 lat temu. Podbili serca widzów niekonwencjonalnym podejściem do życia i inteligencją rozumianą inaczej. Teraz powracają, aby udowodnić, że czas wcale nie uczy pokory. Przyjaciele ponownie wyruszają w podróż. Tym razem ich celem jest odnalezienie nieślubnej córki Harry'ego, od której mogliby pozyskać dla niego nerkę do przeszczepu.",
+"overviewEn": "20 years since their first adventure, Lloyd and Harry go on a road trip to find Harry's newly discovered daughter, who was given up for adoption.",
+"popularity": 7.36,
+"ratings": {
+"imdb": 5.6,
+"imdbVotes": 156561,
+"tmdb": 5.6
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Głupi i głupszy bardziej",
+"titleEn": "Dumb and Dumber To",
+"tmdbId": 100042,
+"trailerKey": "dmNddThxi4c"
 },
 "canalplus:movie:1000475:sub": {
 "access": "sub",
@@ -37178,14 +37466,14 @@
 "tmdbId": 1123521,
 "trailerKey": "izYVFehHd4k"
 },
-"canalplus:movie:1124142:paid": {
-"access": "paid",
+"canalplus:movie:1124142:sub": {
+"access": "sub",
 "backdropPath": "/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
-"confirmedAt": "2026-12-27T11:45:25Z",
+"confirmedAt": "2026-11-11T21:55:03Z",
 "date": "2026-12-27",
 "dateConfirmed": true,
 "deepLinkId": null,
-"id": "canalplus:movie:1124142:paid",
+"id": "canalplus:movie:1124142:sub",
 "mediaType": "movie",
 "meta": {
 "allEpisodes": false,
@@ -37201,45 +37489,6 @@
 "withAds": false
 },
 "origin": "schedule",
-"overview": "Na uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odbudowanie relacji i stworzenie prawdziwego rodzinnego biznesu. Ich wspólna przyszłość szybko jednak staje pod znakiem zapytania - konkurenci zrobią wszystko, by zniszczyć to, co było budowane przez lata. W świecie, gdzie granica między dobrem a złem jest niejasna, a lojalność ma swoją cenę, nowo odbudowana rodzina będzie musiała zawalczyć nie tylko o przetrwanie, ale i o siebie nawzajem.",
-"overviewEn": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
-"popularity": 11.18,
-"ratings": {
-"imdb": 6.5,
-"imdbVotes": 11231,
-"tmdb": 6.6
-},
-"serviceKey": "canalplus",
-"source": "tmdb",
-"status": "live",
-"title": "Wszyscy moi wrogowie",
-"titleEn": "The Rivals of Amziah King",
-"tmdbId": 1124142,
-"trailerKey": "GwSvAyaMGMo"
-},
-"canalplus:movie:1124142:sub": {
-"access": "sub",
-"backdropPath": "/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
-"confirmedAt": "2026-11-11T21:55:03Z",
-"date": "2026-11-11",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "canalplus:movie:1124142:sub",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-80,
-18,
-53
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "diff",
 "overview": "Na uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odbudowanie relacji i stworzenie prawdziwego rodzinnego biznesu. Ich wspólna przyszłość szybko jednak staje pod znakiem zapytania - konkurenci zrobią wszystko, by zniszczyć to, co było budowane przez lata. W świecie, gdzie granica między dobrem a złem jest niejasna, a lojalność ma swoją cenę, nowo odbudowana rodzina będzie musiała zawalczyć nie tylko o przetrwanie, ale i o siebie nawzajem.",
 "overviewEn": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
 "popularity": 11.18,
@@ -46726,8 +46975,8 @@
 "canalplus:movie:1273221:paid": {
 "access": "paid",
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-"confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"confirmedAt": null,
+"date": "2027-01-11",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "canalplus:movie:1273221:paid",
@@ -46754,7 +47003,7 @@
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
-"status": "live",
+"status": "announced",
 "title": "Straszny film",
 "titleEn": "Scary Movie",
 "tmdbId": 1273221,
@@ -48998,7 +49247,7 @@
 "canalplus:movie:1306884:sub": {
 "access": "sub",
 "backdropPath": "/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -49027,7 +49276,7 @@
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Pojedynek",
 "titleEn": "Gorky Resort",
 "tmdbId": 1306884,
@@ -50552,6 +50801,43 @@
 "titleEn": "White Snail",
 "tmdbId": 1318811,
 "trailerKey": "vMSSr1rrREk"
+},
+"canalplus:movie:1319960:paid": {
+"access": "paid",
+"backdropPath": "/6kDPPA772dAagSn9ItqMNsAxL3a.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1319960:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99,
+10402
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Over the last 30 years, with a rare repertoire that encompasses pop, rock, and opera, Andrea Bocelli and his golden voice have touched the hearts of millions of listeners around the world. Using last year’s magisterial concert at the Baths of Caracalla as its anchor, Andrea Bocelli: Because I Believe is an intimate portrait of one of the world’s greatest living singers.",
+"overviewEn": "Over the last 30 years, with a rare repertoire that encompasses pop, rock, and opera, Andrea Bocelli and his golden voice have touched the hearts of millions of listeners around the world. Using last year’s magisterial concert at the Baths of Caracalla as its anchor, Andrea Bocelli: Because I Believe is an intimate portrait of one of the world’s greatest living singers.",
+"popularity": 0.78,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 140
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Andrea Bocelli: Because I Believe",
+"titleEn": null,
+"tmdbId": 1319960,
+"trailerKey": "JoOTbH8VyQE"
 },
 "canalplus:movie:1323244:paid": {
 "access": "paid",
@@ -106716,6 +107002,68 @@
 "tmdbId": 645710,
 "trailerKey": "_fiCdELSwwI"
 },
+"canalplus:movie:646329:paid": {
+"access": "paid",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:646329:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Lizzie bounces and lives for the first time.",
+"overviewEn": "Lizzie bounces and lives for the first time.",
+"popularity": 0.04,
+"ratings": null,
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Lizzie",
+"titleEn": null,
+"tmdbId": 646329,
+"trailerKey": null
+},
+"canalplus:movie:646329:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:646329:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Lizzie bounces and lives for the first time.",
+"overviewEn": "Lizzie bounces and lives for the first time.",
+"popularity": 0.04,
+"ratings": null,
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Lizzie",
+"titleEn": null,
+"tmdbId": 646329,
+"trailerKey": null
+},
 "canalplus:movie:64635:paid": {
 "access": "paid",
 "backdropPath": "/uBHeAB2Ug9ELBzkMyls8CUjzn4i.jpg",
@@ -124957,7 +125305,7 @@
 "canalplus:movie:969681:paid": {
 "access": "paid",
 "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -124987,7 +125335,7 @@
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Spider-Man: Całkiem nowy dzień",
 "titleEn": "Spider-Man: Brand New Day",
 "tmdbId": 969681,
@@ -130340,6 +130688,44 @@
 "titleEn": "Detective Knight: Independence",
 "tmdbId": 1035806,
 "trailerKey": "zt-hyQE-sIA"
+},
+"cda:movie:1038762:sub": {
+"access": "sub",
+"backdropPath": "/baZy9Basc7Cye8fK6ROL7B8Q2bi.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1038762:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10770,
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Emma needs to prove herself to her boss Jenna, of Jenna’s Journeys – the famous series of travel books. But when she butts heads with the mayor’s son Riley on a mission to scout out a town called Love, she decides to impersonate Jenna to teach him a lesson. On a mission to debunk the myths of the town for a place in Jenna’s new book, can Emma find love in a town called Love?",
+"overviewEn": "Emma needs to prove herself to her boss Jenna, of Jenna’s Journeys – the famous series of travel books. But when she butts heads with the mayor’s son Riley on a mission to scout out a town called Love, she decides to impersonate Jenna to teach him a lesson. On a mission to debunk the myths of the town for a place in Jenna’s new book, can Emma find love in a town called Love?",
+"popularity": 0.65,
+"ratings": {
+"imdb": 5.3,
+"imdbVotes": 204
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "A Town Called Love",
+"titleEn": null,
+"tmdbId": 1038762,
+"trailerKey": null
 },
 "cda:movie:1038789:paid": {
 "access": "paid",
@@ -136277,6 +136663,39 @@
 "tmdbId": 1383750,
 "trailerKey": "1E2Dmm8fyWc"
 },
+"cda:movie:1384338:free": {
+"access": "free",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:1384338:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "A biopic that invites you to submerge emotionally in the silent and abstract world of Frida. Where we enter beyond her life as an artist, or wife of her great master, Diego Rivera. This is a diving to the darkest depths of her pain, her fear, her love and withering. An minimalist look! A time travel through the story of the greatest Latin artist of all time. Feelings and emotions under the skin that take us to see through all that colors, happiness, self portraits, strength and empowerment.",
+"overviewEn": "A biopic that invites you to submerge emotionally in the silent and abstract world of Frida. Where we enter beyond her life as an artist, or wife of her great master, Diego Rivera. This is a diving to the darkest depths of her pain, her fear, her love and withering. An minimalist look! A time travel through the story of the greatest Latin artist of all time. Feelings and emotions under the skin that take us to see through all that colors, happiness, self portraits, strength and empowerment.",
+"popularity": 1.03,
+"ratings": null,
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Frida Kahlo",
+"titleEn": null,
+"tmdbId": 1384338,
+"trailerKey": null
+},
 "cda:movie:1390564:paid": {
 "access": "paid",
 "backdropPath": null,
@@ -138394,7 +138813,7 @@
 "cda:movie:1523071:sub": {
 "access": "sub",
 "backdropPath": "/bYDf1zMoDyQMaXBXjtaZd33GrYd.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -138422,7 +138841,7 @@
 },
 "serviceKey": "cda",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Poryw serca",
 "titleEn": "Wild Heart",
 "tmdbId": 1523071,
@@ -153608,6 +154027,37 @@
 "tmdbId": 64523,
 "trailerKey": null
 },
+"cda:movie:646329:paid": {
+"access": "paid",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:646329:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Lizzie bounces and lives for the first time.",
+"overviewEn": "Lizzie bounces and lives for the first time.",
+"popularity": 0.04,
+"ratings": null,
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Lizzie",
+"titleEn": null,
+"tmdbId": 646329,
+"trailerKey": null
+},
 "cda:movie:6537:paid": {
 "access": "paid",
 "backdropPath": "/g6pNnKmvTkNlEvn0ScwstYvhFE.jpg",
@@ -160776,7 +161226,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 12930,
-"tmdb": 7.1
+"tmdb": 7.0
 },
 "serviceKey": "cda",
 "source": "tmdb",
@@ -160813,7 +161263,7 @@
 "ratings": {
 "imdb": 7.3,
 "imdbVotes": 12930,
-"tmdb": 7.1
+"tmdb": 7.0
 },
 "serviceKey": "cda",
 "source": "tmdb",
@@ -162255,6 +162705,44 @@
 "titleEn": null,
 "tmdbId": 274012,
 "trailerKey": null
+},
+"cda:tv:274479:s2e1:sub": {
+"access": "sub",
+"backdropPath": "/bolAZI95VNE12KH3zAUwMv2o6CD.jpg",
+"confirmedAt": null,
+"date": "2027-01-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:tv:274479:s2e1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 1,
+"episodeTo": 1,
+"genres": [
+80,
+9648
+],
+"kind": "series",
+"season": 2,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Detektyw inspektor Thomas Lynley i sierżant Barbara Havers tworzą nieoczywisty policyjny duet. Ich odmienne pochodzenie często prowadzi do napięć, ale mimo różnic łączą siły by rozwiązywać kryminalne zagadki.",
+"overviewEn": "Tommy Lynley, an aristocratic detective, and Barbara Havers, a working-class maverick sergeant, share little in common; except a passion for justice. His intellect and her instincts make them an unlikely but formidable team.",
+"popularity": 8.78,
+"ratings": {
+"imdb": 7.0,
+"imdbVotes": 5144,
+"tmdb": 5.9
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "announced",
+"title": "Lynley",
+"titleEn": null,
+"tmdbId": 274479,
+"trailerKey": "cvTiXqTvwVg"
 },
 "cda:tv:274614:sub": {
 "access": "sub",
@@ -164509,7 +164997,7 @@
 "cda:tv:72793:s11e2:sub": {
 "access": "sub",
 "backdropPath": "/x6oJ9xMFp9L8xqXwj26tSHocMnt.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -164536,7 +165024,7 @@
 },
 "serviceKey": "cda",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Inside the Factory",
 "titleEn": null,
 "tmdbId": 72793,
@@ -170390,6 +170878,123 @@
 "tmdbId": 125935,
 "trailerKey": "l4lP8roLz3I"
 },
+"disney:tv:136342:s1e10:sub": {
+"access": "sub",
+"backdropPath": "/27ntwTTA3ygsktcwiJYcximegwb.jpg",
+"confirmedAt": null,
+"date": "2026-12-31",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "disney:tv:136342:s1e10:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 10,
+"episodeTo": 10,
+"genres": [
+16,
+10759,
+10765
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Licealista Yuken niespodziewanie trafia do Mrocznej Krainy Czarów pełnej magii i tajemnic. Teraz musi stawić czoła potworom oraz uczniom szkolącym się na magów, a jego brak magicznych zdolności zostanie wystawiona na próbę. Czy Yo znajdzie sposób, by wrócić do swojego świata?",
+"overviewEn": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?",
+"popularity": 22.53,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 799,
+"tmdb": 8.2
+},
+"serviceKey": "disney",
+"source": "tmdb",
+"status": "announced",
+"title": "Disney Twisted-Wonderland: Animacja – Zdarzenia w Heartslabyulu",
+"titleEn": "Disney Twisted-Wonderland: The Animation",
+"tmdbId": 136342,
+"trailerKey": "ln2sbYZzG6E"
+},
+"disney:tv:136342:s1e11:sub": {
+"access": "sub",
+"backdropPath": "/27ntwTTA3ygsktcwiJYcximegwb.jpg",
+"confirmedAt": null,
+"date": "2027-01-07",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "disney:tv:136342:s1e11:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 11,
+"episodeTo": 11,
+"genres": [
+16,
+10759,
+10765
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Licealista Yuken niespodziewanie trafia do Mrocznej Krainy Czarów pełnej magii i tajemnic. Teraz musi stawić czoła potworom oraz uczniom szkolącym się na magów, a jego brak magicznych zdolności zostanie wystawiona na próbę. Czy Yo znajdzie sposób, by wrócić do swojego świata?",
+"overviewEn": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?",
+"popularity": 22.53,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 799,
+"tmdb": 8.2
+},
+"serviceKey": "disney",
+"source": "tmdb",
+"status": "announced",
+"title": "Disney Twisted-Wonderland: Animacja – Zdarzenia w Heartslabyulu",
+"titleEn": "Disney Twisted-Wonderland: The Animation",
+"tmdbId": 136342,
+"trailerKey": "ln2sbYZzG6E"
+},
+"disney:tv:136342:s1e12:sub": {
+"access": "sub",
+"backdropPath": "/27ntwTTA3ygsktcwiJYcximegwb.jpg",
+"confirmedAt": null,
+"date": "2027-01-14",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "disney:tv:136342:s1e12:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 12,
+"episodeTo": 12,
+"genres": [
+16,
+10759,
+10765
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Licealista Yuken niespodziewanie trafia do Mrocznej Krainy Czarów pełnej magii i tajemnic. Teraz musi stawić czoła potworom oraz uczniom szkolącym się na magów, a jego brak magicznych zdolności zostanie wystawiona na próbę. Czy Yo znajdzie sposób, by wrócić do swojego świata?",
+"overviewEn": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?",
+"popularity": 22.53,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 799,
+"tmdb": 8.2
+},
+"serviceKey": "disney",
+"source": "tmdb",
+"status": "announced",
+"title": "Disney Twisted-Wonderland: Animacja – Zdarzenia w Heartslabyulu",
+"titleEn": "Disney Twisted-Wonderland: The Animation",
+"tmdbId": 136342,
+"trailerKey": "ln2sbYZzG6E"
+},
 "disney:tv:1416:s23e7:sub": {
 "access": "sub",
 "backdropPath": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
@@ -171014,7 +171619,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -171053,7 +171658,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -171092,7 +171697,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -171131,7 +171736,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -171170,7 +171775,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -171209,7 +171814,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -171248,7 +171853,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -171287,7 +171892,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -171326,7 +171931,7 @@
 "origin": "schedule",
 "overview": "Rodzina daleka od przeciętności! Licealista Asano Taiyo ukrył swoje serce przed światem po tym, jak tragiczny wypadek pozbawił go rodziny. Uznawany przez kolegów z klasy za skrajnego introwertyka, Taiyo potrafił rozmawiać tylko ze swoją przyjaciółkę z dzieciństwa, Mutsumi Yozakurą. Ale Mutsumi ma szalony sekret – jest spadkobierczynią wielowiekowej linii szpiegów, stale na celowniku niezliczonych wrogów! Sytuacja robi się jeszcze bardziej szalona, bo jej brat, Kyoichiro, jest niezwykle utalentowanym szpiegiem i ma nietypową obsesją na punkcie Mutsumi. Teraz Taiyo znajduje się na liście wrogów Kyoichiro, przeznaczonych do „usunięcia”. Aby ocalić Mutsumi oraz siebie, Taiyo postanawia ją poślubić i tym samym stać się częścią rodziny Yozakura. Przygotuj się na niezwykłą misję z Taiyo, Mutsumi i rodziną Yozakura!",
 "overviewEn": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
-"popularity": 48.66,
+"popularity": 57.11,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 1204,
@@ -177446,7 +178051,7 @@
 "hbomax:movie:1227739:sub": {
 "access": "sub",
 "backdropPath": "/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -177474,7 +178079,7 @@
 },
 "serviceKey": "hbomax",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Homebound",
 "titleEn": null,
 "tmdbId": 1227739,
@@ -190580,7 +191185,7 @@
 "hbomax:tv:14750:s26e67:sub": {
 "access": "sub",
 "backdropPath": "/pmB8uYJF1WKQCZnJjhnAx2IJjhk.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -190607,7 +191212,7 @@
 },
 "serviceKey": "hbomax",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Na Wspólnej",
 "titleEn": null,
 "tmdbId": 14750,
@@ -193720,44 +194325,6 @@
 "tmdbId": 273801,
 "trailerKey": "TAkBkyTA5Eo"
 },
-"hbomax:tv:273801:s3e4:sub": {
-"access": "sub",
-"backdropPath": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
-"confirmedAt": "2026-12-27T11:45:25Z",
-"date": "2026-12-26",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "hbomax:tv:273801:s3e4:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 4,
-"episodeTo": 4,
-"genres": [
-35,
-18
-],
-"kind": "series",
-"season": 3,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Serial komediowy przedstawia najdziwniejsze historie ze Słonecznego Stanu – odtworzone przez ulubionych aktorów Hollywood.",
-"overviewEn": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
-"popularity": 26.06,
-"ratings": {
-"imdb": 6.4,
-"imdbVotes": 2767,
-"tmdb": 5.5
-},
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "live",
-"title": "Człowieku, to jest Floryda",
-"titleEn": "It's Florida, Man.",
-"tmdbId": 273801,
-"trailerKey": "TAkBkyTA5Eo"
-},
 "hbomax:tv:273801:s3e5:sub": {
 "access": "sub",
 "backdropPath": "/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
@@ -194629,7 +195196,7 @@
 "hbomax:tv:290564:s2e13:sub": {
 "access": "sub",
 "backdropPath": "/u33XkP4bARiOCW72AvrQU2MT6ls.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -194656,7 +195223,7 @@
 },
 "serviceKey": "hbomax",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Wiza na miłość: single na polowaniu",
 "titleEn": "90 Day: Hunt for Love",
 "tmdbId": 290564,
@@ -196432,19 +196999,19 @@
 "tmdbId": 339697,
 "trailerKey": null
 },
-"hbomax:tv:339979:s1e1:sub": {
+"hbomax:tv:339979:s1:sub": {
 "access": "sub",
 "backdropPath": "/g0lDISbZAhHprp5nSEYeteIeGLd.jpg",
-"confirmedAt": "2026-12-28T14:11:15Z",
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-28",
 "dateConfirmed": true,
 "deepLinkId": null,
-"id": "hbomax:tv:339979:s1e1:sub",
+"id": "hbomax:tv:339979:s1:sub",
 "mediaType": "tv",
 "meta": {
-"allEpisodes": false,
-"episodeFrom": 1,
-"episodeTo": 1,
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
 "genres": [
 10764
 ],
@@ -196501,6 +197068,45 @@
 "titleEn": "Cannibal Poet",
 "tmdbId": 340285,
 "trailerKey": null
+},
+"hbomax:tv:34045:s18e13:sub": {
+"access": "sub",
+"backdropPath": "/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-28",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:34045:s18e13:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 13,
+"episodeTo": 13,
+"genres": [
+10764,
+18,
+10751
+],
+"kind": "series",
+"season": 18,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Życie poligamicznej rodziny Kody'ego Browna, który ma cztery żony i osiemnaścioro dzieci. Z pierwszą zawarł legalny związek małżeński, z pozostałymi tworzy duchowe związki.",
+"overviewEn": "Husband Kody Brown, along with his four wives (only one of which is legally married to Kody) and their combined 18 children, attempts to navigate life as a \"normal\" family in a society that shuns their lifestyle.",
+"popularity": 14.41,
+"ratings": {
+"imdb": 4.6,
+"imdbVotes": 3397,
+"tmdb": 6.0
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "live",
+"title": "Sister Wives",
+"titleEn": null,
+"tmdbId": 34045,
+"trailerKey": "vY14odcyaBk"
 },
 "hbomax:tv:341027:s1:sub": {
 "access": "sub",
@@ -196848,7 +197454,7 @@
 "hbomax:tv:342304:s1e3:sub": {
 "access": "sub",
 "backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -196873,7 +197479,7 @@
 },
 "serviceKey": "hbomax",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "90 Day: Florida",
 "titleEn": null,
 "tmdbId": 342304,
@@ -196926,6 +197532,40 @@
 "allEpisodes": false,
 "episodeFrom": 5,
 "episodeTo": 5,
+"genres": [],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"overviewEn": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"popularity": 2.24,
+"ratings": {
+"imdb": 5.0,
+"imdbVotes": 22
+},
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "90 Day: Florida",
+"titleEn": null,
+"tmdbId": 342304,
+"trailerKey": "-rBGVeWUM1M"
+},
+"hbomax:tv:342304:s1e6:sub": {
+"access": "sub",
+"backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
+"confirmedAt": null,
+"date": "2027-01-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:342304:s1e6:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 6,
+"episodeTo": 6,
 "genres": [],
 "kind": "series",
 "season": 1,
@@ -197156,7 +197796,7 @@
 "origin": "schedule",
 "overview": "Offers unprecedented insight and unparalleled access behind the headlines of some of the most shocking true crime cases in recent memory.",
 "overviewEn": "Offers unprecedented insight and unparalleled access behind the headlines of some of the most shocking true crime cases in recent memory.",
-"popularity": 1.32,
+"popularity": 1.37,
 "ratings": null,
 "serviceKey": "hbomax",
 "source": "tmdb",
@@ -197190,7 +197830,7 @@
 "origin": "schedule",
 "overview": "Offers unprecedented insight and unparalleled access behind the headlines of some of the most shocking true crime cases in recent memory.",
 "overviewEn": "Offers unprecedented insight and unparalleled access behind the headlines of some of the most shocking true crime cases in recent memory.",
-"popularity": 1.32,
+"popularity": 1.37,
 "ratings": null,
 "serviceKey": "hbomax",
 "source": "tmdb",
@@ -197419,105 +198059,6 @@
 "allEpisodes": false,
 "episodeFrom": 1,
 "episodeTo": 2,
-"genres": [
-10767
-],
-"kind": "series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "The official companion to HBO's Harry Potter and the Philosopher's Stone.",
-"overviewEn": "The official companion to HBO's Harry Potter and the Philosopher's Stone.",
-"popularity": 2.09,
-"ratings": null,
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "announced",
-"title": "Harry Potter: The Official Series Podcast",
-"titleEn": null,
-"tmdbId": 346530,
-"trailerKey": "sat39TUh8x8"
-},
-"hbomax:tv:346530:s1e3:sub": {
-"access": "sub",
-"backdropPath": "/tYA75TTOyctT3jaTnNEGLUWarqF.jpg",
-"confirmedAt": null,
-"date": "2027-01-04",
-"dateConfirmed": false,
-"deepLinkId": null,
-"id": "hbomax:tv:346530:s1e3:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 3,
-"episodeTo": 3,
-"genres": [
-10767
-],
-"kind": "series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "The official companion to HBO's Harry Potter and the Philosopher's Stone.",
-"overviewEn": "The official companion to HBO's Harry Potter and the Philosopher's Stone.",
-"popularity": 2.09,
-"ratings": null,
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "announced",
-"title": "Harry Potter: The Official Series Podcast",
-"titleEn": null,
-"tmdbId": 346530,
-"trailerKey": "sat39TUh8x8"
-},
-"hbomax:tv:346530:s1e4:sub": {
-"access": "sub",
-"backdropPath": "/tYA75TTOyctT3jaTnNEGLUWarqF.jpg",
-"confirmedAt": null,
-"date": "2027-01-11",
-"dateConfirmed": false,
-"deepLinkId": null,
-"id": "hbomax:tv:346530:s1e4:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 4,
-"episodeTo": 4,
-"genres": [
-10767
-],
-"kind": "series",
-"season": 1,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "The official companion to HBO's Harry Potter and the Philosopher's Stone.",
-"overviewEn": "The official companion to HBO's Harry Potter and the Philosopher's Stone.",
-"popularity": 2.09,
-"ratings": null,
-"serviceKey": "hbomax",
-"source": "tmdb",
-"status": "announced",
-"title": "Harry Potter: The Official Series Podcast",
-"titleEn": null,
-"tmdbId": 346530,
-"trailerKey": "sat39TUh8x8"
-},
-"hbomax:tv:346530:s1e5:sub": {
-"access": "sub",
-"backdropPath": "/tYA75TTOyctT3jaTnNEGLUWarqF.jpg",
-"confirmedAt": null,
-"date": "2027-01-18",
-"dateConfirmed": false,
-"deepLinkId": null,
-"id": "hbomax:tv:346530:s1e5:sub",
-"mediaType": "tv",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": 5,
-"episodeTo": 5,
 "genres": [
 10767
 ],
@@ -198399,7 +198940,7 @@
 "origin": "schedule",
 "overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
 "overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-"popularity": 14.6,
+"popularity": 16.17,
 "ratings": {
 "imdb": 8.2,
 "imdbVotes": 4821,
@@ -198438,7 +198979,7 @@
 "origin": "schedule",
 "overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
 "overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-"popularity": 14.6,
+"popularity": 16.17,
 "ratings": {
 "imdb": 8.2,
 "imdbVotes": 4821,
@@ -205332,6 +205873,39 @@
 "tmdbId": 1745759,
 "trailerKey": null
 },
+"netflix:movie:1751826:sub": {
+"access": "sub",
+"backdropPath": "/AuGKEZDQPt18GDpuMw105mHz8BZ.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:1751826:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Don and Mola are best friends who are always hungry, always together, and always messing things up. One day, Don finds out he’s sick and he has only 24 hours left to live.",
+"overviewEn": "Don and Mola are best friends who are always hungry, always together, and always messing things up. One day, Don finds out he’s sick and he has only 24 hours left to live.",
+"popularity": 3.13,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Ang Pinakamasarap na Pares sa Balat ng Lupa",
+"titleEn": "The Best Pares on the Face of the Earth",
+"tmdbId": 1751826,
+"trailerKey": "vY8dMRnJyNU"
+},
 "netflix:movie:1757174:sub": {
 "access": "sub",
 "backdropPath": "/4BsOLok9WaTTTcSpmoMtCLERScS.jpg",
@@ -211823,6 +212397,84 @@
 "tmdbId": 489842,
 "trailerKey": "NHq2RYHoJnI"
 },
+"netflix:movie:49026:paid": {
+"access": "paid",
+"backdropPath": "/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:49026:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po upływie ośmiu lat od wydarzeń z \"Mrocznego Rycerza\" w Gotham panuje pokój. Dzięki Ustawie Denta udało się rozbić przestępczość zorganizowaną, a najgorszych złoczyńców osadzono w Blackgate. Mając świadomość, że stabilizacja oparta jest na kłamstwie, Bruce Wayne całkowicie wycofał się z życia publicznego. Teraz całe dnie spędza w swojej rezydencji, a Wayne Enterprises zaczyna podupadać. Uwagę Bruce'a wzbudza jednak Selina Kyle, sprytna i bezczelna włamywaczka, działająca według własnego kodeksu. Ciąg wydarzeń z jej udziałem sprawia, że komisarz Jim Gordon wpada na trop tajemniczego spisku i grupy najemników dowodzonych przez Bane'a, brutalnego terrorystę mającego powiązania z Ligą Cieni. Chcąc chronić miasto, Bruce decyduje się ponownie założyć kostium Batmana. Zagrożenie okazuje się jednak większe, niż ktokolwiek mógłby przypuszczać, a Mroczny Rycerz staje przed najtrudniejszym wyzwaniem w swoim życiu.",
+"overviewEn": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+"popularity": 24.61,
+"ratings": {
+"imdb": 8.4,
+"imdbVotes": 2046992,
+"tmdb": 7.8
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Mroczny Rycerz powstaje",
+"titleEn": "The Dark Knight Rises",
+"tmdbId": 49026,
+"trailerKey": "GAjBzu8ggi0"
+},
+"netflix:movie:49026:sub": {
+"access": "sub",
+"backdropPath": "/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:movie:49026:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Po upływie ośmiu lat od wydarzeń z \"Mrocznego Rycerza\" w Gotham panuje pokój. Dzięki Ustawie Denta udało się rozbić przestępczość zorganizowaną, a najgorszych złoczyńców osadzono w Blackgate. Mając świadomość, że stabilizacja oparta jest na kłamstwie, Bruce Wayne całkowicie wycofał się z życia publicznego. Teraz całe dnie spędza w swojej rezydencji, a Wayne Enterprises zaczyna podupadać. Uwagę Bruce'a wzbudza jednak Selina Kyle, sprytna i bezczelna włamywaczka, działająca według własnego kodeksu. Ciąg wydarzeń z jej udziałem sprawia, że komisarz Jim Gordon wpada na trop tajemniczego spisku i grupy najemników dowodzonych przez Bane'a, brutalnego terrorystę mającego powiązania z Ligą Cieni. Chcąc chronić miasto, Bruce decyduje się ponownie założyć kostium Batmana. Zagrożenie okazuje się jednak większe, niż ktokolwiek mógłby przypuszczać, a Mroczny Rycerz staje przed najtrudniejszym wyzwaniem w swoim życiu.",
+"overviewEn": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+"popularity": 24.61,
+"ratings": {
+"imdb": 8.4,
+"imdbVotes": 2046992,
+"tmdb": 7.8
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "live",
+"title": "Mroczny Rycerz powstaje",
+"titleEn": "The Dark Knight Rises",
+"tmdbId": 49026,
+"trailerKey": "GAjBzu8ggi0"
+},
 "netflix:movie:49047:paid": {
 "access": "paid",
 "backdropPath": "/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
@@ -217615,7 +218267,7 @@
 "netflix:tv:107387:s3e1:sub": {
 "access": "sub",
 "backdropPath": "/267CRKdYKlfZbGqPMfBEfZ27plC.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -217642,7 +218294,7 @@
 },
 "serviceKey": "netflix",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Królowa piękna z Jerozolimy",
 "titleEn": "The Beauty Queen of Jerusalem",
 "tmdbId": 107387,
@@ -219049,7 +219701,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 11659,
-"tmdb": 7.9
+"tmdb": 7.8
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -219087,7 +219739,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 11659,
-"tmdb": 7.9
+"tmdb": 7.8
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -219125,7 +219777,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 11659,
-"tmdb": 7.9
+"tmdb": 7.8
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -219163,7 +219815,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 11659,
-"tmdb": 7.9
+"tmdb": 7.8
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -219201,7 +219853,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 11659,
-"tmdb": 7.9
+"tmdb": 7.8
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -219239,7 +219891,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 11659,
-"tmdb": 7.9
+"tmdb": 7.8
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -219277,7 +219929,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 11659,
-"tmdb": 7.9
+"tmdb": 7.8
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -219315,7 +219967,7 @@
 "ratings": {
 "imdb": 8.0,
 "imdbVotes": 11659,
-"tmdb": 7.9
+"tmdb": 7.8
 },
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -219690,7 +220342,7 @@
 "origin": "schedule",
 "overview": "Objęta wewnętrznym dochodzeniem policjantka ze Sztokholmu jedzie na narty, sby odpocząć, ale zaginięcie młodej dziewczyny zmusza ją do powrotu do pracy.",
 "overviewEn": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
-"popularity": 32.66,
+"popularity": 38.89,
 "ratings": {
 "imdb": 6.7,
 "imdbVotes": 16368,
@@ -219811,6 +220463,44 @@
 "titleEn": null,
 "tmdbId": 224740,
 "trailerKey": null
+},
+"netflix:tv:225180:s2:sub": {
+"access": "sub",
+"backdropPath": "/mGFRWVfH0HTTVighIXjtO2Vkz4z.jpg",
+"confirmedAt": null,
+"date": "2027-01-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:225180:s2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10759,
+16
+],
+"kind": "series",
+"season": 2,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Szukając wybawienia w zemście na tych, którzy uczynili ją wyrzutkiem w Japonii okresu Edo, młoda wojowniczka podąża krwawą ścieżką ku przeznaczeniu.",
+"overviewEn": "Driven by a dream of revenge against those who made her an outcast in Edo-period Japan, a young warrior cuts a bloody path toward her destiny.",
+"popularity": 21.31,
+"ratings": {
+"imdb": 8.7,
+"imdbVotes": 109879,
+"tmdb": 8.5
+},
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "Niebieskooki samuraj",
+"titleEn": "BLUE EYE SAMURAI",
+"tmdbId": 225180,
+"trailerKey": "3ciOn_4XFfE"
 },
 "netflix:tv:225385:s2:sub": {
 "access": "sub",
@@ -220317,7 +221007,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -220355,7 +221045,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -220393,7 +221083,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -220431,7 +221121,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -220469,7 +221159,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -220507,7 +221197,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -220545,7 +221235,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -220583,7 +221273,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -220621,7 +221311,7 @@
 "origin": "schedule",
 "overview": "Komik Kapil Sharma jest gospodarzem tego zabawnego talk-show, w którym towarzyszą mu starzy znajomi. Słynni goście i świetne żarty gwarantowane.",
 "overviewEn": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-"popularity": 29.11,
+"popularity": 30.2,
 "ratings": {
 "imdb": 6.5,
 "imdbVotes": 36363,
@@ -225221,7 +225911,7 @@
 "origin": "schedule",
 "overview": "Hiroto Ikuta, age 29, part-time worker. He has no steady job, no girlfriend, and none of the anxiety about the future that most people have. He is an easygoing free spirit. Simply because of his good nature, Hanae Wada, an elderly neighbor he befriends, gives him her bungalow free of charge. Set in Asagaya, Koenji, and other neighborhoods in Tokyo's Suginami Ward, this gently illuminating story follows changing seasons and unchanging days—a moratorium in a gifted bungalow. Would you like to take a hirayasumi too?",
 "overviewEn": "Hiroto Ikuta, age 29, part-time worker. He has no steady job, no girlfriend, and none of the anxiety about the future that most people have. He is an easygoing free spirit. Simply because of his good nature, Hanae Wada, an elderly neighbor he befriends, gives him her bungalow free of charge. Set in Asagaya, Koenji, and other neighborhoods in Tokyo's Suginami Ward, this gently illuminating story follows changing seasons and unchanging days—a moratorium in a gifted bungalow. Would you like to take a hirayasumi too?",
-"popularity": 8.61,
+"popularity": 9.47,
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -228058,7 +228748,7 @@
 "netflix:tv:31991:s20e52:sub": {
 "access": "sub",
 "backdropPath": "/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -228088,7 +228778,7 @@
 },
 "serviceKey": "netflix",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "WWE NXT",
 "titleEn": null,
 "tmdbId": 31991,
@@ -229299,8 +229989,8 @@
 "netflix:tv:321421:s1e895:sub": {
 "access": "sub",
 "backdropPath": "/9BTe8tU3OSA29Gn5487bVEGK44b.jpg",
-"confirmedAt": null,
-"date": "2026-12-29",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-28",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "netflix:tv:321421:s1e895:sub",
@@ -229325,7 +230015,7 @@
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Behind the Bastards",
 "titleEn": null,
 "tmdbId": 321421,
@@ -234839,7 +235529,7 @@
 "origin": "schedule",
 "overview": "In Dublin, the Casey family's year of holidays and celebrations takes a dark turn when a concussion at a birthday party exposes secrets of infidelity, discontent, and financial troubles.",
 "overviewEn": "In Dublin, the Casey family's year of holidays and celebrations takes a dark turn when a concussion at a birthday party exposes secrets of infidelity, discontent, and financial troubles.",
-"popularity": 5.03,
+"popularity": 4.97,
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -235270,7 +235960,7 @@
 "netflix:tv:344150:s1e12:sub": {
 "access": "sub",
 "backdropPath": "/h1hltfmwkPpxlUTF864QNrETA5c.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -235294,7 +235984,7 @@
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "朝のSTARTO",
 "titleEn": "Good Morning STARTO",
 "tmdbId": 344150,
@@ -235720,7 +236410,7 @@
 "origin": "schedule",
 "overview": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
 "overviewEn": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
-"popularity": 2.08,
+"popularity": 2.54,
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -235825,7 +236515,7 @@
 "origin": "schedule",
 "overview": "Mark Rober welcomes bright young minds to the ultimate school of imagination and invention to compete for college money and a CrunchLabs apprenticeship.",
 "overviewEn": "Mark Rober welcomes bright young minds to the ultimate school of imagination and invention to compete for college money and a CrunchLabs apprenticeship.",
-"popularity": 2.54,
+"popularity": 2.32,
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -235858,7 +236548,7 @@
 "origin": "schedule",
 "overview": "Mark Rober welcomes bright young minds to the ultimate school of imagination and invention to compete for college money and a CrunchLabs apprenticeship.",
 "overviewEn": "Mark Rober welcomes bright young minds to the ultimate school of imagination and invention to compete for college money and a CrunchLabs apprenticeship.",
-"popularity": 2.54,
+"popularity": 2.32,
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -236129,7 +236819,7 @@
 "origin": "schedule",
 "overview": "Unscripted, unfiltered, unpredictable. Matsuko Deluxe's first Netflix talk show is all real talk with good food and good company. Served fresh weekly.",
 "overviewEn": "Unscripted, unfiltered, unpredictable. Matsuko Deluxe's first Netflix talk show is all real talk with good food and good company. Served fresh weekly.",
-"popularity": 0.35,
+"popularity": 0.68,
 "ratings": null,
 "serviceKey": "netflix",
 "source": "tmdb",
@@ -239427,7 +240117,7 @@
 "origin": "diff",
 "overview": "Harry i Lloyd wdarli się szturmem do kin dokładnie 20 lat temu. Podbili serca widzów niekonwencjonalnym podejściem do życia i inteligencją rozumianą inaczej. Teraz powracają, aby udowodnić, że czas wcale nie uczy pokory. Przyjaciele ponownie wyruszają w podróż. Tym razem ich celem jest odnalezienie nieślubnej córki Harry'ego, od której mogliby pozyskać dla niego nerkę do przeszczepu.",
 "overviewEn": "20 years since their first adventure, Lloyd and Harry go on a road trip to find Harry's newly discovered daughter, who was given up for adoption.",
-"popularity": 6.25,
+"popularity": 7.36,
 "ratings": {
 "imdb": 5.6,
 "imdbVotes": 156561,
@@ -239464,7 +240154,7 @@
 "origin": "diff",
 "overview": "Harry i Lloyd wdarli się szturmem do kin dokładnie 20 lat temu. Podbili serca widzów niekonwencjonalnym podejściem do życia i inteligencją rozumianą inaczej. Teraz powracają, aby udowodnić, że czas wcale nie uczy pokory. Przyjaciele ponownie wyruszają w podróż. Tym razem ich celem jest odnalezienie nieślubnej córki Harry'ego, od której mogliby pozyskać dla niego nerkę do przeszczepu.",
 "overviewEn": "20 years since their first adventure, Lloyd and Harry go on a road trip to find Harry's newly discovered daughter, who was given up for adoption.",
-"popularity": 6.25,
+"popularity": 7.36,
 "ratings": {
 "imdb": 5.6,
 "imdbVotes": 156561,
@@ -240635,7 +241325,7 @@
 "access": "paid",
 "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
 "confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"date": "2026-12-26",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "player:movie:1083381:paid",
@@ -246407,7 +247097,7 @@
 "player:movie:1306884:paid": {
 "access": "paid",
 "backdropPath": "/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -246436,7 +247126,7 @@
 },
 "serviceKey": "player",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Pojedynek",
 "titleEn": "Gorky Resort",
 "tmdbId": 1306884,
@@ -266458,7 +267148,7 @@
 "player:movie:969681:paid": {
 "access": "paid",
 "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -266488,7 +267178,7 @@
 },
 "serviceKey": "player",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Spider-Man: Całkiem nowy dzień",
 "titleEn": "Spider-Man: Brand New Day",
 "tmdbId": 969681,
@@ -268891,7 +269581,7 @@
 "player:tv:14750:s26e67:sub": {
 "access": "sub",
 "backdropPath": "/pmB8uYJF1WKQCZnJjhnAx2IJjhk.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -268918,7 +269608,7 @@
 },
 "serviceKey": "player",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Na Wspólnej",
 "titleEn": null,
 "tmdbId": 14750,
@@ -275636,6 +276326,40 @@
 "tmdbId": 342304,
 "trailerKey": "-rBGVeWUM1M"
 },
+"player:tv:342304:s1e6:sub": {
+"access": "sub",
+"backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
+"confirmedAt": null,
+"date": "2027-01-18",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:tv:342304:s1e6:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 6,
+"episodeTo": 6,
+"genres": [],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"overviewEn": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
+"popularity": 2.24,
+"ratings": {
+"imdb": 5.0,
+"imdbVotes": 22
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "announced",
+"title": "90 Day: Florida",
+"titleEn": null,
+"tmdbId": 342304,
+"trailerKey": "-rBGVeWUM1M"
+},
 "player:tv:342304:sub": {
 "access": "sub",
 "backdropPath": "/odWRsi41b5o0JJftGa0DYj3odIT.jpg",
@@ -276699,7 +277423,7 @@
 "player:tv:46268:s16e12:sub": {
 "access": "sub",
 "backdropPath": "/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -276727,7 +277451,7 @@
 },
 "serviceKey": "player",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Moonshiners",
 "titleEn": null,
 "tmdbId": 46268,
@@ -277124,7 +277848,7 @@
 "origin": "schedule",
 "overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
 "overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-"popularity": 14.6,
+"popularity": 16.17,
 "ratings": {
 "imdb": 8.2,
 "imdbVotes": 4821,
@@ -277163,7 +277887,7 @@
 "origin": "schedule",
 "overview": "Kronika wypraw Josha Gatesa, który bada tajemnice świata. Gates każdą ze swoich podróży rozpoczyna od rozmów z ludźmi, którzy byli świadkami interesujących go wydarzeń oraz od dokładnego przyjrzenia się istniejącym dowodom i przekazom. Następnie stara się za wszelką ceną zbliżyć do poznania prawdy o wydarzeniach takich jak np. zniknięcie samolotu znanej przedwojennej pilot - Amelii Earhart.",
 "overviewEn": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-"popularity": 14.6,
+"popularity": 16.17,
 "ratings": {
 "imdb": 8.2,
 "imdbVotes": 4821,
@@ -283124,7 +283848,7 @@
 "access": "sub",
 "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
 "confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"date": "2026-12-26",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "polsatboxgo:movie:1083381:sub",
@@ -287140,7 +287864,7 @@
 "polsatboxgo:movie:1227739:sub": {
 "access": "sub",
 "backdropPath": "/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -287168,7 +287892,7 @@
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Homebound",
 "titleEn": null,
 "tmdbId": 1227739,
@@ -288650,8 +289374,8 @@
 "polsatboxgo:movie:1273221:sub": {
 "access": "sub",
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-"confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"confirmedAt": null,
+"date": "2027-01-11",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "polsatboxgo:movie:1273221:sub",
@@ -288678,7 +289402,7 @@
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
-"status": "live",
+"status": "announced",
 "title": "Straszny film",
 "titleEn": "Scary Movie",
 "tmdbId": 1273221,
@@ -289953,7 +290677,7 @@
 "polsatboxgo:movie:1306884:sub": {
 "access": "sub",
 "backdropPath": "/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -289982,7 +290706,7 @@
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Pojedynek",
 "titleEn": "Gorky Resort",
 "tmdbId": 1306884,
@@ -324179,7 +324903,7 @@
 "polsatboxgo:movie:969681:sub": {
 "access": "sub",
 "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -324209,7 +324933,7 @@
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Spider-Man: Całkiem nowy dzień",
 "titleEn": "Spider-Man: Brand New Day",
 "tmdbId": 969681,
@@ -328686,6 +329410,330 @@
 "tmdbId": 4057,
 "trailerKey": "NTYxiJBbEZk"
 },
+"polsatboxgo:tv:44635:s26e79:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-28",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e79:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 79,
+"episodeTo": 79,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
+"polsatboxgo:tv:44635:s26e80:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e80:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 80,
+"episodeTo": 80,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
+"polsatboxgo:tv:44635:s26e81:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": null,
+"date": "2026-12-30",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e81:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 81,
+"episodeTo": 81,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
+"polsatboxgo:tv:44635:s26e82:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": null,
+"date": "2026-12-31",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e82:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 82,
+"episodeTo": 82,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
+"polsatboxgo:tv:44635:s26e83:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": null,
+"date": "2027-01-04",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e83:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 83,
+"episodeTo": 83,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
+"polsatboxgo:tv:44635:s26e84:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": null,
+"date": "2027-01-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e84:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 84,
+"episodeTo": 84,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
+"polsatboxgo:tv:44635:s26e85:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": null,
+"date": "2027-01-06",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e85:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 85,
+"episodeTo": 85,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
+"polsatboxgo:tv:44635:s26e86:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": null,
+"date": "2027-01-07",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e86:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 86,
+"episodeTo": 86,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
+"polsatboxgo:tv:44635:s26e87:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": null,
+"date": "2027-01-08",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:44635:s26e87:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 87,
+"episodeTo": 87,
+"genres": [
+10766
+],
+"kind": "series",
+"season": 26,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Akcja serialu rozgrywa się głównie we Wrocławiu, gdzie w większości mieszkają główni bohaterowie oraz w wiosce Wadlewo (Gajków, Ratowice), niedaleko Wrocławia.",
+"overviewEn": "Pierwsza miłość is a Polish soap opera set in Wrocław, Poland. It has been broadcast continually on television Polsat from November 4, 2004. It currently shows at 6:00 PM CET from Monday to Friday.",
+"popularity": 6.06,
+"ratings": {
+"imdb": 2.8,
+"imdbVotes": 235
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Pierwsza miłość",
+"titleEn": null,
+"tmdbId": 44635,
+"trailerKey": null
+},
 "polsatboxgo:tv:46080:sub": {
 "access": "sub",
 "backdropPath": "/mZmxNM7XMMT1QroznAQWmRf7duP.jpg",
@@ -328876,6 +329924,45 @@
 "tmdbId": 60603,
 "trailerKey": null
 },
+"polsatboxgo:tv:60603:s14e11:sub": {
+"access": "sub",
+"backdropPath": "/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
+"confirmedAt": null,
+"date": "2027-01-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:60603:s14e11:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 11,
+"episodeTo": 11,
+"genres": [
+9648,
+10759,
+10764
+],
+"kind": "doc_series",
+"season": 14,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "U wybrzeży Nowej Szkocji w Kanadzie leży owiana tajemnicą Wyspa Dębów. Pod koniec XVIII wieku rzekomo odkryto tu zagadkową studnię. Uznano, że pod ziemią znajdują się kosztowności zrabowane przez piratów lub wikingów. Inne teorie mówią o skarbie templariuszy czy cennym ładunku przewożonym przez żeglarzy. Eksploracją terenu zajęło się wiele profesjonalnych firm. Prace uniemożliwiała jednak woda zalewająca szyb. Poszukiwaniami zainteresował się nawet sam Franklin D. Roosevelt. Do tej pory nie udało się wyjaśnić zagadki ani ustalić autentyczności tej historii. Wielu specjalistów uważa nawet, że mamy do czynienia ze sprytną mistyfikacją. Nowi właściciele tych terenów, bracia Rick i Marty, wznawiają poszukiwania sprzed 200 lat.",
+"overviewEn": "Follow brothers Marty and Rick Lagina through their effort to find the speculated - and as of yet undiscovered - buried treasure believed to have been concealed through extraordinary means on Oak Island.",
+"popularity": 29.04,
+"ratings": {
+"imdb": 6.8,
+"imdbVotes": 7680,
+"tmdb": 7.2
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Klątwa Wyspy Dębów",
+"titleEn": "The Curse of Oak Island",
+"tmdbId": 60603,
+"trailerKey": null
+},
 "polsatboxgo:tv:60603:s14e5:sub": {
 "access": "sub",
 "backdropPath": "/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
@@ -328996,7 +330083,7 @@
 "polsatboxgo:tv:60603:s14e8:sub": {
 "access": "sub",
 "backdropPath": "/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -329026,7 +330113,7 @@
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Klątwa Wyspy Dębów",
 "titleEn": "The Curse of Oak Island",
 "tmdbId": 60603,
@@ -330599,6 +331686,44 @@
 "allEpisodes": false,
 "episodeFrom": 3,
 "episodeTo": 4,
+"genres": [
+10764,
+80,
+99
+],
+"kind": "doc_series",
+"season": 10,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Serial przedstawia rozprawy sądowe i dramatyczne momenty, do jakich dochodzi czasami na sali rozpraw _ od przerażających wybuchów świadków po gwałtowne reakcje sędziów.",
+"overviewEn": "An in-depth examination of some of the most stunning and emotional courtroom moments caught on camera, from frightening outbursts to furious judges.",
+"popularity": 5.24,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 507
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "announced",
+"title": "Najbardziej szokujące przypadki sądowe",
+"titleEn": "Court Cam",
+"tmdbId": 96152,
+"trailerKey": null
+},
+"polsatboxgo:tv:96152:s10e5:sub": {
+"access": "sub",
+"backdropPath": "/k4LJJSlCiQ6hILu1kHGfQO8gARN.jpg",
+"confirmedAt": null,
+"date": "2027-01-19",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:tv:96152:s10e5:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 5,
+"episodeTo": 6,
 "genres": [
 10764,
 80,
@@ -332600,7 +333725,7 @@
 "access": "sub",
 "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
 "confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"date": "2026-12-26",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "prime:movie:1083381:sub",
@@ -338622,8 +339747,8 @@
 "prime:movie:1273221:paid": {
 "access": "paid",
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-"confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"confirmedAt": null,
+"date": "2027-01-11",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "prime:movie:1273221:paid",
@@ -338650,7 +339775,7 @@
 },
 "serviceKey": "prime",
 "source": "tmdb",
-"status": "live",
+"status": "announced",
 "title": "Straszny film",
 "titleEn": "Scary Movie",
 "tmdbId": 1273221,
@@ -340021,7 +341146,7 @@
 "prime:movie:1306884:sub": {
 "access": "sub",
 "backdropPath": "/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -340050,7 +341175,7 @@
 },
 "serviceKey": "prime",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Pojedynek",
 "titleEn": "Gorky Resort",
 "tmdbId": 1306884,
@@ -340588,6 +341713,43 @@
 "titleEn": null,
 "tmdbId": 1319443,
 "trailerKey": "QGsUO--75oY"
+},
+"prime:movie:1319960:paid": {
+"access": "paid",
+"backdropPath": "/6kDPPA772dAagSn9ItqMNsAxL3a.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1319960:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99,
+10402
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Over the last 30 years, with a rare repertoire that encompasses pop, rock, and opera, Andrea Bocelli and his golden voice have touched the hearts of millions of listeners around the world. Using last year’s magisterial concert at the Baths of Caracalla as its anchor, Andrea Bocelli: Because I Believe is an intimate portrait of one of the world’s greatest living singers.",
+"overviewEn": "Over the last 30 years, with a rare repertoire that encompasses pop, rock, and opera, Andrea Bocelli and his golden voice have touched the hearts of millions of listeners around the world. Using last year’s magisterial concert at the Baths of Caracalla as its anchor, Andrea Bocelli: Because I Believe is an intimate portrait of one of the world’s greatest living singers.",
+"popularity": 0.78,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 140
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Andrea Bocelli: Because I Believe",
+"titleEn": null,
+"tmdbId": 1319960,
+"trailerKey": "JoOTbH8VyQE"
 },
 "prime:movie:1320471:sub": {
 "access": "sub",
@@ -343563,8 +344725,8 @@
 "prime:movie:1437511:paid": {
 "access": "paid",
 "backdropPath": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-"confirmedAt": null,
-"date": "2027-01-12",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-27",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "prime:movie:1437511:paid",
@@ -343589,11 +344751,11 @@
 "ratings": {
 "imdb": 6.2,
 "imdbVotes": 15181,
-"tmdb": 6.8
+"tmdb": 6.7
 },
 "serviceKey": "prime",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Jak obrabować bank",
 "titleEn": "How to Rob a Bank",
 "tmdbId": 1437511,
@@ -345273,7 +346435,7 @@
 "prime:movie:1523071:sub": {
 "access": "sub",
 "backdropPath": "/bYDf1zMoDyQMaXBXjtaZd33GrYd.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -345301,7 +346463,7 @@
 },
 "serviceKey": "prime",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Poryw serca",
 "titleEn": "Wild Heart",
 "tmdbId": 1523071,
@@ -345996,7 +347158,7 @@
 "season": null,
 "withAds": false
 },
-"origin": "diff",
+"origin": "schedule",
 "overview": "Nadprzyrodzona podróż pewnego człowieka, który musi zmierzyć się ze swoją przeszłością, teraźniejszością i przyszłością, walcząc o drugą szansę na odkupienie.",
 "overviewEn": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
 "popularity": 125.55,
@@ -363247,6 +364409,44 @@
 "tmdbId": 522212,
 "trailerKey": "d08Th5HyEmU"
 },
+"prime:movie:523773:free": {
+"access": "free",
+"backdropPath": "/lrxsLj0ZYSiSmrNRr9m4UQV8TxQ.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:523773:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Dawno temu jako dzieci byli nierozłączni. Teraz kiedy Nikki Angioli powróciła do domu po prestiżowym kucharskim stażu w Londynie przypadkowo wpada na Leo Campoli. Stara znajomość odżywa z nowym impetem, a młodzi wyraźnie mają się ku sobie. Problem w tym, że ich rodziny prowadzą konkurencyjne pizzerie i od zawsze kroczą wojenną ścieżką. Nikt nie jest w stanie zatrzymać pasma złośliwości, nieustannych zaczepek i wzajemnych podchodów w które wplątują całą Małą Italię. Tymczasem w cieniu prowadzonej z włoskim temperamentem wojenki kulinarnych klanów, rozkwita zakazany romans…",
+"overviewEn": "Former childhood pals Leo and Nikki are attracted to each other as adults—but will their feuding parents' rival pizzerias put a chill on their sizzling romance?",
+"popularity": 3.84,
+"ratings": {
+"imdb": 5.7,
+"imdbVotes": 20388,
+"tmdb": 6.6
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Mała Italia",
+"titleEn": "Little Italy",
+"tmdbId": 523773,
+"trailerKey": "I-DMrk3hqEE"
+},
 "prime:movie:5255:sub": {
 "access": "sub",
 "backdropPath": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
@@ -366514,6 +367714,82 @@
 "titleEn": "Requiem for a Dream",
 "tmdbId": 641,
 "trailerKey": "NEKjZSTo0Uk"
+},
+"prime:movie:643532:paid": {
+"access": "paid",
+"backdropPath": "/mE0sGZ4CyzibmBG7FYan5CIKuag.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:643532:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Były amerykański żołnierz William Tell wędruje po kasynach i gra w karty, uciekając przed przeszłością. Pewnego dnia spotyka młodego Cirka, który prosi go o pomoc w zemszczeniu się na wysokim rangą oficerze armii amerykańskiej. William widzi szansę na odkupienie win i bierze Cirka pod swoje skrzydła. Przy wsparciu tajemniczej finansistki La Lindy starają się wygrać mistrzostwa świata w pokerze w Las Vegas. Wyzwanie zaczyna jednak przerastać Williama.",
+"overviewEn": "William Tell just wants to play cards. His spartan existence on the casino trail is shattered when he is approached by Cirk, a vulnerable and angry young man seeking help to execute his plan for revenge on a military colonel. Tell sees a chance at redemption through his relationship with Cirk.",
+"popularity": 4.45,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 48056,
+"tmdb": 6.1
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Hazardzista",
+"titleEn": "The Card Counter",
+"tmdbId": 643532,
+"trailerKey": "7RvVT1cDiNc"
+},
+"prime:movie:643532:sub": {
+"access": "sub",
+"backdropPath": "/mE0sGZ4CyzibmBG7FYan5CIKuag.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:643532:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Były amerykański żołnierz William Tell wędruje po kasynach i gra w karty, uciekając przed przeszłością. Pewnego dnia spotyka młodego Cirka, który prosi go o pomoc w zemszczeniu się na wysokim rangą oficerze armii amerykańskiej. William widzi szansę na odkupienie win i bierze Cirka pod swoje skrzydła. Przy wsparciu tajemniczej finansistki La Lindy starają się wygrać mistrzostwa świata w pokerze w Las Vegas. Wyzwanie zaczyna jednak przerastać Williama.",
+"overviewEn": "William Tell just wants to play cards. His spartan existence on the casino trail is shattered when he is approached by Cirk, a vulnerable and angry young man seeking help to execute his plan for revenge on a military colonel. Tell sees a chance at redemption through his relationship with Cirk.",
+"popularity": 4.45,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 48056,
+"tmdb": 6.1
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Hazardzista",
+"titleEn": "The Card Counter",
+"tmdbId": 643532,
+"trailerKey": "7RvVT1cDiNc"
 },
 "prime:movie:645710:paid": {
 "access": "paid",
@@ -374809,7 +376085,7 @@
 "prime:movie:969681:paid": {
 "access": "paid",
 "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -374839,7 +376115,7 @@
 },
 "serviceKey": "prime",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Spider-Man: Całkiem nowy dzień",
 "titleEn": "Spider-Man: Brand New Day",
 "tmdbId": 969681,
@@ -377887,7 +379163,7 @@
 "origin": "schedule",
 "overview": "Patrick Huard invites 10 comedians to this unique experience that borders on torture. They will spend six hours together in an enclosed space where it is forbidden to laugh. The last one to laugh will win the contest, as well as $100,000 for the foundation of their choice.",
 "overviewEn": "Patrick Huard invites 10 comedians to this unique experience that borders on torture. They will spend six hours together in an enclosed space where it is forbidden to laugh. The last one to laugh will win the contest, as well as $100,000 for the foundation of their choice.",
-"popularity": 4.45,
+"popularity": 4.84,
 "ratings": {
 "imdb": 6.9,
 "imdbVotes": 204
@@ -378445,7 +379721,7 @@
 "origin": "schedule",
 "overview": "Po skandalu finansowym król Alfons XIV postanawia na kilka miesięcy zniknąć z pola widzenia opinii publicznej. W międzyczasie ktoś musi przejąć stery monarchii, a jedyną alternatywą jest jego córka Pilar. Księżniczka będzie teraz musiała udowodnić całemu krajowi, że nie jest nieodpowiedzialną, leniwą i bezużyteczną dziewczyną, za jaką ją uważają. Jednak może się okazać, że wcale się nie mylili.",
 "overviewEn": "Spain, 2024. After a scandal involving Alfonso XVI damages the monarchy's reputation, the king temporarily takes a backseat and his daughter and heir to the throne of Spain, the irresponsible Princess Pilar, takes over the monarchical institution to show that she is up to the task.",
-"popularity": 3.87,
+"popularity": 3.98,
 "ratings": {
 "imdb": 6.6,
 "imdbVotes": 1053,
@@ -378752,7 +380028,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24250,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -378789,7 +380065,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24250,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -378826,7 +380102,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24250,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -378863,7 +380139,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24250,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -378900,7 +380176,7 @@
 "ratings": {
 "imdb": 5.9,
 "imdbVotes": 24250,
-"tmdb": 7.2
+"tmdb": 7.3
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -384262,7 +385538,7 @@
 "origin": "schedule",
 "overview": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
 "overviewEn": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
-"popularity": 2.39,
+"popularity": 3.02,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -384296,7 +385572,7 @@
 "origin": "schedule",
 "overview": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
 "overviewEn": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
-"popularity": 2.39,
+"popularity": 3.02,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -384330,7 +385606,7 @@
 "origin": "schedule",
 "overview": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
 "overviewEn": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
-"popularity": 2.39,
+"popularity": 3.02,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -384364,7 +385640,7 @@
 "origin": "schedule",
 "overview": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
 "overviewEn": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
-"popularity": 2.39,
+"popularity": 3.02,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -384398,7 +385674,7 @@
 "origin": "schedule",
 "overview": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
 "overviewEn": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
-"popularity": 2.39,
+"popularity": 3.02,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -384432,7 +385708,7 @@
 "origin": "schedule",
 "overview": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
 "overviewEn": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
-"popularity": 2.39,
+"popularity": 3.02,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -384466,7 +385742,7 @@
 "origin": "schedule",
 "overview": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
 "overviewEn": "A bikepacking race – 5 teams, 650 km, no money, no mobile phone, just a sore backside.",
-"popularity": 2.39,
+"popularity": 3.02,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -384632,7 +385908,7 @@
 "serviceKey": "prime",
 "source": "tmdb",
 "status": "announced",
-"title": "Holey Moley (UK)",
+"title": "Holey Moley",
 "titleEn": null,
 "tmdbId": 345259,
 "trailerKey": null
@@ -384665,7 +385941,7 @@
 "serviceKey": "prime",
 "source": "tmdb",
 "status": "announced",
-"title": "Holey Moley (UK)",
+"title": "Holey Moley",
 "titleEn": null,
 "tmdbId": 345259,
 "trailerKey": null
@@ -384698,7 +385974,7 @@
 "serviceKey": "prime",
 "source": "tmdb",
 "status": "announced",
-"title": "Holey Moley (UK)",
+"title": "Holey Moley",
 "titleEn": null,
 "tmdbId": 345259,
 "trailerKey": null
@@ -384731,7 +386007,7 @@
 "serviceKey": "prime",
 "source": "tmdb",
 "status": "live",
-"title": "Holey Moley (UK)",
+"title": "Holey Moley",
 "titleEn": null,
 "tmdbId": 345259,
 "trailerKey": null
@@ -387441,7 +388717,7 @@
 "ratings": {
 "imdb": 8.1,
 "imdbVotes": 78625,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -388330,7 +389606,7 @@
 "access": "paid",
 "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
 "confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"date": "2026-12-26",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "rakuten:movie:1083381:paid",
@@ -391661,8 +392937,8 @@
 "rakuten:movie:1273221:paid": {
 "access": "paid",
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-"confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"confirmedAt": null,
+"date": "2027-01-11",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "rakuten:movie:1273221:paid",
@@ -391689,7 +392965,7 @@
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
-"status": "live",
+"status": "announced",
 "title": "Straszny film",
 "titleEn": "Scary Movie",
 "tmdbId": 1273221,
@@ -392583,7 +393859,7 @@
 "rakuten:movie:1306884:paid": {
 "access": "paid",
 "backdropPath": "/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -392612,7 +393888,7 @@
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Pojedynek",
 "titleEn": "Gorky Resort",
 "tmdbId": 1306884,
@@ -407063,7 +408339,7 @@
 "rakuten:movie:969681:paid": {
 "access": "paid",
 "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -407093,7 +408369,7 @@
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Spider-Man: Całkiem nowy dzień",
 "titleEn": "Spider-Man: Brand New Day",
 "tmdbId": 969681,
@@ -408805,8 +410081,8 @@
 "skyshowtime:movie:1273221:sub": {
 "access": "sub",
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-"confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"confirmedAt": null,
+"date": "2027-01-11",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "skyshowtime:movie:1273221:sub",
@@ -408833,7 +410109,7 @@
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
-"status": "live",
+"status": "announced",
 "title": "Straszny film",
 "titleEn": "Scary Movie",
 "tmdbId": 1273221,
@@ -416768,7 +418044,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1959,
-"tmdb": 8.2
+"tmdb": 8.3
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -416807,7 +418083,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1959,
-"tmdb": 8.2
+"tmdb": 8.3
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -416846,7 +418122,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1959,
-"tmdb": 8.2
+"tmdb": 8.3
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -416885,7 +418161,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1959,
-"tmdb": 8.2
+"tmdb": 8.3
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -416924,7 +418200,7 @@
 "ratings": {
 "imdb": 7.1,
 "imdbVotes": 1959,
-"tmdb": 8.2
+"tmdb": 8.3
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -419060,7 +420336,7 @@
 "ratings": {
 "imdb": 8.1,
 "imdbVotes": 78625,
-"tmdb": 8.0
+"tmdb": 7.9
 },
 "serviceKey": "skyshowtime",
 "source": "tmdb",
@@ -419093,7 +420369,7 @@
 "origin": "diff",
 "overview": "Harry i Lloyd wdarli się szturmem do kin dokładnie 20 lat temu. Podbili serca widzów niekonwencjonalnym podejściem do życia i inteligencją rozumianą inaczej. Teraz powracają, aby udowodnić, że czas wcale nie uczy pokory. Przyjaciele ponownie wyruszają w podróż. Tym razem ich celem jest odnalezienie nieślubnej córki Harry'ego, od której mogliby pozyskać dla niego nerkę do przeszczepu.",
 "overviewEn": "20 years since their first adventure, Lloyd and Harry go on a road trip to find Harry's newly discovered daughter, who was given up for adoption.",
-"popularity": 6.25,
+"popularity": 7.36,
 "ratings": {
 "imdb": 5.6,
 "imdbVotes": 156561,
@@ -419130,7 +420406,7 @@
 "origin": "diff",
 "overview": "Harry i Lloyd wdarli się szturmem do kin dokładnie 20 lat temu. Podbili serca widzów niekonwencjonalnym podejściem do życia i inteligencją rozumianą inaczej. Teraz powracają, aby udowodnić, że czas wcale nie uczy pokory. Przyjaciele ponownie wyruszają w podróż. Tym razem ich celem jest odnalezienie nieślubnej córki Harry'ego, od której mogliby pozyskać dla niego nerkę do przeszczepu.",
 "overviewEn": "20 years since their first adventure, Lloyd and Harry go on a road trip to find Harry's newly discovered daughter, who was given up for adoption.",
-"popularity": 6.25,
+"popularity": 7.36,
 "ratings": {
 "imdb": 5.6,
 "imdbVotes": 156561,
@@ -420820,7 +422096,7 @@
 "access": "paid",
 "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
 "confirmedAt": "2026-12-25T12:09:24Z",
-"date": "2026-12-25",
+"date": "2026-12-26",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "tvpvod:movie:1083381:paid",
@@ -425881,7 +427157,7 @@
 "tvpvod:movie:1306884:paid": {
 "access": "paid",
 "backdropPath": "/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-"confirmedAt": null,
+"confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -425910,7 +427186,7 @@
 },
 "serviceKey": "tvpvod",
 "source": "tmdb",
-"status": "announced",
+"status": "live",
 "title": "Pojedynek",
 "titleEn": "Gorky Resort",
 "tmdbId": 1306884,
@@ -439732,6 +441008,44 @@
 "tmdbId": 52366,
 "trailerKey": null
 },
+"tvpvod:movie:523773:free": {
+"access": "free",
+"backdropPath": "/lrxsLj0ZYSiSmrNRr9m4UQV8TxQ.jpg",
+"confirmedAt": "2026-12-29T00:10:43Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:523773:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Dawno temu jako dzieci byli nierozłączni. Teraz kiedy Nikki Angioli powróciła do domu po prestiżowym kucharskim stażu w Londynie przypadkowo wpada na Leo Campoli. Stara znajomość odżywa z nowym impetem, a młodzi wyraźnie mają się ku sobie. Problem w tym, że ich rodziny prowadzą konkurencyjne pizzerie i od zawsze kroczą wojenną ścieżką. Nikt nie jest w stanie zatrzymać pasma złośliwości, nieustannych zaczepek i wzajemnych podchodów w które wplątują całą Małą Italię. Tymczasem w cieniu prowadzonej z włoskim temperamentem wojenki kulinarnych klanów, rozkwita zakazany romans…",
+"overviewEn": "Former childhood pals Leo and Nikki are attracted to each other as adults—but will their feuding parents' rival pizzerias put a chill on their sizzling romance?",
+"popularity": 3.84,
+"ratings": {
+"imdb": 5.7,
+"imdbVotes": 20388,
+"tmdb": 6.6
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Mała Italia",
+"titleEn": "Little Italy",
+"tmdbId": 523773,
+"trailerKey": "I-DMrk3hqEE"
+},
 "tvpvod:movie:532293:paid": {
 "access": "paid",
 "backdropPath": "/u7DwcSpTxI1L2UpSF2Bv4HF6oxz.jpg",
@@ -448503,7 +449817,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448539,7 +449853,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448575,7 +449889,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448611,7 +449925,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448647,7 +449961,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448683,7 +449997,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448719,7 +450033,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448755,7 +450069,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448791,7 +450105,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
@@ -448827,7 +450141,7 @@
 "origin": "schedule",
 "overview": "To opowieść o trzypokoleniowej rodzinie, w której najstarsi z rodu to Lucjan oraz Barbara Mostowiakowie. Mają czworo dzieci: Małgosię, Marka, Martę oraz Marysię, która jest córką Barbary i nieżyjącego już Łagody. Mimo że starzy Mostowiakowie wiodą szczęśliwe życie, raczej pozbawione kłótni i nieszczęść, ich dzieciom układa się różnie. Głównym wątkiem jest oczywiście tytułowa miłość.",
 "overviewEn": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
-"popularity": 69.42,
+"popularity": 33.94,
 "ratings": {
 "imdb": 2.8,
 "imdbVotes": 609
