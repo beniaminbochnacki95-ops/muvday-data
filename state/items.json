@@ -250,6 +250,42 @@
 "tmdbId": 1041964,
 "trailerKey": "KCUY2ko1VkU"
 },
+"appletv:movie:1050164:paid": {
+"access": "paid",
+"backdropPath": "/xpwM9Y5KnVTqQuZHIOEXVjAuVzp.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1050164:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Mother Elif is known to be philanthropic and wise. She shares deep spiritual values such as love, peace, equality, sharing, tolerance, and compassion with all life she comes into contact with. This film shows her eventful life.",
+"overviewEn": "Mother Elif is known to be philanthropic and wise. She shares deep spiritual values such as love, peace, equality, sharing, tolerance, and compassion with all life she comes into contact with. This film shows her eventful life.",
+"popularity": 2.48,
+"ratings": {
+"imdb": 6.7,
+"imdbVotes": 183
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Elif Ana",
+"titleEn": "Mother Elif",
+"tmdbId": 1050164,
+"trailerKey": "wFGFPwZXjwU"
+},
 "appletv:movie:1050981:sub": {
 "access": "sub",
 "backdropPath": "/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
@@ -3532,6 +3568,45 @@
 "tmdbId": 1242011,
 "trailerKey": "9bqIwMH3En8"
 },
+"appletv:movie:1242265:paid": {
+"access": "paid",
+"backdropPath": "/edQ6H75xr7yrtgDY8YBAtDY2mhg.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1242265:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "W centrum Londynu, na placu budowy, zostaje znaleziony niewypał z czasów II wojny światowej. W trakcie ewakuacji ludności prowadzonej przez policję i wojsko w mieście narasta chaos.",
+"overviewEn": "An unexploded WWII bomb is discovered on a busy construction site in the centre of London. Chaos ensues as the military and police begin a mass evacuation against a ticking clock.",
+"popularity": 7.92,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 22292,
+"tmdb": 7.1
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Strefa zagrożenia",
+"titleEn": "Fuze",
+"tmdbId": 1242265,
+"trailerKey": "1aNywiElPSY"
+},
 "appletv:movie:1242297:free": {
 "access": "free",
 "backdropPath": null,
@@ -4169,6 +4244,43 @@
 "tmdbId": 1272,
 "trailerKey": "Ig1BU6PUt0A"
 },
+"appletv:movie:1273221:paid": {
+"access": "paid",
+"backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
+"confirmedAt": null,
+"date": "2027-01-11",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1273221:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Dwadzieścia sześć lat po tym, jak udało im się uciec przed podejrzanie znajomym zamaskowanym zabójcą, czwórka bohaterów znów znalazła się na celowniku mordercy – i żadna seria horrorów nie jest już bezpieczna.",
+"overviewEn": "Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.",
+"popularity": 21.95,
+"ratings": {
+"imdb": 4.7,
+"imdbVotes": 68624,
+"tmdb": 6.2
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "announced",
+"title": "Straszny film",
+"titleEn": "Scary Movie",
+"tmdbId": 1273221,
+"trailerKey": "cGgWAHXuTKc"
+},
 "appletv:movie:1273221:sub": {
 "access": "sub",
 "backdropPath": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
@@ -4396,6 +4508,43 @@
 "titleEn": "The Furious",
 "tmdbId": 1280738,
 "trailerKey": "Avky8dVaqAI"
+},
+"appletv:movie:1281331:paid": {
+"access": "paid",
+"backdropPath": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+"confirmedAt": null,
+"date": "2027-01-18",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1281331:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Frances Haugen, młoda inżynierka z Facebooka, nawiązuje współpracę z Jeffem Horwitzem, reporterem „Wall Street Journal”, i wyrusza w ryzykowną podróż, która ostatecznie prowadzi do ujawnienia najpilniej strzeżonych sekretów tego serwisu społecznościowego.",
+"overviewEn": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
+"popularity": 17.24,
+"ratings": {
+"imdb": 6.5,
+"imdbVotes": 21100,
+"tmdb": 6.7
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "announced",
+"title": "The Social Reckoning. W sieci konsekwencji",
+"titleEn": "The Social Reckoning",
+"tmdbId": 1281331,
+"trailerKey": "R8ANzYpaZaY"
 },
 "appletv:movie:1281331:sub": {
 "access": "sub",
@@ -5002,6 +5151,45 @@
 "tmdbId": 1314481,
 "trailerKey": "PMd1at7OwiE"
 },
+"appletv:movie:1315772:paid": {
+"access": "paid",
+"backdropPath": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+"confirmedAt": null,
+"date": "2027-01-01",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1315772:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+16,
+35
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Minionki ruszają w ekscytującą podróż dookoła świata. Chcą znaleźć najbardziej przerażające potwory i nakręcić własny film grozy. Mali pomocnicy Gru spotykają niezwykłe stworzenia i pakują się w serię nieprzewidywalnych przygód. To pełna humoru historia o kreatywności, chaosie i wielkich ambicjach małych rozrabiaków. Udowadniają, że dla wspólnego celu warto pokonać każdą przeszkodę.",
+"overviewEn": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+"popularity": 26.87,
+"ratings": {
+"imdb": 6.3,
+"imdbVotes": 40966,
+"tmdb": 7.5
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "announced",
+"title": "Minionki i straszydła",
+"titleEn": "Minions & Monsters",
+"tmdbId": 1315772,
+"trailerKey": "_ZLfd17lQwE"
+},
 "appletv:movie:1315772:sub": {
 "access": "sub",
 "backdropPath": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
@@ -5189,6 +5377,43 @@
 "tmdbId": 13183,
 "trailerKey": "89xoXmHgG00"
 },
+"appletv:movie:1319960:paid": {
+"access": "paid",
+"backdropPath": "/wFy6nNh236i8fTfMjwdrTDbGOYJ.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1319960:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99,
+10402
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Over the last 30 years, with a rare repertoire that encompasses pop, rock, and opera, Andrea Bocelli and his golden voice have touched the hearts of millions of listeners around the world. Using last year’s magisterial concert at the Baths of Caracalla as its anchor, Andrea Bocelli: Because I Believe is an intimate portrait of one of the world’s greatest living singers.",
+"overviewEn": "Over the last 30 years, with a rare repertoire that encompasses pop, rock, and opera, Andrea Bocelli and his golden voice have touched the hearts of millions of listeners around the world. Using last year’s magisterial concert at the Baths of Caracalla as its anchor, Andrea Bocelli: Because I Believe is an intimate portrait of one of the world’s greatest living singers.",
+"popularity": 0.57,
+"ratings": {
+"imdb": 7.6,
+"imdbVotes": 142
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Andrea Bocelli: Because I Believe",
+"titleEn": null,
+"tmdbId": 1319960,
+"trailerKey": "JoOTbH8VyQE"
+},
 "appletv:movie:1320422:paid": {
 "access": "paid",
 "backdropPath": "/s9fYOkIpnjhuv7SxgtmFqDeeRcX.jpg",
@@ -5375,6 +5600,44 @@
 "tmdbId": 1335544,
 "trailerKey": "jkdu5IsG4Ys"
 },
+"appletv:movie:1339713:paid": {
+"access": "paid",
+"backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+"confirmedAt": null,
+"date": "2027-01-01",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1339713:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie to, o co prosił, ale wkrótce odkrywa, że niektóre pragnienia mają mroczną, złowrogą cenę.",
+"overviewEn": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+"popularity": 80.91,
+"ratings": {
+"imdb": 7.8,
+"imdbVotes": 467765,
+"tmdb": 8.1
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "announced",
+"title": "Obsesja",
+"titleEn": "Obsession",
+"tmdbId": 1339713,
+"trailerKey": "gMC8kkwbIQQ"
+},
 "appletv:movie:1341137:paid": {
 "access": "paid",
 "backdropPath": "/iQodpfb5trczzmqxAgnsUYPw2rv.jpg",
@@ -5517,6 +5780,44 @@
 "titleEn": "A Charlie Brown Thanksgiving",
 "tmdbId": 13479,
 "trailerKey": "WSDLdq3FDtk"
+},
+"appletv:movie:1351033:free": {
+"access": "free",
+"backdropPath": "/rHREXXpFkqurU4z0CiakmW9g8U1.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1351033:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+80,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "As a terminally ill Liverpool gangster summons his estranged eldest daughter back to their hometown after a five-year absence, his youngest daughter, determined to inherit everything, plots to eliminate her.",
+"overviewEn": "As a terminally ill Liverpool gangster summons his estranged eldest daughter back to their hometown after a five-year absence, his youngest daughter, determined to inherit everything, plots to eliminate her.",
+"popularity": 1.65,
+"ratings": {
+"imdb": 4.3,
+"imdbVotes": 156
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Semolina Pilchard",
+"titleEn": null,
+"tmdbId": 1351033,
+"trailerKey": "t2gqk9NwUrs"
 },
 "appletv:movie:1356071:free": {
 "access": "free",
@@ -5950,8 +6251,8 @@
 "appletv:movie:1368337:paid": {
 "access": "paid",
 "backdropPath": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-"confirmedAt": "2026-11-19T14:24:06Z",
-"date": "2026-11-18",
+"confirmedAt": null,
+"date": "2026-12-30",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "appletv:movie:1368337:paid",
@@ -5980,7 +6281,7 @@
 },
 "serviceKey": "appletv",
 "source": "tmdb",
-"status": "live",
+"status": "announced",
 "title": "Odyseja",
 "titleEn": "The Odyssey",
 "tmdbId": 1368337,
@@ -7204,6 +7505,44 @@
 "tmdbId": 1443302,
 "trailerKey": "MSWqNCPg7xk"
 },
+"appletv:movie:1450527:paid": {
+"access": "paid",
+"backdropPath": "/jAOpZDgy4eMY6o6oGdUiXk4SqvE.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1450527:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+27,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Pracownica Free Eden, Apple (Lili Reinhart), po godzinach pracy prowadzi w piwnicy sklepu w centrum handlowym potajemnie kult czarownic i kobiet – razem z innymi przedstawicielkami płci pięknej, Cherry i Fig. Jednak gdy nowo zatrudniona Pumpkin kwestionuje ich performatywną siostrzaną więź, kobiety zmuszone są zmierzyć się z własnymi truciznami lub ulec krwawemu losowi.",
+"overviewEn": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends.",
+"popularity": 13.04,
+"ratings": {
+"imdb": 5.2,
+"imdbVotes": 8836,
+"tmdb": 5.8
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Forbidden Fruits",
+"titleEn": null,
+"tmdbId": 1450527,
+"trailerKey": "0nyUCq9k7_0"
+},
 "appletv:movie:1450527:sub": {
 "access": "sub",
 "backdropPath": "/jAOpZDgy4eMY6o6oGdUiXk4SqvE.jpg",
@@ -7600,6 +7939,45 @@
 "titleEn": "The President's Cake",
 "tmdbId": 1464883,
 "trailerKey": "8i3idbVnC6I"
+},
+"appletv:movie:1465063:paid": {
+"access": "paid",
+"backdropPath": "/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
+"confirmedAt": null,
+"date": "2027-01-01",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1465063:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+16,
+14,
+12
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Podczas świętowania ostatniej wspólnej nocy, Jo i Raissa natrafiają na tajemniczy portal, który przenosi je na fantastyczną wyspę Nakali, pełną magicznych i mitycznych stworzeń, o których słuchały w opowieściach swoich filipińskich rodzin. Niektóre z tych postaci staną się przyjaciółmi, inne wrogami. Jo i Raissa muszą stawić czoła najgroźniejszemu stworzeniu na wyspie. Kiedy odkryją, że wspomnienia całej ich przyjaźni są ceną za powrót do domu, Jo i Raissa będą ścigać się, by znaleźć sposób na opuszczenie wyspy, zanim zapomną o sobie na zawsze.",
+"overviewEn": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+"popularity": 24.89,
+"ratings": {
+"imdb": 7.3,
+"imdbVotes": 15045,
+"tmdb": 8.0
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "announced",
+"title": "Zapomniana Wyspa",
+"titleEn": "Forgotten Island",
+"tmdbId": 1465063,
+"trailerKey": "PhgY8cOJiQA"
 },
 "appletv:movie:1465561:paid": {
 "access": "paid",
@@ -8151,6 +8529,44 @@
 "titleEn": null,
 "tmdbId": 1512535,
 "trailerKey": null
+},
+"appletv:movie:1515899:paid": {
+"access": "paid",
+"backdropPath": "/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg",
+"confirmedAt": null,
+"date": "2026-12-31",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1515899:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10402,
+99
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Towarzyszący koncertowi film 3D, dokumentujący występy w Manchesterze, wyreżyserowany wspólnie przez Eilish i Jamesa Camerona.",
+"overviewEn": "Captured during Billie Eilish's sold-out world tour, a concert experience from one of the most celebrated and successful artists of her generation, presented in immersive 3D.",
+"popularity": 3.38,
+"ratings": {
+"imdb": 7.4,
+"imdbVotes": 4105,
+"tmdb": 8.4
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "announced",
+"title": "Billie Eilish - Hit Me Hard and Soft: The Tour (w technologii 3D)",
+"titleEn": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+"tmdbId": 1515899,
+"trailerKey": "9ElURjcuWLQ"
 },
 "appletv:movie:1515899:sub": {
 "access": "sub",
@@ -8793,6 +9209,82 @@
 "titleEn": null,
 "tmdbId": 1559637,
 "trailerKey": "t2V6G6aqw0A"
+},
+"appletv:movie:1562642:paid": {
+"access": "paid",
+"backdropPath": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-26",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1562642:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Henry „Fitz” Fitzgerald przez lata żył w ukryciu, z dala od cywilizacji, skrywając przeszłość, o której wie niewielu. Kiedy jednak potężna zagraniczna korporacja wkracza do jego rodzinnego miasta, by przejąć ziemię sąsiadów dla ogromnego zysku, Fitz musi ujawnić swoją prawdziwą tożsamość: jest byłym żołnierzem sił specjalnych i konstruktorem zaawansowanej broni. Wyposażony w eksperymentalne technologie, zabójcze umiejętności bojowe oraz niezachwiany kodeks sprawiedliwości, Fitz wypowiada jednoosobową wojnę przeciwnikowi, który zupełnie nie spodziewał się takiego przeciwnika.",
+"overviewEn": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+"popularity": 192.75,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 5504,
+"tmdb": 7.6
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Żołnierz widmo",
+"titleEn": "Ghost Soldier",
+"tmdbId": 1562642,
+"trailerKey": "UKaWzMf9Ybc"
+},
+"appletv:movie:1562642:sub": {
+"access": "sub",
+"backdropPath": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1562642:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Henry „Fitz” Fitzgerald przez lata żył w ukryciu, z dala od cywilizacji, skrywając przeszłość, o której wie niewielu. Kiedy jednak potężna zagraniczna korporacja wkracza do jego rodzinnego miasta, by przejąć ziemię sąsiadów dla ogromnego zysku, Fitz musi ujawnić swoją prawdziwą tożsamość: jest byłym żołnierzem sił specjalnych i konstruktorem zaawansowanej broni. Wyposażony w eksperymentalne technologie, zabójcze umiejętności bojowe oraz niezachwiany kodeks sprawiedliwości, Fitz wypowiada jednoosobową wojnę przeciwnikowi, który zupełnie nie spodziewał się takiego przeciwnika.",
+"overviewEn": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+"popularity": 192.75,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 5504,
+"tmdb": 7.6
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Żołnierz widmo",
+"titleEn": "Ghost Soldier",
+"tmdbId": 1562642,
+"trailerKey": "UKaWzMf9Ybc"
 },
 "appletv:movie:1563699:paid": {
 "access": "paid",
@@ -14058,6 +14550,68 @@
 "tmdbId": 1853999,
 "trailerKey": null
 },
+"appletv:movie:1856480:paid": {
+"access": "paid",
+"backdropPath": "/gBRsrrMNxXqhVRRjgJeMP8jREH3.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1856480:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.27,
+"ratings": null,
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "My Pastor 2",
+"titleEn": null,
+"tmdbId": 1856480,
+"trailerKey": null
+},
+"appletv:movie:1856480:sub": {
+"access": "sub",
+"backdropPath": "/gBRsrrMNxXqhVRRjgJeMP8jREH3.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:1856480:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": null,
+"overviewEn": null,
+"popularity": 0.27,
+"ratings": null,
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "My Pastor 2",
+"titleEn": null,
+"tmdbId": 1856480,
+"trailerKey": null
+},
 "appletv:movie:1857518:free": {
 "access": "free",
 "backdropPath": "/ilgqQF9WNsbRqPsrl0r7xweRnV7.jpg",
@@ -15958,6 +16512,44 @@
 "tmdbId": 279641,
 "trailerKey": "dxAcIWDi8ps"
 },
+"appletv:movie:280140:paid": {
+"access": "paid",
+"backdropPath": "/41ccLW8OknoVNV1NIpZtRGIy1Ak.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:280140:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10749,
+35,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "A small-time hooligan hired to kill a girl and an aspiring movie actor find themselves in the wrong place due to a mix-up. Now, the gangster who ordered the hit is after all the three of them.",
+"overviewEn": "A small-time hooligan hired to kill a girl and an aspiring movie actor find themselves in the wrong place due to a mix-up. Now, the gangster who ordered the hit is after all the three of them.",
+"popularity": 0.84,
+"ratings": {
+"imdb": 5.5,
+"imdbVotes": 328
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "யட்சன்",
+"titleEn": "Yatchan",
+"tmdbId": 280140,
+"trailerKey": null
+},
 "appletv:movie:281462:paid": {
 "access": "paid",
 "backdropPath": null,
@@ -16516,6 +17108,45 @@
 "titleEn": "The Forest",
 "tmdbId": 329440,
 "trailerKey": "99_ZXddTnR8"
+},
+"appletv:movie:330636:paid": {
+"access": "paid",
+"backdropPath": "/kQYMG1FEZjXYsd6GrzLBcPh7TMS.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:330636:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "A man falls in love with a woman because of her outlook on life. They are in a relationship for five years until a sudden turn of events causes a problem in their relationship.",
+"overviewEn": "A man falls in love with a woman because of her outlook on life. They are in a relationship for five years until a sudden turn of events causes a problem in their relationship.",
+"popularity": 1.3,
+"ratings": {
+"imdb": 4.7,
+"imdbVotes": 3436,
+"tmdb": 5.3
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "कट्टी बट्टी",
+"titleEn": "Katti Batti",
+"tmdbId": 330636,
+"trailerKey": "a23GO0NXOtg"
 },
 "appletv:movie:333371:sub": {
 "access": "sub",
@@ -20202,6 +20833,45 @@
 "tmdbId": 551808,
 "trailerKey": "gF4yRYbo1WE"
 },
+"appletv:movie:5559:sub": {
+"access": "sub",
+"backdropPath": "/uRZhr7zzaxeidLq2eYL59ulh4vn.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:5559:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+16,
+12
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pszczoła Barry po ukończeniu szkoły nie może się zdecydować na rodzaj pracy, którą będzie wykonywał. Pewnego dnia zaprzyjaźnia się z kwiaciarką Vanessą i poznaje dzięki niej świat ludzi, gdzie miód jest zabierany pszczołom.",
+"overviewEn": "When a college graduate bee finds life as a hive worker unfulfilling, he finds his calling in bringing humans to justice for their theft of honey.",
+"popularity": 12.85,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 203170,
+"tmdb": 6.1
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Film o pszczołach",
+"titleEn": "Bee Movie",
+"tmdbId": 5559,
+"trailerKey": "z3PtI-ljZAU"
+},
 "appletv:movie:556678:sub": {
 "access": "sub",
 "backdropPath": "/42gqGeyXh4caHP19Tqf8DMRgc7r.jpg",
@@ -23191,6 +23861,45 @@
 "tmdbId": 8195,
 "trailerKey": "FHrhOuz_QEk"
 },
+"appletv:movie:823464:sub": {
+"access": "sub",
+"backdropPath": "/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:823464:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+12,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Nowa odsłona stawia potężnego Konga i przerażającą Godzillę w obliczu kolosalnego, śmiertelnego zagrożenia ukrytego w naszym świecie, które zagraża istnieniu ich i naszego gatunku.",
+"overviewEn": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within our world, challenging their very existence – and our own.",
+"popularity": 17.92,
+"ratings": {
+"imdb": 6.0,
+"imdbVotes": 142402,
+"tmdb": 7.0
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Godzilla i Kong: Nowe imperium",
+"titleEn": "Godzilla x Kong: The New Empire",
+"tmdbId": 823464,
+"trailerKey": "PW1yFC55JEA"
+},
 "appletv:movie:82525:sub": {
 "access": "sub",
 "backdropPath": "/39FIOhhLT8mxvFRD6MaFzXCVgHr.jpg",
@@ -23776,7 +24485,45 @@
 "origin": "schedule",
 "overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
 "overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-"popularity": 13.85,
+"popularity": 15.05,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 7186,
+"tmdb": 6.4
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Klara i Słońce",
+"titleEn": "Klara and the Sun",
+"tmdbId": 858035,
+"trailerKey": "wixzainceAE"
+},
+"appletv:movie:858035:sub": {
+"access": "sub",
+"backdropPath": "/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:858035:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
+"overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+"popularity": 15.05,
 "ratings": {
 "imdb": 6.2,
 "imdbVotes": 7186,
@@ -24641,6 +25388,45 @@
 "tmdbId": 9304,
 "trailerKey": "SH2XDPI5664"
 },
+"appletv:movie:931285:paid": {
+"access": "paid",
+"backdropPath": "/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-28",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:931285:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+14,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Ulubieni przez fanów mistrzowie — do których dołączył teraz sam Johnny Cage — stają naprzeciw siebie w ostatecznej, bezkompromisowej i krwawej bitwie, której celem jest pokonanie mrocznych rządów Shao Kahna, zagrażających istnieniu Ziemi i jej obrońców.",
+"overviewEn": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders.",
+"popularity": 17.07,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 101364,
+"tmdb": 7.6
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Mortal Kombat II",
+"titleEn": null,
+"tmdbId": 931285,
+"trailerKey": "qGyIEis2T2o"
+},
 "appletv:movie:9331:sub": {
 "access": "sub",
 "backdropPath": "/hEMxuwywh3FmWjhkIrfo57k3M2n.jpg",
@@ -25178,7 +25964,7 @@
 },
 "appletv:movie:969681:free": {
 "access": "free",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-11-04T21:17:31Z",
 "date": "2026-11-04",
 "dateConfirmed": true,
@@ -25199,6 +25985,45 @@
 "withAds": false
 },
 "origin": "diff",
+"overview": "Walcząc z przestępczością w Nowym Jorku, który nie zna już jego imienia, w pełni poświęcił się ochronie miasta. Gdy rosnące wymagania zaczynają go przytłaczać, presja wywołuje zaskakującą fizyczną przemianę, która zagraża jego istnieniu, podczas gdy nowy, niepokojący schemat zbrodni prowadzi do pojawienia się jednego z najpotężniejszych przeciwników, z jakimi kiedykolwiek się zmierzył.",
+"overviewEn": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+"popularity": 245.41,
+"ratings": {
+"imdb": 7.8,
+"imdbVotes": 446651,
+"tmdb": 8.4
+},
+"serviceKey": "appletv",
+"source": "tmdb",
+"status": "live",
+"title": "Spider-Man: Całkiem nowy dzień",
+"titleEn": "Spider-Man: Brand New Day",
+"tmdbId": 969681,
+"trailerKey": "P3uI5sLosKU"
+},
+"appletv:movie:969681:paid": {
+"access": "paid",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "appletv:movie:969681:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+28,
+12
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
 "overview": "Walcząc z przestępczością w Nowym Jorku, który nie zna już jego imienia, w pełni poświęcił się ochronie miasta. Gdy rosnące wymagania zaczynają go przytłaczać, presja wywołuje zaskakującą fizyczną przemianę, która zagraża jego istnieniu, podczas gdy nowy, niepokojący schemat zbrodni prowadzi do pojawienia się jednego z najpotężniejszych przeciwników, z jakimi kiedykolwiek się zmierzył.",
 "overviewEn": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
 "popularity": 245.41,
@@ -47367,8 +48192,7 @@
 "episodeFrom": null,
 "episodeTo": null,
 "genres": [
-18,
-53
+18
 ],
 "kind": "movie",
 "season": null,
@@ -56767,6 +57591,45 @@
 "tmdbId": 1434113,
 "trailerKey": "FrD67-UEluo"
 },
+"canalplus:movie:1437511:paid": {
+"access": "paid",
+"backdropPath": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-27",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:1437511:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Grupa rabusiów, doskonale odnajdujących się w świecie mediów społecznościowych, transmituje swoje brawurowe napady, nie zdając sobie sprawy, że rosnąca internetowa sława stawia ich na celowniku doświadczonego agenta FBI oraz błyskotliwej znawczyni oprogramowania. Choć ten nieoczywisty duet coraz bardziej zacieśnia wokół nich pętlę, członkowie gangu posuwają się dalej, ryzykując wszystko w imię swoich przekonań - i przygotowując najbardziej śmiały skok w swojej historii.",
+"overviewEn": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+"popularity": 23.33,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 15395,
+"tmdb": 6.7
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Jak obrabować bank",
+"titleEn": "How to Rob a Bank",
+"tmdbId": 1437511,
+"trailerKey": "MVvWKh336m4"
+},
 "canalplus:movie:1437696:paid": {
 "access": "paid",
 "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
@@ -61921,7 +62784,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -61959,7 +62822,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "canalplus",
 "source": "tmdb",
@@ -101375,7 +102238,46 @@
 "origin": "diff",
 "overview": "Pszczoła Barry po ukończeniu szkoły nie może się zdecydować na rodzaj pracy, którą będzie wykonywał. Pewnego dnia zaprzyjaźnia się z kwiaciarką Vanessą i poznaje dzięki niej świat ludzi, gdzie miód jest zabierany pszczołom.",
 "overviewEn": "When a college graduate bee finds life as a hive worker unfulfilling, he finds his calling in bringing humans to justice for their theft of honey.",
-"popularity": 9.38,
+"popularity": 12.85,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 203170,
+"tmdb": 6.1
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "Film o pszczołach",
+"titleEn": "Bee Movie",
+"tmdbId": 5559,
+"trailerKey": "z3PtI-ljZAU"
+},
+"canalplus:movie:5559:sub": {
+"access": "sub",
+"backdropPath": "/uRZhr7zzaxeidLq2eYL59ulh4vn.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:5559:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+16,
+12
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pszczoła Barry po ukończeniu szkoły nie może się zdecydować na rodzaj pracy, którą będzie wykonywał. Pewnego dnia zaprzyjaźnia się z kwiaciarką Vanessą i poznaje dzięki niej świat ludzi, gdzie miód jest zabierany pszczołom.",
+"overviewEn": "When a college graduate bee finds life as a hive worker unfulfilling, he finds his calling in bringing humans to justice for their theft of honey.",
+"popularity": 12.85,
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 203170,
@@ -109517,6 +110419,82 @@
 "titleEn": "Project Hail Mary",
 "tmdbId": 687163,
 "trailerKey": "NKYea63tQmI"
+},
+"canalplus:movie:68793:paid": {
+"access": "paid",
+"backdropPath": "/bhs2aTJVzXujoA20LJXnnCouRzR.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:68793:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Wielowątkowa historia uwikłanych w niespodziewany splot wydarzeń uczestników zjazdu lekarzy, który odbywa się w ekskluzywnym hotelu nad morzem. Lawina wydarzeń wciąga po kolei wszystkich bohaterów, a swoista „parada oszustów” wydaje się nie mieć końca. Pod koniec filmu nie ma w hotelu osoby która by nie udawała – lub nie była brana za kogoś innego.",
+"overviewEn": "Handsome, wealthy neurosurgeon Philip Morawski decides to spend the weekend with a sinful young nurse, Dominica. Unfortunately, these romantic plans could upset his doctor wife, who is also staying at the same hotel on business. But for a man who works daily with a scalpel in his hand, there are no insurmountable obstacles.",
+"popularity": 0.38,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 750,
+"tmdb": 4.2
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "To nie tak jak myślisz kotku",
+"titleEn": "Grand Hotel",
+"tmdbId": 68793,
+"trailerKey": null
+},
+"canalplus:movie:68793:sub": {
+"access": "sub",
+"backdropPath": "/bhs2aTJVzXujoA20LJXnnCouRzR.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "canalplus:movie:68793:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Wielowątkowa historia uwikłanych w niespodziewany splot wydarzeń uczestników zjazdu lekarzy, który odbywa się w ekskluzywnym hotelu nad morzem. Lawina wydarzeń wciąga po kolei wszystkich bohaterów, a swoista „parada oszustów” wydaje się nie mieć końca. Pod koniec filmu nie ma w hotelu osoby która by nie udawała – lub nie była brana za kogoś innego.",
+"overviewEn": "Handsome, wealthy neurosurgeon Philip Morawski decides to spend the weekend with a sinful young nurse, Dominica. Unfortunately, these romantic plans could upset his doctor wife, who is also staying at the same hotel on business. But for a man who works daily with a scalpel in his hand, there are no insurmountable obstacles.",
+"popularity": 0.38,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 750,
+"tmdb": 4.2
+},
+"serviceKey": "canalplus",
+"source": "tmdb",
+"status": "live",
+"title": "To nie tak jak myślisz kotku",
+"titleEn": "Grand Hotel",
+"tmdbId": 68793,
+"trailerKey": null
 },
 "canalplus:movie:68797:paid": {
 "access": "paid",
@@ -125192,7 +126170,7 @@
 },
 "canalplus:movie:969681:free": {
 "access": "free",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-11-06T20:52:16Z",
 "date": "2026-11-06",
 "dateConfirmed": true,
@@ -125231,7 +126209,7 @@
 },
 "canalplus:movie:969681:paid": {
 "access": "paid",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
@@ -125270,7 +126248,7 @@
 },
 "canalplus:movie:969681:sub": {
 "access": "sub",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-11-06T20:52:16Z",
 "date": "2026-11-06",
 "dateConfirmed": true,
@@ -136140,43 +137118,6 @@
 "titleEn": "The Christmas Charade",
 "tmdbId": 1359867,
 "trailerKey": null
-},
-"cda:movie:1363387:sub": {
-"access": "sub",
-"backdropPath": "/7NUx7bQAD4lo9yMDbprvIblhWo2.jpg",
-"confirmedAt": null,
-"date": "2027-01-13",
-"dateConfirmed": true,
-"deepLinkId": null,
-"id": "cda:movie:1363387:sub",
-"mediaType": "movie",
-"meta": {
-"allEpisodes": false,
-"episodeFrom": null,
-"episodeTo": null,
-"genres": [
-27
-],
-"kind": "movie",
-"season": null,
-"withAds": false
-},
-"origin": "schedule",
-"overview": "Po tym, jak zakochana studentka medycyny Hana uległa mało znanej modzie odchudzającej polegającej na jedzeniu ludzkich prochów, zaczyna ją nawiedzać duch osoby, którą zjada.",
-"overviewEn": "After succumbing to an obscure weight-loss craze involving the eating of human ashes, lovelorn medical student Hana finds herself haunted by the ghost of the person she's eating.",
-"popularity": 3.83,
-"ratings": {
-"imdb": 6.0,
-"imdbVotes": 6954,
-"tmdb": 7.0
-},
-"serviceKey": "cda",
-"source": "tmdb",
-"status": "announced",
-"title": "Sacharyna",
-"titleEn": "Saccharine",
-"tmdbId": 1363387,
-"trailerKey": "uIY13LD3RUY"
 },
 "cda:movie:1365598:sub": {
 "access": "sub",
@@ -152021,6 +152962,82 @@
 "tmdbId": 550244,
 "trailerKey": "2gdwzKmc-JQ"
 },
+"cda:movie:551289:paid": {
+"access": "paid",
+"backdropPath": "/9ReNqPE07w17DCqvGA5Is7TRZst.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:551289:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+18,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Martina starts a relationship with Filip, a young man who spends most of his time playing video games. After Martina convinces Filip to steal her father's money to go to the Party Beach, everything turns into a bloody nightmare.",
+"overviewEn": "Martina starts a relationship with Filip, a young man who spends most of his time playing video games. After Martina convinces Filip to steal her father's money to go to the Party Beach, everything turns into a bloody nightmare.",
+"popularity": 0.8,
+"ratings": {
+"imdb": 5.7,
+"imdbVotes": 889
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "F20",
+"titleEn": "Deadly Crush",
+"tmdbId": 551289,
+"trailerKey": null
+},
+"cda:movie:551289:sub": {
+"access": "sub",
+"backdropPath": "/9ReNqPE07w17DCqvGA5Is7TRZst.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:movie:551289:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+18,
+28
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Martina starts a relationship with Filip, a young man who spends most of his time playing video games. After Martina convinces Filip to steal her father's money to go to the Party Beach, everything turns into a bloody nightmare.",
+"overviewEn": "Martina starts a relationship with Filip, a young man who spends most of his time playing video games. After Martina convinces Filip to steal her father's money to go to the Party Beach, everything turns into a bloody nightmare.",
+"popularity": 0.8,
+"ratings": {
+"imdb": 5.7,
+"imdbVotes": 889
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "F20",
+"titleEn": "Deadly Crush",
+"tmdbId": 551289,
+"trailerKey": null
+},
 "cda:movie:5528:free": {
 "access": "free",
 "backdropPath": "/eWYrrdCKd4bjOKB9DB0HtRUhI1o.jpg",
@@ -161708,6 +162725,42 @@
 "tmdbId": 232018,
 "trailerKey": "6HZ_mInIfk4"
 },
+"cda:tv:237077:s3e10:sub": {
+"access": "sub",
+"backdropPath": "/kmc2ubUpMu663nSPw2Kf59Wbue9.jpg",
+"confirmedAt": null,
+"date": "2027-01-12",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:tv:237077:s3e10:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 10,
+"episodeTo": 10,
+"genres": [
+99
+],
+"kind": "doc_series",
+"season": 3,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
+"overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
+"popularity": 2.19,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 385
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "announced",
+"title": "Niewyobrażalne",
+"titleEn": "Uncanny",
+"tmdbId": 237077,
+"trailerKey": "jUCQVHaPQM4"
+},
 "cda:tv:237077:s3e2:sub": {
 "access": "sub",
 "backdropPath": "/kmc2ubUpMu663nSPw2Kf59Wbue9.jpg",
@@ -161731,7 +162784,7 @@
 "origin": "schedule",
 "overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
 "overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
-"popularity": 2.03,
+"popularity": 2.19,
 "ratings": {
 "imdb": 7.7,
 "imdbVotes": 385
@@ -161767,7 +162820,7 @@
 "origin": "schedule",
 "overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
 "overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
-"popularity": 2.03,
+"popularity": 2.19,
 "ratings": {
 "imdb": 7.7,
 "imdbVotes": 385
@@ -161803,7 +162856,7 @@
 "origin": "schedule",
 "overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
 "overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
-"popularity": 2.03,
+"popularity": 2.19,
 "ratings": {
 "imdb": 7.7,
 "imdbVotes": 385
@@ -161839,7 +162892,7 @@
 "origin": "schedule",
 "overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
 "overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
-"popularity": 2.03,
+"popularity": 2.19,
 "ratings": {
 "imdb": 7.7,
 "imdbVotes": 385
@@ -161875,7 +162928,7 @@
 "origin": "schedule",
 "overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
 "overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
-"popularity": 2.03,
+"popularity": 2.19,
 "ratings": {
 "imdb": 7.7,
 "imdbVotes": 385
@@ -161911,7 +162964,7 @@
 "origin": "schedule",
 "overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
 "overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
-"popularity": 2.03,
+"popularity": 2.19,
 "ratings": {
 "imdb": 7.7,
 "imdbVotes": 385
@@ -161919,6 +162972,78 @@
 "serviceKey": "cda",
 "source": "tmdb",
 "status": "live",
+"title": "Niewyobrażalne",
+"titleEn": "Uncanny",
+"tmdbId": 237077,
+"trailerKey": "jUCQVHaPQM4"
+},
+"cda:tv:237077:s3e8:sub": {
+"access": "sub",
+"backdropPath": "/kmc2ubUpMu663nSPw2Kf59Wbue9.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:tv:237077:s3e8:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 8,
+"episodeTo": 8,
+"genres": [
+99
+],
+"kind": "doc_series",
+"season": 3,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
+"overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
+"popularity": 2.19,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 385
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "live",
+"title": "Niewyobrażalne",
+"titleEn": "Uncanny",
+"tmdbId": 237077,
+"trailerKey": "jUCQVHaPQM4"
+},
+"cda:tv:237077:s3e9:sub": {
+"access": "sub",
+"backdropPath": "/kmc2ubUpMu663nSPw2Kf59Wbue9.jpg",
+"confirmedAt": null,
+"date": "2027-01-05",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "cda:tv:237077:s3e9:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 9,
+"episodeTo": 9,
+"genres": [
+99
+],
+"kind": "doc_series",
+"season": 3,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
+"overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
+"popularity": 2.19,
+"ratings": {
+"imdb": 7.7,
+"imdbVotes": 385
+},
+"serviceKey": "cda",
+"source": "tmdb",
+"status": "announced",
 "title": "Niewyobrażalne",
 "titleEn": "Uncanny",
 "tmdbId": 237077,
@@ -161947,7 +163072,7 @@
 "origin": "diff",
 "overview": "Ian jest przekonany, że jego dom był nawiedzany przez tajemniczą istotę, która ruszała szufladami, uruchamiała dzwonki, a nawet spuszczała wodę w toalecie. Czy te niezwykłe wydarzenia mają naukowe wyjaśnienie?",
 "overviewEn": "Are ghosts real? Are you team believer or team sceptic? Bringing his hit podcast to the screen, Danny Robins investigates real-life stories of seemingly paranormal encounters.",
-"popularity": 2.03,
+"popularity": 2.19,
 "ratings": {
 "imdb": 7.7,
 "imdbVotes": 385
@@ -193367,6 +194492,72 @@
 "tmdbId": 238820,
 "trailerKey": null
 },
+"hbomax:tv:239183:s4e1:sub": {
+"access": "sub",
+"backdropPath": "/56DfnFdgVr3v4x2iKwMg476lppJ.jpg",
+"confirmedAt": null,
+"date": "2027-01-11",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:239183:s4e1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 1,
+"episodeTo": 1,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 4,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Właściciele pensjonatów, zajazdów, hoteli czy kempingów będą się wzajemnie odwiedzać. Spędzą dobę u każdego konkurenta i zapłacą za pobyt tyle, ile uznają za stosowne.",
+"overviewEn": null,
+"popularity": 0.23,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "Bitwa o gości",
+"titleEn": null,
+"tmdbId": 239183,
+"trailerKey": null
+},
+"hbomax:tv:239183:s4e2:sub": {
+"access": "sub",
+"backdropPath": "/56DfnFdgVr3v4x2iKwMg476lppJ.jpg",
+"confirmedAt": null,
+"date": "2027-01-18",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "hbomax:tv:239183:s4e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 4,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Właściciele pensjonatów, zajazdów, hoteli czy kempingów będą się wzajemnie odwiedzać. Spędzą dobę u każdego konkurenta i zapłacą za pobyt tyle, ile uznają za stosowne.",
+"overviewEn": null,
+"popularity": 0.23,
+"ratings": null,
+"serviceKey": "hbomax",
+"source": "tmdb",
+"status": "announced",
+"title": "Bitwa o gości",
+"titleEn": null,
+"tmdbId": 239183,
+"trailerKey": null
+},
 "hbomax:tv:239710:s8e12:sub": {
 "access": "sub",
 "backdropPath": "/1qSAQdb6tsQAr5YXXJzlQWnb2aQ.jpg",
@@ -204531,7 +205722,7 @@
 "netflix:movie:1601174:sub": {
 "access": "sub",
 "backdropPath": "/euRoLf48wYgzR33GLKuZxfCnW4i.jpg",
-"confirmedAt": "2026-12-29T13:28:52Z",
+"confirmedAt": "2026-12-29T21:49:13Z",
 "date": "2026-12-27",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -207098,7 +208289,7 @@
 "serviceKey": "netflix",
 "source": "tmdb",
 "status": "live",
-"title": "The Trust",
+"title": "The King's Trust",
 "titleEn": null,
 "tmdbId": 1843733,
 "trailerKey": "xVjpzd-fsJU"
@@ -235959,6 +237150,39 @@
 "tmdbId": 343798,
 "trailerKey": "7eqt8zY3D0Y"
 },
+"netflix:tv:343916:s1e1:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": null,
+"date": "2027-01-08",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "netflix:tv:343916:s1e1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 1,
+"episodeTo": 1,
+"genres": [
+16
+],
+"kind": "series",
+"season": 1,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Hosted by the boy band Naniwa Danshi and the comedy duo Rainbow, research lots of Pokemon while watching the anime!",
+"overviewEn": "Hosted by the boy band Naniwa Danshi and the comedy duo Rainbow, research lots of Pokemon while watching the anime!",
+"popularity": 2.06,
+"ratings": null,
+"serviceKey": "netflix",
+"source": "tmdb",
+"status": "announced",
+"title": "ポケットモンスター リサーチ！ピカピカ",
+"titleEn": "Pocket Monster: Research! Pika Pika!",
+"tmdbId": 343916,
+"trailerKey": null
+},
 "netflix:tv:343916:sub": {
 "access": "sub",
 "backdropPath": null,
@@ -236554,19 +237778,19 @@
 "tmdbId": 344150,
 "trailerKey": null
 },
-"netflix:tv:344317:s1e1:sub": {
+"netflix:tv:344317:s1:sub": {
 "access": "sub",
 "backdropPath": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg",
 "confirmedAt": null,
 "date": "2026-12-29",
 "dateConfirmed": false,
 "deepLinkId": null,
-"id": "netflix:tv:344317:s1e1:sub",
+"id": "netflix:tv:344317:s1:sub",
 "mediaType": "tv",
 "meta": {
-"allEpisodes": false,
-"episodeFrom": 1,
-"episodeTo": 1,
+"allEpisodes": true,
+"episodeFrom": null,
+"episodeTo": null,
 "genres": [
 99,
 80
@@ -246430,8 +247654,7 @@
 "episodeFrom": null,
 "episodeTo": null,
 "genres": [
-18,
-53
+18
 ],
 "kind": "movie",
 "season": null,
@@ -250296,6 +251519,45 @@
 "tmdbId": 1436969,
 "trailerKey": null
 },
+"player:movie:1437511:paid": {
+"access": "paid",
+"backdropPath": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-27",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:1437511:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Grupa rabusiów, doskonale odnajdujących się w świecie mediów społecznościowych, transmituje swoje brawurowe napady, nie zdając sobie sprawy, że rosnąca internetowa sława stawia ich na celowniku doświadczonego agenta FBI oraz błyskotliwej znawczyni oprogramowania. Choć ten nieoczywisty duet coraz bardziej zacieśnia wokół nich pętlę, członkowie gangu posuwają się dalej, ryzykując wszystko w imię swoich przekonań - i przygotowując najbardziej śmiały skok w swojej historii.",
+"overviewEn": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+"popularity": 23.33,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 15395,
+"tmdb": 6.7
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Jak obrabować bank",
+"titleEn": "How to Rob a Bank",
+"tmdbId": 1437511,
+"trailerKey": "MVvWKh336m4"
+},
 "player:movie:1437696:paid": {
 "access": "paid",
 "backdropPath": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
@@ -252054,7 +253316,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -252092,7 +253354,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "player",
 "source": "tmdb",
@@ -252105,7 +253367,7 @@
 "player:movie:1567605:paid": {
 "access": "paid",
 "backdropPath": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-"confirmedAt": "2026-12-29T13:28:52Z",
+"confirmedAt": "2026-12-29T21:49:13Z",
 "date": "2026-12-28",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -254057,6 +255319,84 @@
 "titleEn": null,
 "tmdbId": 22257,
 "trailerKey": null
+},
+"player:movie:222936:paid": {
+"access": "paid",
+"backdropPath": "/9c8TeWriKWYHFt2V664HqNPGOKX.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:222936:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pracujący dla armii Stanów Zjednoczonych specjalista od broni i uzbrojenia - w życiu prywatnym nielubiany przez otoczenie samotnik - wysłany zostaje do niewielkiej bazy wojskowej na Hawajach, by dopilnować przygotowań do wysłania w kosmos najnowszego satelity szpiegowskiego. Na miejscu spotyka swą dawną miłość, obecnie mężatkę z dwójką dzieci, a sam zakochuje się w oschłej i zasadniczej pani major, którą przełożeni przydzielili mu do pomocy.",
+"overviewEn": "A celebrated military contractor returns to the site of his greatest career triumphs and re-connects with a long-ago love while unexpectedly falling for the hard-charging Air Force watchdog assigned to him.",
+"popularity": 5.99,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 79020,
+"tmdb": 5.5
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Witamy na Hawajach",
+"titleEn": "Aloha",
+"tmdbId": 222936,
+"trailerKey": "kyjGF9l5XBA"
+},
+"player:movie:222936:sub": {
+"access": "sub",
+"backdropPath": "/9c8TeWriKWYHFt2V664HqNPGOKX.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:222936:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+35,
+10749
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pracujący dla armii Stanów Zjednoczonych specjalista od broni i uzbrojenia - w życiu prywatnym nielubiany przez otoczenie samotnik - wysłany zostaje do niewielkiej bazy wojskowej na Hawajach, by dopilnować przygotowań do wysłania w kosmos najnowszego satelity szpiegowskiego. Na miejscu spotyka swą dawną miłość, obecnie mężatkę z dwójką dzieci, a sam zakochuje się w oschłej i zasadniczej pani major, którą przełożeni przydzielili mu do pomocy.",
+"overviewEn": "A celebrated military contractor returns to the site of his greatest career triumphs and re-connects with a long-ago love while unexpectedly falling for the hard-charging Air Force watchdog assigned to him.",
+"popularity": 5.99,
+"ratings": {
+"imdb": 5.4,
+"imdbVotes": 79020,
+"tmdb": 5.5
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Witamy na Hawajach",
+"titleEn": "Aloha",
+"tmdbId": 222936,
+"trailerKey": "kyjGF9l5XBA"
 },
 "player:movie:2270:paid": {
 "access": "paid",
@@ -258975,6 +260315,123 @@
 "tmdbId": 503403,
 "trailerKey": "ht2Rv7RgP88"
 },
+"player:movie:505953:free": {
+"access": "free",
+"backdropPath": "/7TGbNo5py1CtargJ586alws5SDY.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:505953:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+12,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kilkuletni Michael mieszka z tatą w małej chatce nad brzegiem oceanu. Pewnego dnia podczas zabawy na plaży znajduje trzy osierocone malutkie pelikany. Tak zaczyna się niezwykle wzruszająca, pełna humoru i przygód opowieść o przyjaźni chłopca z jednym z pelikanów, zwanym Panem Percivalem.",
+"overviewEn": "Storm Boy lives a lonely life with his reclusive father on a desolate coastline, but when he forms a close bond with a pelican, Mr. Percival, his life takes a new and unexpected turn.",
+"popularity": 2.33,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 4700,
+"tmdb": 7.1
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Chłopiec z burzy",
+"titleEn": "Storm Boy",
+"tmdbId": 505953,
+"trailerKey": "6cBOvn18yeQ"
+},
+"player:movie:505953:paid": {
+"access": "paid",
+"backdropPath": "/7TGbNo5py1CtargJ586alws5SDY.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:505953:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+12,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kilkuletni Michael mieszka z tatą w małej chatce nad brzegiem oceanu. Pewnego dnia podczas zabawy na plaży znajduje trzy osierocone malutkie pelikany. Tak zaczyna się niezwykle wzruszająca, pełna humoru i przygód opowieść o przyjaźni chłopca z jednym z pelikanów, zwanym Panem Percivalem.",
+"overviewEn": "Storm Boy lives a lonely life with his reclusive father on a desolate coastline, but when he forms a close bond with a pelican, Mr. Percival, his life takes a new and unexpected turn.",
+"popularity": 2.33,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 4700,
+"tmdb": 7.1
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Chłopiec z burzy",
+"titleEn": "Storm Boy",
+"tmdbId": 505953,
+"trailerKey": "6cBOvn18yeQ"
+},
+"player:movie:505953:sub": {
+"access": "sub",
+"backdropPath": "/7TGbNo5py1CtargJ586alws5SDY.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:505953:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18,
+12,
+10751
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kilkuletni Michael mieszka z tatą w małej chatce nad brzegiem oceanu. Pewnego dnia podczas zabawy na plaży znajduje trzy osierocone malutkie pelikany. Tak zaczyna się niezwykle wzruszająca, pełna humoru i przygód opowieść o przyjaźni chłopca z jednym z pelikanów, zwanym Panem Percivalem.",
+"overviewEn": "Storm Boy lives a lonely life with his reclusive father on a desolate coastline, but when he forms a close bond with a pelican, Mr. Percival, his life takes a new and unexpected turn.",
+"popularity": 2.33,
+"ratings": {
+"imdb": 6.9,
+"imdbVotes": 4700,
+"tmdb": 7.1
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Chłopiec z burzy",
+"titleEn": "Storm Boy",
+"tmdbId": 505953,
+"trailerKey": "6cBOvn18yeQ"
+},
 "player:movie:507086:sub": {
 "access": "sub",
 "backdropPath": "/9hk5iiycq7ukRAAXQiJT9HZX3SX.jpg",
@@ -260115,6 +261572,45 @@
 "titleEn": "The Lost Daughter",
 "tmdbId": 554230,
 "trailerKey": "bOORjqHVjvo"
+},
+"player:movie:5559:sub": {
+"access": "sub",
+"backdropPath": "/uRZhr7zzaxeidLq2eYL59ulh4vn.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:5559:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+16,
+12
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pszczoła Barry po ukończeniu szkoły nie może się zdecydować na rodzaj pracy, którą będzie wykonywał. Pewnego dnia zaprzyjaźnia się z kwiaciarką Vanessą i poznaje dzięki niej świat ludzi, gdzie miód jest zabierany pszczołom.",
+"overviewEn": "When a college graduate bee finds life as a hive worker unfulfilling, he finds his calling in bringing humans to justice for their theft of honey.",
+"popularity": 12.85,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 203170,
+"tmdb": 6.1
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Film o pszczołach",
+"titleEn": "Bee Movie",
+"tmdbId": 5559,
+"trailerKey": "z3PtI-ljZAU"
 },
 "player:movie:556694:sub": {
 "access": "sub",
@@ -264855,6 +266351,45 @@
 "tmdbId": 821493,
 "trailerKey": "iqtVoCj1sQk"
 },
+"player:movie:823464:sub": {
+"access": "sub",
+"backdropPath": "/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:823464:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+12,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Nowa odsłona stawia potężnego Konga i przerażającą Godzillę w obliczu kolosalnego, śmiertelnego zagrożenia ukrytego w naszym świecie, które zagraża istnieniu ich i naszego gatunku.",
+"overviewEn": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within our world, challenging their very existence – and our own.",
+"popularity": 17.92,
+"ratings": {
+"imdb": 6.0,
+"imdbVotes": 142402,
+"tmdb": 7.0
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Godzilla i Kong: Nowe imperium",
+"titleEn": "Godzilla x Kong: The New Empire",
+"tmdbId": 823464,
+"trailerKey": "PW1yFC55JEA"
+},
 "player:movie:82390:paid": {
 "access": "paid",
 "backdropPath": "/qrRugDSIN9i9u0ClGP7X193Akjf.jpg",
@@ -265316,6 +266851,82 @@
 "titleEn": "Saving Private Ryan",
 "tmdbId": 857,
 "trailerKey": "y4SA9yUDgW8"
+},
+"player:movie:858035:paid": {
+"access": "paid",
+"backdropPath": "/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:858035:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
+"overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+"popularity": 15.05,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 7186,
+"tmdb": 6.4
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Klara i Słońce",
+"titleEn": "Klara and the Sun",
+"tmdbId": 858035,
+"trailerKey": "wixzainceAE"
+},
+"player:movie:858035:sub": {
+"access": "sub",
+"backdropPath": "/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:movie:858035:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
+"overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+"popularity": 15.05,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 7186,
+"tmdb": 6.4
+},
+"serviceKey": "player",
+"source": "tmdb",
+"status": "live",
+"title": "Klara i Słońce",
+"titleEn": "Klara and the Sun",
+"tmdbId": 858035,
+"trailerKey": "wixzainceAE"
 },
 "player:movie:860901:sub": {
 "access": "sub",
@@ -267539,7 +269150,7 @@
 },
 "player:movie:969681:free": {
 "access": "free",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-11-04T21:17:31Z",
 "date": "2026-11-04",
 "dateConfirmed": true,
@@ -267578,7 +269189,7 @@
 },
 "player:movie:969681:paid": {
 "access": "paid",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
@@ -272590,6 +274201,72 @@
 "title": "Autentyczni",
 "titleEn": null,
 "tmdbId": 237003,
+"trailerKey": null
+},
+"player:tv:239183:s4e1:sub": {
+"access": "sub",
+"backdropPath": "/56DfnFdgVr3v4x2iKwMg476lppJ.jpg",
+"confirmedAt": null,
+"date": "2027-01-11",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:tv:239183:s4e1:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 1,
+"episodeTo": 1,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 4,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Właściciele pensjonatów, zajazdów, hoteli czy kempingów będą się wzajemnie odwiedzać. Spędzą dobę u każdego konkurenta i zapłacą za pobyt tyle, ile uznają za stosowne.",
+"overviewEn": null,
+"popularity": 0.23,
+"ratings": null,
+"serviceKey": "player",
+"source": "tmdb",
+"status": "announced",
+"title": "Bitwa o gości",
+"titleEn": null,
+"tmdbId": 239183,
+"trailerKey": null
+},
+"player:tv:239183:s4e2:sub": {
+"access": "sub",
+"backdropPath": "/56DfnFdgVr3v4x2iKwMg476lppJ.jpg",
+"confirmedAt": null,
+"date": "2027-01-18",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "player:tv:239183:s4e2:sub",
+"mediaType": "tv",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": 2,
+"episodeTo": 2,
+"genres": [
+10764
+],
+"kind": "series",
+"season": 4,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Właściciele pensjonatów, zajazdów, hoteli czy kempingów będą się wzajemnie odwiedzać. Spędzą dobę u każdego konkurenta i zapłacą za pobyt tyle, ile uznają za stosowne.",
+"overviewEn": null,
+"popularity": 0.23,
+"ratings": null,
+"serviceKey": "player",
+"source": "tmdb",
+"status": "announced",
+"title": "Bitwa o gości",
+"titleEn": null,
+"tmdbId": 239183,
 "trailerKey": null
 },
 "player:tv:239710:s8e12:sub": {
@@ -287643,6 +289320,84 @@
 "tmdbId": 1200320,
 "trailerKey": "XMnm5bpyI7o"
 },
+"polsatboxgo:movie:1204680:paid": {
+"access": "paid",
+"backdropPath": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1204680:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+12,
+10751
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy wszystkie produkty Korporacji ACME, używane przez Wilusia E. Kojota do pogoni za Strusiem Pędziwiatrem, obracają się przeciwko niemu, Kojot zatrudnia równie pechowego adwokata, aby pozwać firmę. Gdy prawnik Wilusia dowiaduje się, że szefem Korporacji ACME jest jego były, onieśmielający przełożony z kancelarii, łączy siły z Wilusiem, by wygrać z nim sprawę w sądzie.",
+"overviewEn": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+"popularity": 42.86,
+"ratings": {
+"imdb": 7.2,
+"imdbVotes": 61969,
+"tmdb": 8.0
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Struś Pędziwiatr i zemsta kojota",
+"titleEn": "Coyote vs. Acme",
+"tmdbId": 1204680,
+"trailerKey": "lsU0ySWuA6k"
+},
+"polsatboxgo:movie:1204680:sub": {
+"access": "sub",
+"backdropPath": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1204680:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+12,
+10751
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy wszystkie produkty Korporacji ACME, używane przez Wilusia E. Kojota do pogoni za Strusiem Pędziwiatrem, obracają się przeciwko niemu, Kojot zatrudnia równie pechowego adwokata, aby pozwać firmę. Gdy prawnik Wilusia dowiaduje się, że szefem Korporacji ACME jest jego były, onieśmielający przełożony z kancelarii, łączy siły z Wilusiem, by wygrać z nim sprawę w sądzie.",
+"overviewEn": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+"popularity": 42.86,
+"ratings": {
+"imdb": 7.2,
+"imdbVotes": 61969,
+"tmdb": 8.0
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Struś Pędziwiatr i zemsta kojota",
+"titleEn": "Coyote vs. Acme",
+"tmdbId": 1204680,
+"trailerKey": "lsU0ySWuA6k"
+},
 "polsatboxgo:movie:1206008:paid": {
 "access": "paid",
 "backdropPath": "/9cd1zsxcOAcBW01WDOWz8EODTS0.jpg",
@@ -294449,6 +296204,72 @@
 "tmdbId": 1384216,
 "trailerKey": "-xSxaE1ClEE"
 },
+"polsatboxgo:movie:1384338:free": {
+"access": "free",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1384338:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "A biopic that invites you to submerge emotionally in the silent and abstract world of Frida. Where we enter beyond her life as an artist, or wife of her great master, Diego Rivera. This is a diving to the darkest depths of her pain, her fear, her love and withering. An minimalist look! A time travel through the story of the greatest Latin artist of all time. Feelings and emotions under the skin that take us to see through all that colors, happiness, self portraits, strength and empowerment.",
+"overviewEn": "A biopic that invites you to submerge emotionally in the silent and abstract world of Frida. Where we enter beyond her life as an artist, or wife of her great master, Diego Rivera. This is a diving to the darkest depths of her pain, her fear, her love and withering. An minimalist look! A time travel through the story of the greatest Latin artist of all time. Feelings and emotions under the skin that take us to see through all that colors, happiness, self portraits, strength and empowerment.",
+"popularity": 1.03,
+"ratings": null,
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Frida Kahlo",
+"titleEn": null,
+"tmdbId": 1384338,
+"trailerKey": null
+},
+"polsatboxgo:movie:1384338:sub": {
+"access": "sub",
+"backdropPath": null,
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:1384338:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "A biopic that invites you to submerge emotionally in the silent and abstract world of Frida. Where we enter beyond her life as an artist, or wife of her great master, Diego Rivera. This is a diving to the darkest depths of her pain, her fear, her love and withering. An minimalist look! A time travel through the story of the greatest Latin artist of all time. Feelings and emotions under the skin that take us to see through all that colors, happiness, self portraits, strength and empowerment.",
+"overviewEn": "A biopic that invites you to submerge emotionally in the silent and abstract world of Frida. Where we enter beyond her life as an artist, or wife of her great master, Diego Rivera. This is a diving to the darkest depths of her pain, her fear, her love and withering. An minimalist look! A time travel through the story of the greatest Latin artist of all time. Feelings and emotions under the skin that take us to see through all that colors, happiness, self portraits, strength and empowerment.",
+"popularity": 1.03,
+"ratings": null,
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Frida Kahlo",
+"titleEn": null,
+"tmdbId": 1384338,
+"trailerKey": null
+},
 "polsatboxgo:movie:1385223:sub": {
 "access": "sub",
 "backdropPath": null,
@@ -297285,7 +299106,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -297323,7 +299144,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "polsatboxgo",
 "source": "tmdb",
@@ -322215,6 +324036,82 @@
 "tmdbId": 857,
 "trailerKey": "y4SA9yUDgW8"
 },
+"polsatboxgo:movie:858035:paid": {
+"access": "paid",
+"backdropPath": "/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:858035:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
+"overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+"popularity": 15.05,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 7186,
+"tmdb": 6.4
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Klara i Słońce",
+"titleEn": "Klara and the Sun",
+"tmdbId": 858035,
+"trailerKey": "wixzainceAE"
+},
+"polsatboxgo:movie:858035:sub": {
+"access": "sub",
+"backdropPath": "/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "polsatboxgo:movie:858035:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
+"overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+"popularity": 15.05,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 7186,
+"tmdb": 6.4
+},
+"serviceKey": "polsatboxgo",
+"source": "tmdb",
+"status": "live",
+"title": "Klara i Słońce",
+"titleEn": "Klara and the Sun",
+"tmdbId": 858035,
+"trailerKey": "wixzainceAE"
+},
 "polsatboxgo:movie:862:paid": {
 "access": "paid",
 "backdropPath": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
@@ -325404,7 +327301,7 @@
 },
 "polsatboxgo:movie:969681:free": {
 "access": "free",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-11-04T21:17:31Z",
 "date": "2026-11-04",
 "dateConfirmed": true,
@@ -325443,7 +327340,7 @@
 },
 "polsatboxgo:movie:969681:sub": {
 "access": "sub",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
@@ -334340,6 +336237,45 @@
 "tmdbId": 1083381,
 "trailerKey": "y9AyFFPf5BU"
 },
+"prime:movie:1084409:paid": {
+"access": "paid",
+"backdropPath": "/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1084409:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+53,
+18,
+80
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Tajemniczy młody mężczyzna z nowojorskiego wydawnictwa zostaje wysłany do Szwajcarii, aby przekonać słynną pisarkę Patricię Highsmith do napisania ostatniej części cyklu o Ripleyu.",
+"overviewEn": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
+"popularity": 12.5,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 4645,
+"tmdb": 7.0
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "A Talent for Murder",
+"titleEn": null,
+"tmdbId": 1084409,
+"trailerKey": "2AMYg6UmmjM"
+},
 "prime:movie:1086537:free": {
 "access": "free",
 "backdropPath": "/sH0AnaP0yM9ORYlQ8NDKeqL5Whe.jpg",
@@ -338090,6 +340026,45 @@
 "tmdbId": 120467,
 "trailerKey": "G1jG8HUY4zI"
 },
+"prime:movie:1204680:sub": {
+"access": "sub",
+"backdropPath": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:1204680:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+12,
+10751
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Kiedy wszystkie produkty Korporacji ACME, używane przez Wilusia E. Kojota do pogoni za Strusiem Pędziwiatrem, obracają się przeciwko niemu, Kojot zatrudnia równie pechowego adwokata, aby pozwać firmę. Gdy prawnik Wilusia dowiaduje się, że szefem Korporacji ACME jest jego były, onieśmielający przełożony z kancelarii, łączy siły z Wilusiem, by wygrać z nim sprawę w sądzie.",
+"overviewEn": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+"popularity": 42.86,
+"ratings": {
+"imdb": 7.2,
+"imdbVotes": 61969,
+"tmdb": 8.0
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Struś Pędziwiatr i zemsta kojota",
+"titleEn": "Coyote vs. Acme",
+"tmdbId": 1204680,
+"trailerKey": "lsU0ySWuA6k"
+},
 "prime:movie:1207093:free": {
 "access": "free",
 "backdropPath": "/4cXp3RnWKwjF6tdfPSGC3ZYxvhs.jpg",
@@ -340715,8 +342690,7 @@
 "episodeFrom": null,
 "episodeTo": null,
 "genres": [
-18,
-53
+18
 ],
 "kind": "movie",
 "season": null,
@@ -343925,7 +345899,7 @@
 },
 "prime:movie:1375441:paid": {
 "access": "paid",
-"backdropPath": "/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
+"backdropPath": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
 "confirmedAt": "2026-12-24T12:23:53Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
@@ -347416,7 +349390,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -347454,7 +349428,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "prime",
 "source": "tmdb",
@@ -351462,7 +353436,7 @@
 "origin": "diff",
 "overview": null,
 "overviewEn": null,
-"popularity": 0.14,
+"popularity": 0.27,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -351493,7 +353467,7 @@
 "origin": "diff",
 "overview": null,
 "overviewEn": null,
-"popularity": 0.14,
+"popularity": 0.27,
 "ratings": null,
 "serviceKey": "prime",
 "source": "tmdb",
@@ -365814,7 +367788,7 @@
 "origin": "diff",
 "overview": "Martina starts a relationship with Filip, a young man who spends most of his time playing video games. After Martina convinces Filip to steal her father's money to go to the Party Beach, everything turns into a bloody nightmare.",
 "overviewEn": "Martina starts a relationship with Filip, a young man who spends most of his time playing video games. After Martina convinces Filip to steal her father's money to go to the Party Beach, everything turns into a bloody nightmare.",
-"popularity": 0.59,
+"popularity": 0.8,
 "ratings": {
 "imdb": 5.7,
 "imdbVotes": 889
@@ -365852,7 +367826,7 @@
 "origin": "diff",
 "overview": "Martina starts a relationship with Filip, a young man who spends most of his time playing video games. After Martina convinces Filip to steal her father's money to go to the Party Beach, everything turns into a bloody nightmare.",
 "overviewEn": "Martina starts a relationship with Filip, a young man who spends most of his time playing video games. After Martina convinces Filip to steal her father's money to go to the Party Beach, everything turns into a bloody nightmare.",
-"popularity": 0.59,
+"popularity": 0.8,
 "ratings": {
 "imdb": 5.7,
 "imdbVotes": 889
@@ -366093,6 +368067,45 @@
 "titleEn": "Four Kids and It",
 "tmdbId": 555457,
 "trailerKey": "ZK1tAw4uaQE"
+},
+"prime:movie:5559:sub": {
+"access": "sub",
+"backdropPath": "/uRZhr7zzaxeidLq2eYL59ulh4vn.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:5559:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+16,
+12
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pszczoła Barry po ukończeniu szkoły nie może się zdecydować na rodzaj pracy, którą będzie wykonywał. Pewnego dnia zaprzyjaźnia się z kwiaciarką Vanessą i poznaje dzięki niej świat ludzi, gdzie miód jest zabierany pszczołom.",
+"overviewEn": "When a college graduate bee finds life as a hive worker unfulfilling, he finds his calling in bringing humans to justice for their theft of honey.",
+"popularity": 12.85,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 203170,
+"tmdb": 6.1
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Film o pszczołach",
+"titleEn": "Bee Movie",
+"tmdbId": 5559,
+"trailerKey": "z3PtI-ljZAU"
 },
 "prime:movie:556678:sub": {
 "access": "sub",
@@ -372792,6 +374805,45 @@
 "tmdbId": 8204,
 "trailerKey": "_yTZ8E3vbsE"
 },
+"prime:movie:823464:sub": {
+"access": "sub",
+"backdropPath": "/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "prime:movie:823464:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+12,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Nowa odsłona stawia potężnego Konga i przerażającą Godzillę w obliczu kolosalnego, śmiertelnego zagrożenia ukrytego w naszym świecie, które zagraża istnieniu ich i naszego gatunku.",
+"overviewEn": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within our world, challenging their very existence – and our own.",
+"popularity": 17.92,
+"ratings": {
+"imdb": 6.0,
+"imdbVotes": 142402,
+"tmdb": 7.0
+},
+"serviceKey": "prime",
+"source": "tmdb",
+"status": "live",
+"title": "Godzilla i Kong: Nowe imperium",
+"titleEn": "Godzilla x Kong: The New Empire",
+"tmdbId": 823464,
+"trailerKey": "PW1yFC55JEA"
+},
 "prime:movie:825309:sub": {
 "access": "sub",
 "backdropPath": null,
@@ -373688,7 +375740,7 @@
 "origin": "schedule",
 "overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
 "overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-"popularity": 13.85,
+"popularity": 15.05,
 "ratings": {
 "imdb": 6.2,
 "imdbVotes": 7186,
@@ -376663,7 +378715,7 @@
 },
 "prime:movie:969681:free": {
 "access": "free",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-11-04T21:17:31Z",
 "date": "2026-11-04",
 "dateConfirmed": true,
@@ -376702,7 +378754,7 @@
 },
 "prime:movie:969681:paid": {
 "access": "paid",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
@@ -380246,7 +382298,7 @@
 },
 "prime:tv:243214:s1e1:sub": {
 "access": "sub",
-"backdropPath": "/72PDsl7hqdkqIQq1nnn3aZugyUE.jpg",
+"backdropPath": "/3wgupz6SZAZiACSdI1xuhq1M2Gw.jpg",
 "confirmedAt": null,
 "date": "2027-01-13",
 "dateConfirmed": false,
@@ -393716,8 +395768,7 @@
 "episodeFrom": null,
 "episodeTo": null,
 "genres": [
-18,
-53
+18
 ],
 "kind": "movie",
 "season": null,
@@ -396074,7 +398125,7 @@
 },
 "rakuten:movie:1375441:paid": {
 "access": "paid",
-"backdropPath": "/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
+"backdropPath": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
 "confirmedAt": "2026-12-25T12:09:24Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
@@ -397170,6 +399221,45 @@
 "titleEn": "One Night Only",
 "tmdbId": 1433367,
 "trailerKey": "AvKoSR3O4NQ"
+},
+"rakuten:movie:1437511:paid": {
+"access": "paid",
+"backdropPath": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-27",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:1437511:paid",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+80,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "schedule",
+"overview": "Grupa rabusiów, doskonale odnajdujących się w świecie mediów społecznościowych, transmituje swoje brawurowe napady, nie zdając sobie sprawy, że rosnąca internetowa sława stawia ich na celowniku doświadczonego agenta FBI oraz błyskotliwej znawczyni oprogramowania. Choć ten nieoczywisty duet coraz bardziej zacieśnia wokół nich pętlę, członkowie gangu posuwają się dalej, ryzykując wszystko w imię swoich przekonań - i przygotowując najbardziej śmiały skok w swojej historii.",
+"overviewEn": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+"popularity": 23.33,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 15395,
+"tmdb": 6.7
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Jak obrabować bank",
+"titleEn": "How to Rob a Bank",
+"tmdbId": 1437511,
+"trailerKey": "MVvWKh336m4"
 },
 "rakuten:movie:1437696:paid": {
 "access": "paid",
@@ -398394,7 +400484,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -398432,7 +400522,7 @@
 "ratings": {
 "imdb": 6.1,
 "imdbVotes": 5504,
-"tmdb": 7.7
+"tmdb": 7.6
 },
 "serviceKey": "rakuten",
 "source": "tmdb",
@@ -398484,7 +400574,7 @@
 "rakuten:movie:1567605:paid": {
 "access": "paid",
 "backdropPath": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-"confirmedAt": "2026-12-29T13:28:52Z",
+"confirmedAt": "2026-12-29T21:49:13Z",
 "date": "2026-12-28",
 "dateConfirmed": true,
 "deepLinkId": null,
@@ -404502,6 +406592,45 @@
 "tmdbId": 551808,
 "trailerKey": "gF4yRYbo1WE"
 },
+"rakuten:movie:5559:sub": {
+"access": "sub",
+"backdropPath": "/uRZhr7zzaxeidLq2eYL59ulh4vn.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:5559:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+10751,
+16,
+12
+],
+"kind": "animation",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Pszczoła Barry po ukończeniu szkoły nie może się zdecydować na rodzaj pracy, którą będzie wykonywał. Pewnego dnia zaprzyjaźnia się z kwiaciarką Vanessą i poznaje dzięki niej świat ludzi, gdzie miód jest zabierany pszczołom.",
+"overviewEn": "When a college graduate bee finds life as a hive worker unfulfilling, he finds his calling in bringing humans to justice for their theft of honey.",
+"popularity": 12.85,
+"ratings": {
+"imdb": 6.1,
+"imdbVotes": 203170,
+"tmdb": 6.1
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Film o pszczołach",
+"titleEn": "Bee Movie",
+"tmdbId": 5559,
+"trailerKey": "z3PtI-ljZAU"
+},
 "rakuten:movie:556694:sub": {
 "access": "sub",
 "backdropPath": "/90IcDDC47Rck4D2fyZbpZ1rbFZW.jpg",
@@ -407500,6 +409629,45 @@
 "tmdbId": 817758,
 "trailerKey": "Na6gA1RehsU"
 },
+"rakuten:movie:823464:sub": {
+"access": "sub",
+"backdropPath": "/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:823464:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+12,
+878
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Nowa odsłona stawia potężnego Konga i przerażającą Godzillę w obliczu kolosalnego, śmiertelnego zagrożenia ukrytego w naszym świecie, które zagraża istnieniu ich i naszego gatunku.",
+"overviewEn": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within our world, challenging their very existence – and our own.",
+"popularity": 17.92,
+"ratings": {
+"imdb": 6.0,
+"imdbVotes": 142402,
+"tmdb": 7.0
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Godzilla i Kong: Nowe imperium",
+"titleEn": "Godzilla x Kong: The New Empire",
+"tmdbId": 823464,
+"trailerKey": "PW1yFC55JEA"
+},
 "rakuten:movie:82525:sub": {
 "access": "sub",
 "backdropPath": "/39FIOhhLT8mxvFRD6MaFzXCVgHr.jpg",
@@ -407829,7 +409997,45 @@
 "origin": "schedule",
 "overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
 "overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-"popularity": 13.85,
+"popularity": 15.05,
+"ratings": {
+"imdb": 6.2,
+"imdbVotes": 7186,
+"tmdb": 6.4
+},
+"serviceKey": "rakuten",
+"source": "tmdb",
+"status": "live",
+"title": "Klara i Słońce",
+"titleEn": "Klara and the Sun",
+"tmdbId": 858035,
+"trailerKey": "wixzainceAE"
+},
+"rakuten:movie:858035:sub": {
+"access": "sub",
+"backdropPath": "/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "rakuten:movie:858035:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+878,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
+"overviewEn": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+"popularity": 15.05,
 "ratings": {
 "imdb": 6.2,
 "imdbVotes": 7186,
@@ -408993,7 +411199,7 @@
 },
 "rakuten:movie:969681:free": {
 "access": "free",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-11-04T21:17:31Z",
 "date": "2026-11-04",
 "dateConfirmed": true,
@@ -409032,7 +411238,7 @@
 },
 "rakuten:movie:969681:paid": {
 "access": "paid",
-"backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
 "confirmedAt": "2026-12-29T00:10:43Z",
 "date": "2026-12-29",
 "dateConfirmed": true,
@@ -411556,6 +413762,45 @@
 "titleEn": "Death Race: Inferno",
 "tmdbId": 156717,
 "trailerKey": "FFMUtD_FZZM"
+},
+"skyshowtime:movie:1584215:sub": {
+"access": "sub",
+"backdropPath": "/eUERZRVjCTNdgnESlQxyaOJ2d4K.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "skyshowtime:movie:1584215:sub",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+28,
+9648,
+53
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Bezwzględna, wyszkolona zabójczyni, wychowana od dzieciństwa w tajnym programie CIA znanym jedynie jako Staż, jest gotowa zniszczyć instytucję, która ukradła jej młodość. Zbierając swoich towarzyszy stażystów, przewodzi krwawemu powstaniu – zmuszając CIA do użycia równie śmiercionośnej siły, aby ich powstrzymać.",
+"overviewEn": "A CIA-trained assassin recruits other graduates from her secret childhood program, The Internship, to violently destroy the organization. The CIA fights back with deadly force.",
+"popularity": 11.01,
+"ratings": {
+"imdb": 4.2,
+"imdbVotes": 1743,
+"tmdb": 6.4
+},
+"serviceKey": "skyshowtime",
+"source": "tmdb",
+"status": "live",
+"title": "The Internship",
+"titleEn": null,
+"tmdbId": 1584215,
+"trailerKey": "uXRFha7MLTM"
 },
 "skyshowtime:movie:1622366:sub": {
 "access": "sub",
@@ -424951,6 +427196,44 @@
 "tmdbId": 1193128,
 "trailerKey": "VvGvWHHjK2o"
 },
+"tvpvod:movie:1195484:free": {
+"access": "free",
+"backdropPath": "/vHT3b69jFmfVQoxpclzHo43bGo9.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:1195484:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+35,
+10749,
+18
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Rebecca Fox, zgodnie z tradycją, przyjeżdża na Boże Narodzenie do rodzinnego domu. Ku swojemu zdumieniu odkrywa, że ojciec – wdowiec – zaprosił na święta swoją nową partnerkę, choć od śmierci jej matki nie minął jeszcze rok. Ta nieoczekiwana obecność staje się początkiem wielu napięć i niezręcznych sytuacji, zwłaszcza że Rebecca nie zamierza ukrywać, jak bardzo nie podoba jej się nowy układ rodzinny. Sytuację komplikuje fakt, że Rebecca przyjeżdża z byłym chłopakiem, udając, że wciąż są razem, by uniknąć pytań o zerwanie. Wszystko nabiera jeszcze większego tempa, gdy wśród gości pojawia się jej dawny ukochany, co wprowadza dodatkową dawkę emocji i zamieszania.",
+"overviewEn": "The story follows a family gathering together for their annual family Christmas party which began 50 years prior. Rebecca Fox (Vitori) arrives at the party to find her father Thomas (Finerty) involved with a new woman, not even a year after her mother’s passing. In her comical efforts to derail the romance during a marathon of Christmas events, she stumbles upon her own unexpected love story.",
+"popularity": 0.83,
+"ratings": {
+"imdb": 5.8,
+"imdbVotes": 61
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Święta u Foxów",
+"titleEn": "Christmas with the Foxes",
+"tmdbId": 1195484,
+"trailerKey": null
+},
 "tvpvod:movie:1197662:paid": {
 "access": "paid",
 "backdropPath": "/v6sq8i4CWlucGMUrz1pXgiCntOt.jpg",
@@ -437191,6 +439474,44 @@
 "tmdbId": 374251,
 "trailerKey": "K7SLexWe6ko"
 },
+"tvpvod:movie:37559:free": {
+"access": "free",
+"backdropPath": "/fvHx1Cwns9xMyOplKPCCrq5bM0K.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:37559:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+12,
+35
+],
+"kind": "movie",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "XVIII-wieczna Francja. Mężczyźni wyruszają na wojnę, która ogarnęła kraj. Młody awanturnik Fanfan Tulipan ucieka sprzed ołtarza, by zaciągać się do armii Ludwika XV. Przypadkowo spotyka piękną Cygankę Adeline La Franchise, która przepowiada mu karierę wojskową. Czyni to nie bez kozery - jej ojciec zajmuje się werbowaniem rekrutów. Kobieta twierdzi też, że Fanfan oprócz sławy zdobędzie rękę królewny. Niebawem nadarzają się ku temu sprzyjające okoliczności. Fanfan ratuje przed rozbójnikami pasażerki karety: kochankę króla oraz jego córkę.",
+"overviewEn": "In this 2003 remake of the classic 1952 French film, Fanfan la Tulipe is a swashbuckling lover who is tricked into joining the army of King Louis XV by Adeline La Franchise, who tells Fanfan that by doing so, he will eventually marry one of the king's daughters",
+"popularity": 2.21,
+"ratings": {
+"imdb": 5.7,
+"imdbVotes": 5906,
+"tmdb": 5.5
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Fanfan Tulipan",
+"titleEn": "Fan-Fan the Tulip",
+"tmdbId": 37559,
+"trailerKey": null
+},
 "tvpvod:movie:37606:free": {
 "access": "free",
 "backdropPath": "/upZUY8Tj9RHHLKPpGKU40qQ0Y1R.jpg",
@@ -439059,8 +441380,8 @@
 "tvpvod:movie:43417:free": {
 "access": "free",
 "backdropPath": "/sJrNrubOGMKhcwglYxwUw9R8VGq.jpg",
-"confirmedAt": "2026-11-07T19:24:27Z",
-"date": "2026-11-07",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
 "dateConfirmed": true,
 "deepLinkId": null,
 "id": "tvpvod:movie:43417:free",
@@ -439081,7 +441402,7 @@
 "origin": "diff",
 "overview": "Znany na Dzikim Zachodzie rewolwerowiec Chris Adams po latach awanturniczego życia ożenił się z piękną Arillą i został szeryfem. Pewnego dnia przyjaciel, Jim Mackay, zwraca się do niego z prośbą o pomoc w ratowaniu meksykańskich wieśniaków przed bandą rzezimieszka de Toro. Adams pozostaje nieczuły na namowy, do czasu jednak, gdy bandyci mordują jego żonę. Wtedy wyrusza w pościg, a dopadłszy porywaczy, morduje ich z zimną krwią. By dopełnić dzieła zemsty, musi schwytać ostatniego z nich, a ten uciekł do Meksyku i przyłączył się do bandy de Toro.",
 "overviewEn": "Marshal Chris Adams turns down a friend's request to help stop the depredations of a gang of Mexican bandits. When his wife is killed by bank robbers and his friend is killed capturing the last thief, Chris feels obligated to take up his friend's cause and recruits a writer and five prisoners to destroy the desperadoes.",
-"popularity": 2.56,
+"popularity": 2.07,
 "ratings": {
 "imdb": 5.6,
 "imdbVotes": 4094,
@@ -439120,7 +441441,7 @@
 "origin": "diff",
 "overview": "Znany na Dzikim Zachodzie rewolwerowiec Chris Adams po latach awanturniczego życia ożenił się z piękną Arillą i został szeryfem. Pewnego dnia przyjaciel, Jim Mackay, zwraca się do niego z prośbą o pomoc w ratowaniu meksykańskich wieśniaków przed bandą rzezimieszka de Toro. Adams pozostaje nieczuły na namowy, do czasu jednak, gdy bandyci mordują jego żonę. Wtedy wyrusza w pościg, a dopadłszy porywaczy, morduje ich z zimną krwią. By dopełnić dzieła zemsty, musi schwytać ostatniego z nich, a ten uciekł do Meksyku i przyłączył się do bandy de Toro.",
 "overviewEn": "Marshal Chris Adams turns down a friend's request to help stop the depredations of a gang of Mexican bandits. When his wife is killed by bank robbers and his friend is killed capturing the last thief, Chris feels obligated to take up his friend's cause and recruits a writer and five prisoners to destroy the desperadoes.",
-"popularity": 2.56,
+"popularity": 2.07,
 "ratings": {
 "imdb": 5.6,
 "imdbVotes": 4094,
@@ -448497,6 +450818,43 @@
 "titleEn": "The Innocent",
 "tmdbId": 919573,
 "trailerKey": "P5gQ7pp_kdc"
+},
+"tvpvod:movie:921728:free": {
+"access": "free",
+"backdropPath": "/zqXpEGGR6dEFez7RnYV9H71tOS.jpg",
+"confirmedAt": "2026-12-29T21:49:13Z",
+"date": "2026-12-29",
+"dateConfirmed": true,
+"deepLinkId": null,
+"id": "tvpvod:movie:921728:free",
+"mediaType": "movie",
+"meta": {
+"allEpisodes": false,
+"episodeFrom": null,
+"episodeTo": null,
+"genres": [
+99,
+10770
+],
+"kind": "documentary",
+"season": null,
+"withAds": false
+},
+"origin": "diff",
+"overview": "Sir David Attenborough joins an archaeological dig uncovering Britain's biggest mammoth discovery in almost 20 years. In 2017, in a gravel quarry near Swindon, two amateur fossil hunters found an extraordinary cache of Ice Age mammoth remains and a stone hand-axe made by a Neanderthal.",
+"overviewEn": "Sir David Attenborough joins an archaeological dig uncovering Britain's biggest mammoth discovery in almost 20 years. In 2017, in a gravel quarry near Swindon, two amateur fossil hunters found an extraordinary cache of Ice Age mammoth remains and a stone hand-axe made by a Neanderthal.",
+"popularity": 0.56,
+"ratings": {
+"imdb": 7.1,
+"imdbVotes": 297
+},
+"serviceKey": "tvpvod",
+"source": "tmdb",
+"status": "live",
+"title": "Attenborough and the Mammoth Graveyard",
+"titleEn": null,
+"tmdbId": 921728,
+"trailerKey": null
 },
 "tvpvod:movie:931245:sub": {
 "access": "sub",
